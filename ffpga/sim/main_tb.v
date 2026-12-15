@@ -140,8 +140,8 @@ module main_tb;
 
         // 1. Write 16'hFFFF to config address 0 (WRTE = 4'h5, addr = 4'h0)
         UART_SEND_BYTE({4'h5, 4'h0});
-        UART_SEND_BYTE(8'hFF);
-        UART_SEND_BYTE(8'hFF);
+        UART_SEND_BYTE(8'hf0);
+        UART_SEND_BYTE(8'41);
         $display("[%0t] Wrote 0xFFFF to mem0", $time);
         DUMP_CONFIG_MEMORY;
 
