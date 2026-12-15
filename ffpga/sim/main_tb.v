@@ -1,23 +1,20 @@
 // ---------------------------------------------------------------------------
-// Testbench for `main` (UART command/read/write wrapper)
+// Testbench for `main` (UART command/read/write/exec test)
 // Console logging only ($monitor and $display; VCD dumping removed)
 // ---------------------------------------------------------------------------
 
-`timescale 1ps/1ps
+`timescale 1ns/1ps
 
 module main_tb;
-// Parameters (match uart_transceiver defaults)
   parameter DATA_FRAME = 8;
   parameter STOP_BIT   = 0;
   parameter LSB        = 1'b1;
 
-localparam CLK_PERIOD = 20_000;        // 50 MHz = 20,000 ps (20 ns)
+  localparam CLK_PERIOD = 20_000;        // 50 MHz = 20,000 ps (20 ns)
   localparam BIT_PERIOD = 8_680_555;
 
-  // 6 seconds expressed in 1ps time units (6 * 10^12 ps)
   localparam [63:0] TIMEOUT_6S_PS = 64'd6_000_000_000_000;
 
-// Testbench signals connected to `main`
   reg  r_clock;
   reg  r_rx;
   reg  r_reset;
@@ -26,15 +23,14 @@ localparam CLK_PERIOD = 20_000;        // 50 MHz = 20,000 ps (20 ns)
   wire w_clock_en;
   wire w_tx_en;
   wire w_DATA1;
-  wire w_CLK;
+  wire w_CLKA, w_CLKB;
   wire w_DATA2;
   wire w_DATA1_EN;
   wire w_DATA2_EN;
-  wire w_CLK_EN;
+  wire w_CLKA_EN, w_CLKB_EN;
 
   reg [DATA_FRAME-1:0] r_captured_byte;
 
-// Instantiate DUT (`main`)
   main dut (
     .clock     (r_clock    ),
     .rx        (r_rx       ),
@@ -43,41 +39,28 @@ localparam CLK_PERIOD = 20_000;        // 50 MHz = 20,000 ps (20 ns)
     .clock_en  (w_clock_en ),
     .tx_en     (w_tx_en    ),
     .DATA1     (w_DATA1    ),
-    .CLK       (w_CLK      ),
+    .CLKA      (w_CLKA     ),
+    .CLKB      (w_CLKB     ),
     .DATA2     (w_DATA2    ),
     .DATA1_EN  (w_DATA1_EN ),
     .DATA2_EN  (w_DATA2_EN ),
-    .CLK_EN    (w_CLK_EN   )
+    .CLKA_EN   (w_CLKA_EN  ),
+    .CLKB_EN   (w_CLKB_EN  )
   );
 
-// Clock generation
   always #(CLK_PERIOD / 2) r_clock = ~r_clock;
 
-// 6-second watchdog timeout so simulation never hangs indefinitely
   initial begin
     #TIMEOUT_6S_PS;
     $display("[%0t] TIMEOUT: Simulation reached 6 seconds without completing.", $time);
     $finish;
   end
 
-// Continuous signal monitor (prints whenever any monitored signal changes)
-  //initial begin
-  //  $monitor("[%0t] rst=%b rx=%b tx=%b state=%0d wr_cnt=%0d rd_cnt=%0d rx_done=%b rx_data=0x%02h temp_hold=%0d temp_hold2=%0d tx_start=%b tx_done=%b",
-  //           $time, r_reset, r_rx, w_tx,
-  //           dut.state, dut.WRITE_COUNTER, dut.READ_COUNTER,
-  //           dut.o_rx_done, dut.o_rx_data, dut.temp_hold, dut.temp_hold2,
-  //           dut.i_tx_start, dut.o_tx_done);
-  //end
-always @(*) begin
-  $display("RX BYTE DONE: 0x%02h (state=%0d wr_cnt=%0d rd_cnt=%0d wd=%0b rd = %0b)",
-           dut.o_rx_data, dut.state, dut.WRITE_COUNTER, dut.READ_COUNTER, dut.WRITE5_DONE, dut.READ5_DONE);
-end
-// Task to send 1 serial byte into `main.rx`
   task UART_SEND_BYTE;
     input [DATA_FRAME-1:0] i_data;
     integer i;
     begin
-      r_rx <= 1'b0; // Start bit
+      r_rx <= 1'b0;
       #(BIT_PERIOD);
       for (i = 0; i < DATA_FRAME; i = i + 1) begin
         if (LSB) begin
@@ -98,7 +81,6 @@ end
     end
   endtask
 
-// Helper task to sample 1 serial byte coming out of `main.tx`
   task UART_READ_BYTE;
     output [DATA_FRAME-1:0] o_data;
     integer i;
@@ -120,66 +102,62 @@ end
     end
   endtask
 
-// Test sequence
-  initial begin
-    $display("[%0t] yo i am alive", $time);
+  task DUMP_CONFIG_MEMORY;
+    begin
+      $display("=== CONFIG_MEMORY ===");
+      #5;
+      $display("CONFIG memory %0d : %0h", 0, dut.mem0); #2;
+      $display("CONFIG memory %0d : %0h", 1, dut.mem1); #2;
+      $display("CONFIG memory %0d : %0h", 2, dut.mem2); #2;
+      $display("CONFIG memory %0d : %0h", 3, dut.mem3); #2;
+      $display("CONFIG memory %0d : %0h", 4, dut.mem4); #2;
+      $display("============CONFIG memory END=========="); #2;
+    end
+  endtask
 
-    // Initialize inputs & assert reset
+  initial begin
+    $monitor("[%0t] rst=%b state=%0d rx=%b tx=%b | A_en=%b B_en=%b D1=%b D2=%b CLKA=%b CLKB=%b | mem0=%h mem1=%h mem2=%h",
+             $time, r_reset, dut.state, r_rx, w_tx,
+             w_CLKA_EN, w_CLKB_EN, w_DATA1, w_DATA2, w_CLKA, w_CLKB,
+             dut.mem0, dut.mem1, dut.mem2);
+
+    $display("[%0t] Testbench started", $time);
+
     r_clock         = 1'b0;
-    r_rx            = 1'b1; // UART idle high
+    r_rx            = 1'b1;
     r_reset         = 1'b1;
     r_captured_byte = 8'h00;
 
     #(CLK_PERIOD * 5);
     @(posedge r_clock) r_reset <= 1'b0;
     #(CLK_PERIOD * 5);
-    $display("[%0t] Reset released", $time);
 
+    // 1. Write 16'hFFFF to config address 0 (WRTE = 4'h5, addr = 4'h0)
+    UART_SEND_BYTE({4'h5, 4'h0});
+    UART_SEND_BYTE(8'hFF);
+    UART_SEND_BYTE(8'hFF);
+    $display("[%0t] Wrote 0xFFFF to mem0", $time);
+    DUMP_CONFIG_MEMORY;
 
-    UART_SEND_BYTE(8'h10); // UART TX -> DUT: Send WRTE command opcode (0x10)
-    $display("Sent WRTE opcode (0x10)");
-    #10;                   // Short inter-byte settle delay (10 ps)
+    // 2. Enter EXEC (4'hC0)
+    UART_SEND_BYTE(8'hC0);
+    $display("[%0t] Entered EXEC", $time);
 
-    UART_SEND_BYTE(8'h00); // UART TX -> DUT: Send target memory address 0 (0x00)
-    $display(" Sent ADDR (0x00)");
-    #10;                   // Short inter-byte settle delay (10 ps)
+    // 3. Wait for a bit while EXEC runs
+    #(BIT_PERIOD * 20);
+    $display("[%0t] Waited in EXEC", $time);
+    DUMP_CONFIG_MEMORY;
 
-    UART_SEND_BYTE(8'h12); // UART TX -> DUT: Send data byte 3 [bits 31:24] = 0x12
-    $display(" Sent Byte 3 (0x12)" );
-    #10;                   // Short inter-byte settle delay (10 ps)
+    // 4. Exit EXEC (8'hAA) so UART commands return to IDLE
+    UART_SEND_BYTE(8'hAA);
+    #(CLK_PERIOD * 10);
 
-    UART_SEND_BYTE(8'h34); // UART TX -> DUT: Send data byte 2 [bits 23:16] = 0x34
-    $display("Sent Byte 2 (0x34)");
-    #10;                   // Short inter-byte settle delay (10 ps)
-
-    UART_SEND_BYTE(8'h56); // UART TX -> DUT: Send data byte 1 [bits 15:8]  = 0x56
-    $display("Sent Byte 1 (0x56)");
-    #10;                   // Short inter-byte settle delay (10 ps)
-
-    UART_SEND_BYTE(8'h78); // UART TX -> DUT: Send data byte 0 [bits 7:0]   = 0x78
-    $display(" Sent Byte 0 (0x78)");
-    #10;                   // Gap between WRTE transaction and READ transaction
-
-    // READ
-    UART_SEND_BYTE(8'h01); // UART TX -> DUT: Send READ command opcode (0x01)
-    $display("Sent READ opcode (0x01)");
-    #10;                   // Short inter-byte settle delay (10 ps)
-
-    UART_SEND_BYTE(8'h00); // UART TX -> DUT: Send target memory address 0 (0x00)
-    $display("Sent READ ADDR (0x00)");
-    #10;                   // Short delay before sampling DUT's serial TX response
-
-    UART_READ_BYTE(r_captured_byte); // UART RX <- DUT: Receive byte 3 [bits 31:24]
-    $display("Read Byte 3: 0x%02h", r_captured_byte);
-
-    UART_READ_BYTE(r_captured_byte); // UART RX <- DUT: Receive byte 2 [bits 23:16]
-    $display(" Read Byte 2: 0x%02h", r_captured_byte);
-
-    UART_READ_BYTE(r_captured_byte); // UART RX <- DUT: Receive byte 1 [bits 15:8]
-    $display("Read Byte 1: 0x%02h", r_captured_byte);
-
-    UART_READ_BYTE(r_captured_byte); // UART RX <- DUT: Receive byte 0 [bits 7:0]
-    $display("[%0t] Read Byte 0: 0x%02h", r_captured_byte);
+    // 5. Read back mem0 (READ = 4'hA, addr = 4'h0)
+    UART_SEND_BYTE({4'hA, 4'h0});
+    UART_READ_BYTE(r_captured_byte);
+    $display("[%0t] Read Byte 0 (MSB): 0x%02h", $time, r_captured_byte);
+    UART_READ_BYTE(r_captured_byte);
+    $display("[%0t] Read Byte 1 (LSB): 0x%02h", $time, r_captured_byte);
 
     #10;
     $display("[%0t] Test sequence finished", $time);
