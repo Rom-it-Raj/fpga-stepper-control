@@ -5,22 +5,22 @@
 
         +----------Local Count, excluding submodules.
         | 
-      405 wires
-      950 wire bits
-      405 public wires
-      950 public wire bits
+      468 wires
+     1082 wire bits
+      468 public wires
+     1082 public wire bits
        14 ports
        14 port bits
-      439 cells
-       25   CARRY4
+      480 cells
+       33   CARRY4
        46   FDCE
         4   FDPE
-      128   FDRE
+      142   FDRE
         1   FDSE
-       23   INV
-       36   LUT2
-       26   LUT3
-       46   LUT4
-       54   LUT5
-       50   LUT6
+       39   INV
+       28   LUT2
+       14   LUT3
+       51   LUT4
+       69   LUT5
+       53   LUT6
 

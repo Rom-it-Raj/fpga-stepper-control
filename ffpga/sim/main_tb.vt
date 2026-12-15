@@ -128,7 +128,6 @@ module main_tb;
     UART_SEND_BYTE({4'h5, 4'h0});
     UART_SEND_BYTE(8'hFF);
     UART_SEND_BYTE(8'hFF);
-    $display("[%0t] Wrote 0xFFFF to mem0", $time);
     DUMP_CONFIG_MEMORY;
 
     // 2. Enter EXEC (4'hC0)
