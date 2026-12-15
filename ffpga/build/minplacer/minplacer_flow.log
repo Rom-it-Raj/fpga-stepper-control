@@ -1,7 +1,7 @@
 
 
 
-MINPLACER FLOW STARTS Wed Dec 16 03:23:12 2026
+MINPLACER FLOW STARTS Wed Dec 16 03:56:50 2026
 PARRAY=32x32
 TILE_SIZE=1,1
 MODULE_NAME=main
@@ -25,121 +25,89 @@ VERIFY=0
 [                                                  ][    1] Running placer flow WLTD (666).
 [              minplacer/00001_pa01_00001_character][    1] Step character
 [              minplacer/00001_pa01_00001_character][    1] Step MinPlacerChar minplacer_skip_dont_place=0 do_shortfd=0 do_shortfd_aggressive=0 do_precomb=0 do_precomb_aggressive=0 do_chain_to_tree=0 do_used_rbb_vacan=0 do_rep=1 do_reloc=0 do_repack=0 do_swabsorb=0 do_rplan=1
-[              minplacer/00001_pa01_00001_character][    2] RbbUsage=76 PrePlaceTiming=45901.
-[                  minplacer/00001_pa01_00002_setup][    2] Step setup
-[                  minplacer/00001_pa01_00002_setup][    2] Step setup ends.
-[                     minplacer/00001_pa01_00003_wl][    2] Step wl
-[                     minplacer/00001_pa01_00003_wl][   32] Step wl returns 0. (timing=6291 cg=0)
-[                     minplacer/00001_pa01_00003_wl][   32] Updating timing 6291 vs 2147483647.
-[                 minplacer/00001_pa01_00004_repopt][   32] Step repopt
-[                 minplacer/00001_pa01_00004_repopt][   42] Step repopt returns 0. (timing=6291 cg=0)
-[                 minplacer/00001_pa01_00004_repopt][   42] Step has netlist change. (timing=6291 cg=0)
-[                 minplacer/00001_pa01_00004_repopt][   42] Updating timing 6291 vs 6291.
-[      minplacer/00001_pa01_00005_committing_nledit][   42] Step committing_nledit
-[       minplacer/00001_pa01_00006_committed_nledit][   42] Step committed_nledit
-[       minplacer/00001_pa01_00006_committed_nledit][   43] Step setup ends.
-[       minplacer/00001_pa01_00006_committed_nledit][   43] Updating timing 6291 vs 6291.
-[                  minplacer/00001_pa01_00007_repwl][   43] Step repwl
-[                  minplacer/00001_pa01_00007_repwl][   53] Step repwl returns 0. (timing=6333 cg=0)
-[                  minplacer/00001_pa01_00007_repwl][   53] Updating timing 6333 vs 6291.
-[                   minplacer/00001_pa01_00008_post][   53] Step post
-[                   minplacer/00001_pa01_00008_post][   83] Step post returns 0. (timing=10928R cg=0)
-[                   minplacer/00001_pa01_00008_post][   83] Updating timing 10928R vs 6333.
-[                  minplacer/00001_pa01_00009_rplan][   83] Step rplan
-[                  minplacer/00001_pa01_00009_rplan][   88] Step rplan returns 0. (timing=10928R cg=50)
-[                  minplacer/00001_pa01_00009_rplan][   88] Updating timing 10928R vs 10928R.
-[                                                  ][   88] Running placer flow WLTD ends with TRUE.
-[                  minplacer/00001_pa01_00009_rplan][   88] Placer job(1) finished okay with timing=10928.
-[                                                  ][    1] Running placer flow WLTD (666).
-[              minplacer/00003_pa03_00001_character][    1] Step character
-[              minplacer/00003_pa03_00001_character][    2] Step MinPlacerChar minplacer_skip_dont_place=0 do_shortfd=0 do_shortfd_aggressive=0 do_precomb=0 do_precomb_aggressive=0 do_chain_to_tree=0 do_used_rbb_vacan=0 do_rep=1 do_reloc=0 do_repack=0 do_swabsorb=0 do_rplan=1
-[              minplacer/00003_pa03_00001_character][    2] RbbUsage=76 PrePlaceTiming=45901.
-[                  minplacer/00003_pa03_00002_setup][    2] Step setup
-[                  minplacer/00003_pa03_00002_setup][    3] Step setup ends.
-[                     minplacer/00003_pa03_00003_wl][    3] Step wl
-[                     minplacer/00003_pa03_00003_wl][   40] Step wl returns 0. (timing=6394 cg=0)
-[                     minplacer/00003_pa03_00003_wl][   40] Updating timing 6394 vs 2147483647.
-[                 minplacer/00003_pa03_00004_repopt][   40] Step repopt
-[                 minplacer/00003_pa03_00004_repopt][   50] Step repopt returns 0. (timing=6394 cg=0)
-[                 minplacer/00003_pa03_00004_repopt][   50] Step has netlist change. (timing=6394 cg=0)
-[                 minplacer/00003_pa03_00004_repopt][   50] Updating timing 6394 vs 6394.
-[      minplacer/00003_pa03_00005_committing_nledit][   50] Step committing_nledit
-[       minplacer/00003_pa03_00006_committed_nledit][   50] Step committed_nledit
-[       minplacer/00003_pa03_00006_committed_nledit][   50] Step setup ends.
-[       minplacer/00003_pa03_00006_committed_nledit][   50] Updating timing 6394 vs 6394.
-[                  minplacer/00003_pa03_00007_repwl][   50] Step repwl
-[                  minplacer/00003_pa03_00007_repwl][   60] Step repwl returns 0. (timing=6394 cg=0)
-[                  minplacer/00003_pa03_00007_repwl][   60] Updating timing 6394 vs 6394.
-[                   minplacer/00003_pa03_00008_post][   60] Step post
-[                   minplacer/00003_pa03_00008_post][   85] Step post returns 0. (timing=10982R cg=0)
-[                   minplacer/00003_pa03_00008_post][   85] Updating timing 10982R vs 6394.
-[                  minplacer/00003_pa03_00009_rplan][   85] Step rplan
-[                  minplacer/00003_pa03_00009_rplan][   95] Step rplan returns 0. (timing=10982R cg=50)
-[                  minplacer/00003_pa03_00009_rplan][   95] Updating timing 10982R vs 10982R.
-[                                                  ][   95] Running placer flow WLTD ends with TRUE.
-[                  minplacer/00003_pa03_00009_rplan][   95] Placer job(3) finished okay with timing=10982.
+[              minplacer/00001_pa01_00001_character][    1] RbbUsage=85 PrePlaceTiming=49628.
+[                  minplacer/00001_pa01_00002_setup][    1] Step setup
+[                  minplacer/00001_pa01_00002_setup][    3] Step setup ends.
+[                     minplacer/00001_pa01_00003_wl][    3] Step wl
+[                     minplacer/00001_pa01_00003_wl][   28] Step wl returns 0. (timing=6471 cg=0)
+[                     minplacer/00001_pa01_00003_wl][   28] Updating timing 6471 vs 2147483647.
+[                 minplacer/00001_pa01_00004_repopt][   28] Step repopt
+[                 minplacer/00001_pa01_00004_repopt][   38] Step repopt returns 0. (timing=6471 cg=0)
+[                 minplacer/00001_pa01_00004_repopt][   38] Step has no netlist change.
+[                   minplacer/00001_pa01_00005_post][   38] Step post
+[                   minplacer/00001_pa01_00005_post][   43] Step post returns 0. (timing=11259R cg=0)
+[                   minplacer/00001_pa01_00005_post][   43] Updating timing 11259R vs 6471.
+[                  minplacer/00001_pa01_00006_rplan][   43] Step rplan
+[                  minplacer/00001_pa01_00006_rplan][   48] Step rplan returns 0. (timing=11259R cg=50)
+[                  minplacer/00001_pa01_00006_rplan][   48] Updating timing 11259R vs 11259R.
+[                                                  ][   48] Running placer flow WLTD ends with TRUE.
+[                  minplacer/00001_pa01_00006_rplan][   48] Placer job(1) finished okay with timing=11259.
 [                                                  ][    1] Running placer flow WLTD (666).
 [              minplacer/00000_pa00_00001_character][    1] Step character
-[              minplacer/00000_pa00_00001_character][    3] Step MinPlacerChar minplacer_skip_dont_place=0 do_shortfd=0 do_shortfd_aggressive=0 do_precomb=0 do_precomb_aggressive=0 do_chain_to_tree=0 do_used_rbb_vacan=0 do_rep=1 do_reloc=0 do_repack=0 do_swabsorb=0 do_rplan=1
-[              minplacer/00000_pa00_00001_character][    3] RbbUsage=76 PrePlaceTiming=45901.
-[                  minplacer/00000_pa00_00002_setup][    3] Step setup
-[                  minplacer/00000_pa00_00002_setup][    5] Step setup ends.
-[                     minplacer/00000_pa00_00003_wl][    5] Step wl
-[                     minplacer/00000_pa00_00003_wl][   35] Step wl returns 0. (timing=6033 cg=0)
-[                     minplacer/00000_pa00_00003_wl][   35] Updating timing 6033 vs 2147483647.
-[                 minplacer/00000_pa00_00004_repopt][   35] Step repopt
-[                 minplacer/00000_pa00_00004_repopt][   45] Step repopt returns 0. (timing=6033 cg=0)
-[                 minplacer/00000_pa00_00004_repopt][   45] Step has netlist change. (timing=6033 cg=0)
-[                 minplacer/00000_pa00_00004_repopt][   45] Updating timing 6033 vs 6033.
-[      minplacer/00000_pa00_00005_committing_nledit][   45] Step committing_nledit
-[       minplacer/00000_pa00_00006_committed_nledit][   45] Step committed_nledit
-[       minplacer/00000_pa00_00006_committed_nledit][   45] Step setup ends.
-[       minplacer/00000_pa00_00006_committed_nledit][   45] Updating timing 6033 vs 6033.
-[                  minplacer/00000_pa00_00007_repwl][   45] Step repwl
-[                  minplacer/00000_pa00_00007_repwl][   55] Step repwl returns 0. (timing=6180 cg=0)
-[                  minplacer/00000_pa00_00007_repwl][   55] Updating timing 6180 vs 6033.
-[                   minplacer/00000_pa00_00008_post][   55] Step post
-[                   minplacer/00000_pa00_00008_post][   90] Step post returns 0. (timing=10725R cg=0)
-[                   minplacer/00000_pa00_00008_post][   90] Updating timing 10725R vs 6180.
-[                  minplacer/00000_pa00_00009_rplan][   90] Step rplan
-[                  minplacer/00000_pa00_00009_rplan][  100] Step rplan returns 0. (timing=10725R cg=50)
-[                  minplacer/00000_pa00_00009_rplan][  100] Updating timing 10725R vs 10725R.
-[                                                  ][  100] Running placer flow WLTD ends with TRUE.
-[                  minplacer/00000_pa00_00009_rplan][  100] Placer job(0) finished okay with timing=10725.
+[              minplacer/00000_pa00_00001_character][    1] Step MinPlacerChar minplacer_skip_dont_place=0 do_shortfd=0 do_shortfd_aggressive=0 do_precomb=0 do_precomb_aggressive=0 do_chain_to_tree=0 do_used_rbb_vacan=0 do_rep=1 do_reloc=0 do_repack=0 do_swabsorb=0 do_rplan=1
+[              minplacer/00000_pa00_00001_character][    1] RbbUsage=85 PrePlaceTiming=49628.
+[                  minplacer/00000_pa00_00002_setup][    1] Step setup
+[                  minplacer/00000_pa00_00002_setup][    2] Step setup ends.
+[                     minplacer/00000_pa00_00003_wl][    2] Step wl
+[                     minplacer/00000_pa00_00003_wl][   27] Step wl returns 0. (timing=6509 cg=0)
+[                     minplacer/00000_pa00_00003_wl][   27] Updating timing 6509 vs 2147483647.
+[                 minplacer/00000_pa00_00004_repopt][   27] Step repopt
+[                 minplacer/00000_pa00_00004_repopt][   37] Step repopt returns 0. (timing=6509 cg=0)
+[                 minplacer/00000_pa00_00004_repopt][   37] Step has no netlist change.
+[                   minplacer/00000_pa00_00005_post][   37] Step post
+[                   minplacer/00000_pa00_00005_post][   47] Step post returns 0. (timing=11436R cg=0)
+[                   minplacer/00000_pa00_00005_post][   47] Updating timing 11436R vs 6509.
+[                  minplacer/00000_pa00_00006_rplan][   47] Step rplan
+[                  minplacer/00000_pa00_00006_rplan][   57] Step rplan returns 0. (timing=11436R cg=50)
+[                  minplacer/00000_pa00_00006_rplan][   57] Updating timing 11436R vs 11436R.
+[                                                  ][   57] Running placer flow WLTD ends with TRUE.
+[                  minplacer/00000_pa00_00006_rplan][   57] Placer job(0) finished okay with timing=11436.
 [                                                  ][    1] Running placer flow WLTD (666).
 [              minplacer/00002_pa02_00001_character][    1] Step character
-[              minplacer/00002_pa02_00001_character][    2] Step MinPlacerChar minplacer_skip_dont_place=0 do_shortfd=0 do_shortfd_aggressive=0 do_precomb=0 do_precomb_aggressive=0 do_chain_to_tree=0 do_used_rbb_vacan=0 do_rep=1 do_reloc=0 do_repack=0 do_swabsorb=0 do_rplan=1
-[              minplacer/00002_pa02_00001_character][    2] RbbUsage=76 PrePlaceTiming=45901.
-[                  minplacer/00002_pa02_00002_setup][    2] Step setup
-[                  minplacer/00002_pa02_00002_setup][    4] Step setup ends.
-[                     minplacer/00002_pa02_00003_wl][    4] Step wl
-[                     minplacer/00002_pa02_00003_wl][   30] Step wl returns 0. (timing=6239 cg=0)
-[                     minplacer/00002_pa02_00003_wl][   30] Updating timing 6239 vs 2147483647.
-[                 minplacer/00002_pa02_00004_repopt][   30] Step repopt
-[                 minplacer/00002_pa02_00004_repopt][   40] Step repopt returns 0. (timing=6239 cg=0)
-[                 minplacer/00002_pa02_00004_repopt][   40] Step has netlist change. (timing=6239 cg=0)
-[                 minplacer/00002_pa02_00004_repopt][   40] Updating timing 6239 vs 6239.
-[      minplacer/00002_pa02_00005_committing_nledit][   40] Step committing_nledit
-[       minplacer/00002_pa02_00006_committed_nledit][   40] Step committed_nledit
-[       minplacer/00002_pa02_00006_committed_nledit][   40] Step setup ends.
-[       minplacer/00002_pa02_00006_committed_nledit][   40] Updating timing 6239 vs 6239.
-[                  minplacer/00002_pa02_00007_repwl][   40] Step repwl
-[                  minplacer/00002_pa02_00007_repwl][   45] Step repwl returns 0. (timing=6269 cg=0)
-[                  minplacer/00002_pa02_00007_repwl][   45] Updating timing 6269 vs 6239.
-[                   minplacer/00002_pa02_00008_post][   45] Step post
-[                   minplacer/00002_pa02_00008_post][   95] Step post returns 0. (timing=10714R cg=0)
-[                   minplacer/00002_pa02_00008_post][   95] Updating timing 10714R vs 6269.
-[                  minplacer/00002_pa02_00009_rplan][   95] Step rplan
-[                  minplacer/00002_pa02_00009_rplan][  105] Step rplan returns 0. (timing=10714R cg=50)
-[                  minplacer/00002_pa02_00009_rplan][  105] Updating timing 10714R vs 10714R.
-[                                                  ][  105] Running placer flow WLTD ends with TRUE.
-[                  minplacer/00002_pa02_00009_rplan][  105] Placer job(2) finished okay with timing=10714.
-[                                                  ][  106] End 4 jobs with 1 being accepted: [2,expjob_2]=minplacer/00002_pa02_00009_rplan
-[                                                  ][  106] End 4 jobs with 3 being abandoned: [0,expjob_0]=minplacer/00000_pa00_00009_rplan [1,expjob_1]=minplacer/00001_pa01_00009_rplan [3,expjob_3]=minplacer/00003_pa03_00009_rplan
-[                                                  ][  106] Running placer flow EXP receives (2).
-[                  minplacer/00002_pa02_00009_rplan][  106] Updating timing 10714R vs 2147483647.
-[                                                  ][  106] Running placer flow EXP ends with [minplacer/00002_pa02_00009_rplan] timing=10714.
-[                  minplacer/00002_pa02_00009_rplan][  106] Step readback plc starts.
-[                  minplacer/00002_pa02_00009_rplan][  106] Step readback plc ended.
+[              minplacer/00002_pa02_00001_character][    1] Step MinPlacerChar minplacer_skip_dont_place=0 do_shortfd=0 do_shortfd_aggressive=0 do_precomb=0 do_precomb_aggressive=0 do_chain_to_tree=0 do_used_rbb_vacan=0 do_rep=1 do_reloc=0 do_repack=0 do_swabsorb=0 do_rplan=1
+[              minplacer/00002_pa02_00001_character][    1] RbbUsage=85 PrePlaceTiming=49628.
+[                  minplacer/00002_pa02_00002_setup][    1] Step setup
+[                  minplacer/00002_pa02_00002_setup][    2] Step setup ends.
+[                     minplacer/00002_pa02_00003_wl][    2] Step wl
+[                     minplacer/00002_pa02_00003_wl][   28] Step wl returns 0. (timing=6494 cg=0)
+[                     minplacer/00002_pa02_00003_wl][   28] Updating timing 6494 vs 2147483647.
+[                 minplacer/00002_pa02_00004_repopt][   28] Step repopt
+[                 minplacer/00002_pa02_00004_repopt][   38] Step repopt returns 0. (timing=6494 cg=0)
+[                 minplacer/00002_pa02_00004_repopt][   38] Step has no netlist change.
+[                   minplacer/00002_pa02_00005_post][   38] Step post
+[                   minplacer/00002_pa02_00005_post][   53] Step post returns 0. (timing=11093R cg=0)
+[                   minplacer/00002_pa02_00005_post][   53] Updating timing 11093R vs 6494.
+[                  minplacer/00002_pa02_00006_rplan][   53] Step rplan
+[                  minplacer/00002_pa02_00006_rplan][   63] Step rplan returns 0. (timing=11093R cg=50)
+[                  minplacer/00002_pa02_00006_rplan][   63] Updating timing 11093R vs 11093R.
+[                                                  ][   63] Running placer flow WLTD ends with TRUE.
+[                  minplacer/00002_pa02_00006_rplan][   63] Placer job(2) finished okay with timing=11093.
+[                                                  ][    1] Running placer flow WLTD (666).
+[              minplacer/00003_pa03_00001_character][    1] Step character
+[              minplacer/00003_pa03_00001_character][    1] Step MinPlacerChar minplacer_skip_dont_place=0 do_shortfd=0 do_shortfd_aggressive=0 do_precomb=0 do_precomb_aggressive=0 do_chain_to_tree=0 do_used_rbb_vacan=0 do_rep=1 do_reloc=0 do_repack=0 do_swabsorb=0 do_rplan=1
+[              minplacer/00003_pa03_00001_character][    1] RbbUsage=85 PrePlaceTiming=49628.
+[                  minplacer/00003_pa03_00002_setup][    1] Step setup
+[                  minplacer/00003_pa03_00002_setup][    2] Step setup ends.
+[                     minplacer/00003_pa03_00003_wl][    2] Step wl
+[                     minplacer/00003_pa03_00003_wl][   28] Step wl returns 0. (timing=6440 cg=0)
+[                     minplacer/00003_pa03_00003_wl][   28] Updating timing 6440 vs 2147483647.
+[                 minplacer/00003_pa03_00004_repopt][   28] Step repopt
+[                 minplacer/00003_pa03_00004_repopt][   38] Step repopt returns 0. (timing=6440 cg=0)
+[                 minplacer/00003_pa03_00004_repopt][   38] Step has no netlist change.
+[                   minplacer/00003_pa03_00005_post][   38] Step post
+[                   minplacer/00003_pa03_00005_post][   68] Step post returns 0. (timing=11066R cg=0)
+[                   minplacer/00003_pa03_00005_post][   68] Updating timing 11066R vs 6440.
+[                  minplacer/00003_pa03_00006_rplan][   68] Step rplan
+[                  minplacer/00003_pa03_00006_rplan][   78] Step rplan returns 0. (timing=11066R cg=50)
+[                  minplacer/00003_pa03_00006_rplan][   78] Updating timing 11066R vs 11066R.
+[                                                  ][   78] Running placer flow WLTD ends with TRUE.
+[                  minplacer/00003_pa03_00006_rplan][   78] Placer job(3) finished okay with timing=11066.
+[                                                  ][   78] End 4 jobs with 1 being accepted: [3,expjob_3]=minplacer/00003_pa03_00006_rplan
+[                                                  ][   78] End 4 jobs with 3 being abandoned: [2,expjob_2]=minplacer/00002_pa02_00006_rplan [1,expjob_1]=minplacer/00001_pa01_00006_rplan [0,expjob_0]=minplacer/00000_pa00_00006_rplan
+[                                                  ][   78] Running placer flow EXP receives (3).
+[                  minplacer/00003_pa03_00006_rplan][   78] Updating timing 11066R vs 2147483647.
+[                                                  ][   78] Running placer flow EXP ends with [minplacer/00003_pa03_00006_rplan] timing=11066.
+[                  minplacer/00003_pa03_00006_rplan][   78] Step readback plc starts.
+[                  minplacer/00003_pa03_00006_rplan][   78] Step readback plc ended.
 MINPLACER FLOW QORSTAT REP=0 BUF=0 PPP=0 COMB=0 SHORTFD=0 RELOC=0 SWABSORB=0 PREABSORB=0
-MINPLACER FLOW ENDS RET=PASS Wed Dec 16 03:24:57 2026
+MINPLACER FLOW ENDS RET=PASS Wed Dec 16 03:58:07 2026

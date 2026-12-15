@@ -1,26 +1,20 @@
-PrePlaceDly=45901
-#PLC_RUNDIR=minplacer/00000_pa00_00003_wl timing=6033 cg=0
-PlaceDly=6033
-TWL=37890
+PrePlaceDly=49628
+#PLC_RUNDIR=minplacer/00000_pa00_00003_wl timing=6509 cg=0
+PlaceDly=6509
+TWL=40680
 PEAKMEM=1305MB
-#PLC_RUNDIR=minplacer/00000_pa00_00004_repopt timing=6033 cg=0
-PlaceDly=6033
-TWL=37890
+#PLC_RUNDIR=minplacer/00000_pa00_00004_repopt timing=6509 cg=0
+PlaceDly=6509
+TWL=40680
 PEAKMEM=1338MB
-#NLEDIT=minplacer/00000_pa00_00004_repopt/minplacer_nledit.txt
-REP=1
-#PLC_RUNDIR=minplacer/00000_pa00_00007_repwl timing=6180 cg=0
-PlaceDly=6180
-TWL=37110
-PEAKMEM=1338MB
-#PLC_RUNDIR=minplacer/00000_pa00_00008_post timing=10725 cg=0
-PostIter=11
-PlaceDly=10725
-TWL=41220
+#PLC_RUNDIR=minplacer/00000_pa00_00005_post timing=11436 cg=0
+PostIter=7
+PlaceDly=11436
+TWL=41760
 PEAKMEM=1415MB
-TotPostIter=11
-#PLC_RUNDIR=minplacer/00000_pa00_00009_rplan timing=10725 cg=50
+TotPostIter=7
+#PLC_RUNDIR=minplacer/00000_pa00_00006_rplan timing=11436 cg=50
 FinderPnRatio=50
 FinderPnIter=0
-PlaceDly=10725
+PlaceDly=11436
 PEAKMEM=1374MB

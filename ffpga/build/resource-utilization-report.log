@@ -3,16 +3,16 @@
 
     Resource usage:
 
-        CLB LUT5s:    389/1120 (34.73%)
-            Lut5:                          389 (34.73%)
+        CLB LUT5s:    413/1120 (36.88%)
+            Lut5:                          413 (36.88%)
             Lut5 for Shift-register:       0 (0.00%)
             Lut5 for Distributed memory:   0 (0.00%)
 
-        FFs:    183
-        CLB FFs: 179/1120 (15.98%)
+        FFs:    197
+        CLB FFs: 193/1120 (17.23%)
         IOB FFs: 4/736 (0.54%)
 
-        CLBs:      77/140 (55.00%)
+        CLBs:      85/140 (60.71%)
         Tiles:     1/1 (100.00%)
 
         RTL Input ports:     3 
@@ -24,7 +24,7 @@
         4k BRAMs:    0/8 (0.00%)
 
         1 Clock
-           Clock 0: net     3, clock, Fanout: 66 CLBs
+           Clock 0: net     3, clock, Fanout: 74 CLBs
            Total 1 unique clocks
 
 ####   Resource Utilization Complete   ####
@@ -33,10 +33,10 @@ TILE-REQ:		0		0		0		1
                        184 IOBs
                        140 Logic 6-LUT CLBs
                               40 CLBs support RAM/SR
-Usage of Logic CLBs is 54.3%.
+Usage of Logic CLBs is 60.7%.
     Logic-Memory CLB for RAM/Shift-Register is 0.0%.
-Usage of LUTs is 49.8%.
-    dual-LUTs is 11.6%.
-Usage of FF is 26.2%.
-    dual-FF is 5.7%.
+Usage of LUTs is 54.8%.
+    dual-LUTs is 12.3%.
+Usage of FF is 29.8%.
+    dual-FF is 4.6%.
 Usage of IO CLB is 4.3%.
