@@ -83,46 +83,47 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   wire [1:0] DATA2_LUT2_O_I1;
   (* src = "../src/main.v:27.16-27.23" *)
   wire [7:0] TX_DATA;
+  wire TX_DATA_FDRE_Q_CE;
   (* src = "../src/main.v:98.16-98.25" *)
   wire [13:0] counter_A;
-  wire counter_A_CARRY4_S_1_CO;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_1_CO_1;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_1_CO_2;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_1_CO_3;
-  wire counter_A_CARRY4_S_2_CO;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_2_CO_1;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_2_CO_2;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_2_CO_3;
-  wire counter_A_CARRY4_S_3_CO;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_3_CO_1;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_3_CO_2;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_3_CO_3;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_3_O;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_CO;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_CO_1;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_CO_2;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_CO_3;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_O;
-  (* unused_bits = "0" *)
-  wire counter_A_CARRY4_S_O_1;
   (* force_downto = 32'd1 *)
-  (* src = "../src/main.v:227.34-227.47|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:112.26-112.27" *)
+  (* src = "../src/main.v:227.42-227.55|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:112.26-112.27" *)
   wire [13:0] counter_A_FDRE_Q_D;
+  wire counter_A_FDRE_Q_D_CARRY4_O_1_CO;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_1_CO_1;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_1_CO_2;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_1_CO_3;
+  wire counter_A_FDRE_Q_D_CARRY4_O_2_CO;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_2_CO_1;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_2_CO_2;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_2_CO_3;
+  wire counter_A_FDRE_Q_D_CARRY4_O_3_CO;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_3_CO_1;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_3_CO_2;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_3_CO_3;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_3_O;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_CO;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_CO_1;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_CO_2;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_CO_3;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_O;
+  (* unused_bits = "0" *)
+  wire counter_A_FDRE_Q_D_CARRY4_O_O_1;
   wire counter_A_FDRE_Q_R;
   (* src = "../src/main.v:294.15-294.32" *)
   wire [1:0] delay_A_clk_pulse;
@@ -138,28 +139,28 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   wire dir_B;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] dir_B_LUT6_I1_O;
+  wire [5:0] dir_B_LUT6_I2_O;
   (* force_downto = 32'd1 *)
   (* src = "../src/main.v:170.64-170.64|../src/main.v:166.33-172.40|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/techmap.v:137.23-137.24" *)
-  wire [7:0] dir_B_LUT6_I1_O_LUT6_I4_O;
+  wire [7:0] dir_B_LUT6_I2_O_LUT6_I4_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1_I4;
+  wire [5:0] dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1_I4;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2_I4;
+  wire [5:0] dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2_I4;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3_I4;
+  wire [5:0] dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3_I4;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4_I4;
+  wire [5:0] dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4_I4;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5_I4;
+  wire [5:0] dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5_I4;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_I4;
+  wire [5:0] dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6_I4;
   (* src = "../src/main.v:29.16-29.26" *)
   wire i_tx_start;
   wire i_tx_start_FDRE_Q_D;
@@ -179,6 +180,10 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [2:0] i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3;
   wire i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3;
+  wire i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D;
   (* invertible_pin = "IS_D_INVERTED" *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:198.3-206.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
   wire i_tx_start_LUT2_I0_I1;
@@ -186,451 +191,393 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1;
-  (* invertible_pin = "IS_D_INVERTED" *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_1;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_2;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_3;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_CO;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_CO_1;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_CO_2;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_CO_3;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_1;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_2;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1_I0;
-  (* invertible_pin = "IS_D_INVERTED" *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1_O;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_2;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_3;
-  (* invertible_pin = "IS_D_INVERTED" *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O_1;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_S;
-  (* invertible_pin = "IS_D_INVERTED" *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_O;
-  (* invertible_pin = "IS_D_INVERTED" *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_3_O;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_2;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_3;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O_2;
-  (* invertible_pin = "IS_D_INVERTED" *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1_LUT4_I2_O;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_2;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [0:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O_I4;
+  wire [5:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_CO;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_CO_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_CO_2;
+  wire [0:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I_FDCE_Q_D;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O;
+  wire [0:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_I2;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1_I3;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2_LUT4_I2_O;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_3;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2_I3;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO_1;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO_2;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO_3;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_O;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_S;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [0:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_FDCE_Q_D;
+  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_CO;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_CO_1;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_CO_2;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_CO_3;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_O;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_O_1;
+  (* unused_bits = "0" *)
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_O_2;
+  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [0:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_FDCE_Q_D;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_INV_I_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O_I3;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O_I3;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO_2;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO_3;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_O;
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_2;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_3;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O_2;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_2;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_3;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O_1;
-  (* unused_bits = "0" *)
-  wire i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O_2;
+  wire [4:0] i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q;
   (* src = "../src/main.v:85.10-85.25" *)
   wire indefinite_mode;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [3:0] indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [3:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2;
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_2;
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_3;
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_3;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_3;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_3;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3;
-  wire [7:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_3;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_3;
-  wire [7:0] indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O;
-  wire indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_S;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI_CARRY4_CO_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI_CARRY4_CO_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI_CARRY4_CO_CO_2;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_3;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI_CO_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI_CO_3;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_CO_2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_3;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_1;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_2;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_3;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_3;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_CO_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_CO_3;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_3;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_1;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_2;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_3;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_2;
-  wire [7:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_1;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_2;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_3;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_CO_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_CO_2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [3:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2;
-  (* unused_bits = "0" *)
-  wire [7:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_3;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_1;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [3:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_2;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_3;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O_1;
-  (* unused_bits = "0" *)
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O_2;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_1;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_2;
-  wire indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_S;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_I1_LUT5_O_I4;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O_I4;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O_I4;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1_I4;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2_I4;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3_I4;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_I4;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [5:0] indefinite_mode_LUT6_I0_O;
   (* src = "../src/main.v:74.23-74.27" *)
   wire [15:0] mem0;
+  wire mem0_FDRE_Q_CE;
   (* src = "../src/main.v:74.33-74.37" *)
   wire [15:0] mem1;
   wire mem1_FDRE_Q_15_D;
   wire mem1_FDRE_Q_9_CE;
-  wire mem1_FDRE_Q_CE;
+  (* unused_bits = "0" *)
+  wire [7:0] mem1_FDRE_Q_9_D;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_1_I3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_2_I3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_3_I3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_4_I3;
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [3:0] mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_2;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_3;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_O;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_O_1;
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_S;
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [3:0] mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_2;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_3;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_2;
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S;
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_1;
+  wire mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_2;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_1;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_2;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_3;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_1;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_2;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_3;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI_CO;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI_CO_1;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI_CO_2;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI_CO_3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_1;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_2;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_3;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_1;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_2;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_3;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_CO;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_CO_1;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_CO_2;
+  (* unused_bits = "0" *)
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_CO_3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_2;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_3;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_1;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_2;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_2;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_3;
+  wire [7:0] mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_1;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_2;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_3;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_1;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_2;
+  wire mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_3;
   (* src = "../src/main.v:74.43-74.47" *)
   wire [15:0] mem2;
   (* src = "../src/main.v:74.53-74.57" *)
   wire [15:0] mem3;
-  wire mem3_FDRE_Q_9_CE;
-  wire mem3_FDRE_Q_CE;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [4:0] mem3_FDRE_Q_CE_LUT5_O_I2;
   (* src = "../src/main.v:74.63-74.67" *)
   wire [15:0] mem4;
+  wire mem4_FDRE_Q_CE;
   (* src = "../src/main.v:28.16-28.25" *)
   wire [7:0] o_rx_data;
   (* src = "../src/main.v:75.15-75.25" *)
   wire [2:0] read_state;
   wire read_state_FDRE_Q_CE;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [0:0] read_state_FDRE_Q_CE_LUT5_O_I3;
+  (* invertible_pin = "IS_D_INVERTED" *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:226.3-234.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I3_FDCE_Q_D;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [5:0] read_state_FDRE_Q_CE_LUT5_O_I4;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [3:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2;
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_1;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_2;
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_1;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_2;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_3;
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_1;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_2;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_3;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_1;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_2;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_2;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3;
+  wire [7:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_2;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_3;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2;
+  wire [7:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O;
+  (* unused_bits = "0" *)
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_3;
+  wire read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_S;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_1_I4;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_2_I4;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_I4;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [5:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_1_I4;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_2_I4;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_I4;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [3:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2_I2;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [5:0] read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2_I4;
   wire read_state_FDRE_Q_D;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [1:0] read_state_FDRE_Q_D_LUT2_O_I1;
   (* src = "../src/main.v:99.9-99.17" *)
   wire ripple_A;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [3:0] ripple_A_LUT6_I2_O;
   (* src = "../src/main.v:99.23-99.31" *)
   wire ripple_B;
   wire ripple_B_FDRE_Q_CE;
@@ -672,29 +619,18 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [3:0] started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O;
-  wire started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O;
-  wire started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O;
-  wire started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O;
-  wire started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O;
-  wire started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [0:0] started_transaction_FDSE_Q_D_LUT5_O_I4;
-  (* invertible_pin = "IS_D_INVERTED" *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:226.3-234.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
-  wire started_transaction_FDSE_Q_D_LUT5_O_I4_FDCE_Q_D;
   (* src = "../src/main.v:55.15-55.20" *)
   wire [1:0] state;
   wire state_FDRE_Q_CE;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] state_FDRE_Q_CE_LUT6_O_I5;
+  wire [3:0] state_FDRE_Q_CE_LUT4_O_I3;
   (* force_downto = 32'd1 *)
   (* src = "../src/main.v:219.20-219.20|../src/main.v:116.13-282.20|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/techmap.v:137.23-137.24" *)
   wire [1:0] state_FDRE_Q_D;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] state_FDRE_Q_D_LUT6_O_1_I2;
+  wire [4:0] state_FDRE_Q_D_LUT5_O_I1;
   (* src = "../src/main.v:76.15-76.27" *)
   wire [3:0] temp_address;
   wire temp_address_FDRE_Q_CE;
@@ -750,12 +686,42 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O ;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [5:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q ;
+  wire [4:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q ;
   wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O ;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q ;
+  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_CO ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_CO_1 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_CO_2 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_CO_3 ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1 ;
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1_LUT4_I3_O ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_2 ;
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [3:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q ;
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D ;
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [0:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I ;
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I_FDCE_Q_D ;
   wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT2_I1_O ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [2:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT3_O_I1 ;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O ;
@@ -797,6 +763,66 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q_FDCE_Q_D ;
   (* unused_bits = "0" *)
   wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_2 ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 ;
+  (* invertible_pin = "IS_D_INVERTED" *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1_I0 ;
+  (* invertible_pin = "IS_D_INVERTED" *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1_O ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0 ;
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_1 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_2 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_3 ;
+  (* invertible_pin = "IS_D_INVERTED" *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O_1 ;
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_S ;
+  (* invertible_pin = "IS_D_INVERTED" *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_O ;
+  (* invertible_pin = "IS_D_INVERTED" *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_3_O ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_1 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_2 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_3 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O_1 ;
+  (* unused_bits = "0" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O_2 ;
+  (* invertible_pin = "IS_D_INVERTED" *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/cells_sim.v:686.9-686.10" *)
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q ;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [0:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O_I4 ;
   wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O ;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
@@ -805,37 +831,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [0:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I ;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [0:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0 ;
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_FDCE_Q_D ;
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_INV_I_O ;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [3:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O ;
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D ;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O_I3 ;
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D ;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O_I3 ;
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D ;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [1:0] \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3 ;
-  (* unused_bits = "0" *)
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO ;
-  (* unused_bits = "0" *)
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_1 ;
-  (* unused_bits = "0" *)
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_2 ;
-  (* unused_bits = "0" *)
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_3 ;
-  (* unused_bits = "0" *)
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O ;
-  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_LUT3_I2_O ;
+  wire \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_FDCE_Q_D ;
   (* hdlname = "transceiver uart_transmitter_trx_wrapper i_clk" *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:123.31-123.36|../lib/uart_transceiver.v:72.5-81.4" *)
   wire \transceiver.uart_transmitter_trx_wrapper.i_clk ;
@@ -861,10 +857,6 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [2:0] tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3;
   wire tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D;
-  (* force_downto = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
-  wire [2:0] tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3;
-  wire tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D;
   (* src = "../src/main.v:75.31-75.42" *)
   wire [2:0] write_state;
   wire write_state_FDRE_Q_CE;
@@ -874,9 +866,20 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [4:0] write_state_LUT2_I0_1_O;
+  wire write_state_LUT2_I0_1_O_LUT2_I0_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [4:0] write_state_LUT2_I0_1_O_LUT5_I4_1_I2;
+  wire write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O;
+  wire write_state_LUT2_I0_1_O_LUT5_I4_1_O;
+  wire write_state_LUT2_I0_1_O_LUT5_I4_O;
+  wire write_state_LUT2_I0_1_O_LUT6_I5_O;
   (* force_downto = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
   wire [1:0] write_state_LUT2_I0_O;
+  (* force_downto = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:30.21-30.22" *)
+  wire [3:0] write_state_LUT2_I0_O_LUT4_O_I3;
   wire write_state_LUT5_I0_1_O;
   wire write_state_LUT5_I0_O;
   (* module_not_derived = 32'd1 *)
@@ -925,7 +928,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   LUT5 #(
     .INIT(32'd8192)
   ) CLKB_EN_FDRE_Q_D_LUT5_O (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
     .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
     .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
     .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
@@ -977,7 +980,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(4'h4)
   ) DATA1_LUT2_O_I1_LUT2_I0_I1_LUT2_O (
     .I0(reset),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
     .O(DATA1_LUT2_O_I1_LUT2_I0_I1[1])
   );
   (* module_not_derived = 32'd1 *)
@@ -994,10 +997,10 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   LUT6 #(
     .INIT(64'h8421000000000000)
   ) DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O (
-    .I0(mem0[10]),
-    .I1(mem0[8]),
-    .I2(counter_A[12]),
-    .I3(counter_A[10]),
+    .I0(mem0[11]),
+    .I1(mem0[7]),
+    .I2(counter_A[13]),
+    .I3(counter_A[9]),
     .I4(DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4[4]),
     .I5(DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4[5]),
     .O(DATA1_LUT2_O_I1_LUT2_I0_O[1])
@@ -1007,11 +1010,23 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   LUT4 #(
     .INIT(16'h8421)
   ) DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4_LUT4_O (
-    .I0(mem0[7]),
+    .I0(mem0[8]),
     .I1(mem0[6]),
-    .I2(counter_A[9]),
+    .I2(counter_A[10]),
     .I3(counter_A[8]),
     .O(DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd2216755200)
+  ) DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4_LUT5_O (
+    .I0(mem0[10]),
+    .I1(mem0[9]),
+    .I2(counter_A[12]),
+    .I3(counter_A[11]),
+    .I4(ripple_B_FDRE_Q_D_LUT6_O_I4_LUT5_O_I4[4]),
+    .O(DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
@@ -1054,8 +1069,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) TX_DATA_FDRE_Q (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O),
-    .D(dir_B_LUT6_I1_O_LUT6_I4_O[7]),
+    .CE(TX_DATA_FDRE_Q_CE),
+    .D(dir_B_LUT6_I2_O_LUT6_I4_O[7]),
     .Q(TX_DATA[7]),
     .R(1'h0)
   );
@@ -1065,8 +1080,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) TX_DATA_FDRE_Q_1 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O),
-    .D(dir_B_LUT6_I1_O_LUT6_I4_O[6]),
+    .CE(TX_DATA_FDRE_Q_CE),
+    .D(dir_B_LUT6_I2_O_LUT6_I4_O[6]),
     .Q(TX_DATA[6]),
     .R(1'h0)
   );
@@ -1076,8 +1091,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) TX_DATA_FDRE_Q_2 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O),
-    .D(dir_B_LUT6_I1_O_LUT6_I4_O[5]),
+    .CE(TX_DATA_FDRE_Q_CE),
+    .D(dir_B_LUT6_I2_O_LUT6_I4_O[5]),
     .Q(TX_DATA[5]),
     .R(1'h0)
   );
@@ -1087,8 +1102,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) TX_DATA_FDRE_Q_3 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O),
-    .D(dir_B_LUT6_I1_O_LUT6_I4_O[4]),
+    .CE(TX_DATA_FDRE_Q_CE),
+    .D(dir_B_LUT6_I2_O_LUT6_I4_O[4]),
     .Q(TX_DATA[4]),
     .R(1'h0)
   );
@@ -1098,8 +1113,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) TX_DATA_FDRE_Q_4 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O),
-    .D(dir_B_LUT6_I1_O_LUT6_I4_O[3]),
+    .CE(TX_DATA_FDRE_Q_CE),
+    .D(dir_B_LUT6_I2_O_LUT6_I4_O[3]),
     .Q(TX_DATA[3]),
     .R(1'h0)
   );
@@ -1109,8 +1124,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) TX_DATA_FDRE_Q_5 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O),
-    .D(dir_B_LUT6_I1_O_LUT6_I4_O[2]),
+    .CE(TX_DATA_FDRE_Q_CE),
+    .D(dir_B_LUT6_I2_O_LUT6_I4_O[2]),
     .Q(TX_DATA[2]),
     .R(1'h0)
   );
@@ -1120,8 +1135,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) TX_DATA_FDRE_Q_6 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O),
-    .D(dir_B_LUT6_I1_O_LUT6_I4_O[1]),
+    .CE(TX_DATA_FDRE_Q_CE),
+    .D(dir_B_LUT6_I2_O_LUT6_I4_O[1]),
     .Q(TX_DATA[1]),
     .R(1'h0)
   );
@@ -1131,50 +1146,10 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) TX_DATA_FDRE_Q_7 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O),
-    .D(dir_B_LUT6_I1_O_LUT6_I4_O[0]),
+    .CE(TX_DATA_FDRE_Q_CE),
+    .D(dir_B_LUT6_I2_O_LUT6_I4_O[0]),
     .Q(TX_DATA[0]),
     .R(1'h0)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:227.34-227.47|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 counter_A_CARRY4_S (
-    .CI(counter_A_CARRY4_S_1_CO),
-    .CO({ counter_A_CARRY4_S_CO, counter_A_CARRY4_S_CO_1, counter_A_CARRY4_S_CO_2, counter_A_CARRY4_S_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ counter_A_CARRY4_S_O, counter_A_CARRY4_S_O_1, counter_A_FDRE_Q_D[13:12] }),
-    .S({ 2'h0, counter_A[13:12] })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:227.34-227.47|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 counter_A_CARRY4_S_1 (
-    .CI(counter_A_CARRY4_S_2_CO),
-    .CO({ counter_A_CARRY4_S_1_CO, counter_A_CARRY4_S_1_CO_1, counter_A_CARRY4_S_1_CO_2, counter_A_CARRY4_S_1_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O(counter_A_FDRE_Q_D[11:8]),
-    .S(counter_A[11:8])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:227.34-227.47|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 counter_A_CARRY4_S_2 (
-    .CI(counter_A_CARRY4_S_3_CO),
-    .CO({ counter_A_CARRY4_S_2_CO, counter_A_CARRY4_S_2_CO_1, counter_A_CARRY4_S_2_CO_2, counter_A_CARRY4_S_2_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O(counter_A_FDRE_Q_D[7:4]),
-    .S(counter_A[7:4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:227.34-227.47|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
-  CARRY4 counter_A_CARRY4_S_3 (
-    .CI(1'h0),
-    .CO({ counter_A_CARRY4_S_3_CO, counter_A_CARRY4_S_3_CO_1, counter_A_CARRY4_S_3_CO_2, counter_A_CARRY4_S_3_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h1),
-    .O({ counter_A_FDRE_Q_D[3:1], counter_A_CARRY4_S_3_O }),
-    .S({ counter_A[3:1], counter_A_FDRE_Q_D[0] })
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -1331,8 +1306,48 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .R(counter_A_FDRE_Q_R)
   );
   (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:227.42-227.55|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 counter_A_FDRE_Q_D_CARRY4_O (
+    .CI(counter_A_FDRE_Q_D_CARRY4_O_1_CO),
+    .CO({ counter_A_FDRE_Q_D_CARRY4_O_CO, counter_A_FDRE_Q_D_CARRY4_O_CO_1, counter_A_FDRE_Q_D_CARRY4_O_CO_2, counter_A_FDRE_Q_D_CARRY4_O_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ counter_A_FDRE_Q_D_CARRY4_O_O, counter_A_FDRE_Q_D_CARRY4_O_O_1, counter_A_FDRE_Q_D[13:12] }),
+    .S({ 2'h0, counter_A[13:12] })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:227.42-227.55|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 counter_A_FDRE_Q_D_CARRY4_O_1 (
+    .CI(counter_A_FDRE_Q_D_CARRY4_O_2_CO),
+    .CO({ counter_A_FDRE_Q_D_CARRY4_O_1_CO, counter_A_FDRE_Q_D_CARRY4_O_1_CO_1, counter_A_FDRE_Q_D_CARRY4_O_1_CO_2, counter_A_FDRE_Q_D_CARRY4_O_1_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O(counter_A_FDRE_Q_D[11:8]),
+    .S(counter_A[11:8])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:227.42-227.55|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 counter_A_FDRE_Q_D_CARRY4_O_2 (
+    .CI(counter_A_FDRE_Q_D_CARRY4_O_3_CO),
+    .CO({ counter_A_FDRE_Q_D_CARRY4_O_2_CO, counter_A_FDRE_Q_D_CARRY4_O_2_CO_1, counter_A_FDRE_Q_D_CARRY4_O_2_CO_2, counter_A_FDRE_Q_D_CARRY4_O_2_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O(counter_A_FDRE_Q_D[7:4]),
+    .S(counter_A[7:4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:227.42-227.55|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
+  CARRY4 counter_A_FDRE_Q_D_CARRY4_O_3 (
+    .CI(1'h0),
+    .CO({ counter_A_FDRE_Q_D_CARRY4_O_3_CO, counter_A_FDRE_Q_D_CARRY4_O_3_CO_1, counter_A_FDRE_Q_D_CARRY4_O_3_CO_2, counter_A_FDRE_Q_D_CARRY4_O_3_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h1),
+    .O({ counter_A_FDRE_Q_D[3:1], counter_A_FDRE_Q_D_CARRY4_O_3_O }),
+    .S({ counter_A[3:1], counter_A_FDRE_Q_D[0] })
+  );
+  (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV counter_A_INV_I (
+  INV counter_A_FDRE_Q_D_INV_O (
     .I(counter_A[0]),
     .O(counter_A_FDRE_Q_D[0])
   );
@@ -1424,7 +1439,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) dir_A_FDRE_Q (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O),
+    .CE(mem0_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
     .Q(dir_A),
     .R(1'h0)
@@ -1435,7 +1450,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) dir_B_FDRE_Q (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O),
+    .CE(mem0_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
     .Q(dir_B),
     .R(1'h0)
@@ -1443,275 +1458,288 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
-    .INIT(64'haaaaf0f0ff00cccc)
-  ) dir_B_LUT6_I1 (
-    .I0(mem3[13]),
-    .I1(dir_B),
-    .I2(mem1[13]),
+    .INIT(64'hccccaaaaff00f0f0)
+  ) dir_B_LUT6_I2 (
+    .I0(mem1[13]),
+    .I1(mem3[13]),
+    .I2(dir_B),
     .I3(mem2[13]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O[5])
+    .O(dir_B_LUT6_I2_O[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hcfafc0afcfa0c0a0)
-  ) dir_B_LUT6_I1_O_LUT6_I4 (
+  ) dir_B_LUT6_I2_O_LUT6_I4 (
     .I0(mem4[13]),
     .I1(mem4[5]),
     .I2(temp_address[2]),
     .I3(read_state[0]),
-    .I4(dir_B_LUT6_I1_O[4]),
-    .I5(dir_B_LUT6_I1_O[5]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O[5])
+    .I4(dir_B_LUT6_I2_O[4]),
+    .I5(dir_B_LUT6_I2_O[5]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hcfafc0afcfa0c0a0)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O (
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O (
+    .I0(mem4[15]),
+    .I1(mem4[7]),
+    .I2(temp_address[2]),
+    .I3(read_state[0]),
+    .I4(indefinite_mode_LUT6_I0_O[4]),
+    .I5(indefinite_mode_LUT6_I0_O[5]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O[7])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hcfafc0afcfa0c0a0)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1 (
     .I0(mem4[14]),
     .I1(mem4[6]),
     .I2(temp_address[2]),
     .I3(read_state[0]),
-    .I4(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_I4[4]),
-    .I5(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_I4[5]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O[6])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hcfafc0afcfa0c0a0)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1 (
-    .I0(mem4[12]),
-    .I1(mem4[4]),
-    .I2(temp_address[2]),
-    .I3(read_state[0]),
-    .I4(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1_I4[4]),
-    .I5(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1_I4[5]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O[4])
+    .I4(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1_I4[4]),
+    .I5(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1_I4[5]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O[6])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hff00f0f0ccccaaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1_I4_LUT6_O (
-    .I0(mem0[4]),
-    .I1(mem2[4]),
-    .I2(mem1[4]),
-    .I3(mem3[4]),
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1_I4_LUT6_O (
+    .I0(mem0[6]),
+    .I1(mem2[6]),
+    .I2(mem1[6]),
+    .I3(mem3[6]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1_I4[4])
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hf0f0aaaaff00cccc)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1_I4_LUT6_O_1 (
+    .I0(mem1[14]),
+    .I1(dir_A),
+    .I2(mem3[14]),
+    .I3(mem2[14]),
+    .I4(temp_address[1]),
+    .I5(temp_address[0]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1_I4[5])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hcfafc0afcfa0c0a0)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2 (
+    .I0(mem4[12]),
+    .I1(mem4[4]),
+    .I2(temp_address[2]),
+    .I3(read_state[0]),
+    .I4(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2_I4[4]),
+    .I5(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2_I4[5]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O[4])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hf0f0ccccff00aaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1_I4_LUT6_O_1 (
-    .I0(mem0[12]),
-    .I1(mem1[12]),
-    .I2(mem3[12]),
-    .I3(mem2[12]),
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2_I4_LUT6_O (
+    .I0(mem0[4]),
+    .I1(mem1[4]),
+    .I2(mem3[4]),
+    .I3(mem2[4]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1_I4[5])
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hff00ccccaaaaf0f0)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2_I4_LUT6_O_1 (
+    .I0(mem2[12]),
+    .I1(mem1[12]),
+    .I2(mem0[12]),
+    .I3(mem3[12]),
+    .I4(temp_address[1]),
+    .I5(temp_address[0]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2_I4[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hcfafcfa0c0afc0a0)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2 (
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3 (
     .I0(mem4[11]),
     .I1(mem4[3]),
     .I2(temp_address[2]),
     .I3(read_state[0]),
-    .I4(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2_I4[4]),
-    .I5(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2_I4[5]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O[3])
+    .I4(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3_I4[4]),
+    .I5(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3_I4[5]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O[3])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
-    .INIT(64'hccccff00f0f0aaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2_I4_LUT6_O (
+    .INIT(64'hccccf0f0ff00aaaa)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3_I4_LUT6_O (
     .I0(mem0[11]),
     .I1(mem3[11]),
-    .I2(mem2[11]),
-    .I3(mem1[11]),
+    .I2(mem1[11]),
+    .I3(mem2[11]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hccccff00f0f0aaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2_I4_LUT6_O_1 (
-    .I0(mem0[3]),
-    .I1(mem3[3]),
-    .I2(mem2[3]),
-    .I3(mem1[3]),
-    .I4(temp_address[1]),
-    .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hf3bbf388c0bbc088)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3 (
-    .I0(mem4[10]),
-    .I1(temp_address[2]),
-    .I2(mem4[2]),
-    .I3(read_state[0]),
-    .I4(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3_I4[4]),
-    .I5(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3_I4[5]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hff00ccccf0f0aaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3_I4_LUT6_O (
-    .I0(mem0[2]),
-    .I1(mem1[2]),
-    .I2(mem2[2]),
-    .I3(mem3[2]),
-    .I4(temp_address[1]),
-    .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hf0f0ff00ccccaaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3_I4_LUT6_O_1 (
-    .I0(mem0[10]),
-    .I1(mem2[10]),
-    .I2(mem3[10]),
-    .I3(mem1[10]),
-    .I4(temp_address[1]),
-    .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hf3bbf388c0bbc088)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4 (
-    .I0(mem4[9]),
-    .I1(temp_address[2]),
-    .I2(mem4[1]),
-    .I3(read_state[0]),
-    .I4(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4_I4[4]),
-    .I5(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4_I4[5]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O[1])
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3_I4[4])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hf0f0ccccff00aaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4_I4_LUT6_O (
-    .I0(mem0[9]),
-    .I1(mem1[9]),
-    .I2(mem3[9]),
-    .I3(mem2[9]),
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3_I4_LUT6_O_1 (
+    .I0(mem0[3]),
+    .I1(mem1[3]),
+    .I2(mem3[3]),
+    .I3(mem2[3]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4_I4[4])
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3_I4[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
-    .INIT(64'hff33cc00e2e2e2e2)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4_I4_LUT6_O_1 (
-    .I0(mem0[1]),
-    .I1(temp_address[1]),
-    .I2(mem2[1]),
-    .I3(mem3[1]),
-    .I4(mem1[1]),
+    .INIT(64'hcfafcfa0c0afc0a0)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4 (
+    .I0(mem4[10]),
+    .I1(mem4[2]),
+    .I2(temp_address[2]),
+    .I3(read_state[0]),
+    .I4(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4_I4[4]),
+    .I5(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4_I4[5]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hf0f0ff00ccccaaaa)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4_I4_LUT6_O (
+    .I0(mem0[2]),
+    .I1(mem2[2]),
+    .I2(mem3[2]),
+    .I3(mem1[2]),
+    .I4(temp_address[1]),
     .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4_I4[5])
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4_I4[5])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hf0f0ccccff00aaaa)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4_I4_LUT6_O_1 (
+    .I0(mem0[10]),
+    .I1(mem1[10]),
+    .I2(mem3[10]),
+    .I3(mem2[10]),
+    .I4(temp_address[1]),
+    .I5(temp_address[0]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hf3bbf388c0bbc088)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5 (
+    .I0(mem4[9]),
+    .I1(temp_address[2]),
+    .I2(mem4[1]),
+    .I3(read_state[0]),
+    .I4(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5_I4[4]),
+    .I5(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5_I4[5]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hff00f0f0ccccaaaa)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5_I4_LUT6_O (
+    .I0(mem0[9]),
+    .I1(mem2[9]),
+    .I2(mem1[9]),
+    .I3(mem3[9]),
+    .I4(temp_address[1]),
+    .I5(temp_address[0]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hfcfc0c0cfa0afa0a)
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5_I4_LUT6_O_1 (
+    .I0(mem0[1]),
+    .I1(mem1[1]),
+    .I2(temp_address[1]),
+    .I3(mem2[1]),
+    .I4(mem3[1]),
+    .I5(temp_address[0]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5_I4[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hfb3bf838cb0bc808)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5 (
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6 (
     .I0(mem4[8]),
     .I1(temp_address[2]),
     .I2(read_state[0]),
     .I3(mem4[0]),
-    .I4(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5_I4[4]),
-    .I5(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5_I4[5]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O[0])
+    .I4(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6_I4[4]),
+    .I5(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6_I4[5]),
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O[0])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hccccff00f0f0aaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5_I4_LUT6_O (
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6_I4_LUT6_O (
     .I0(mem0[8]),
     .I1(mem3[8]),
     .I2(mem2[8]),
     .I3(mem1[8]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5_I4[4])
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6_I4[4])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
     .INIT(64'hfef23e32cec20e02)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5_I4_LUT6_O_1 (
+  ) dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6_I4_LUT6_O_1 (
     .I0(mem0[0]),
     .I1(temp_address[1]),
     .I2(temp_address[0]),
     .I3(mem2[0]),
     .I4(mem3[0]),
     .I5(mem1[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5_I4[5])
+    .O(dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6_I4[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
-    .INIT(64'hccccf0f0ff00aaaa)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_I4_LUT6_O (
-    .I0(mem0[6]),
-    .I1(mem3[6]),
-    .I2(mem1[6]),
-    .I3(mem2[6]),
-    .I4(temp_address[1]),
-    .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hff00ccccaaaaf0f0)
-  ) dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_I4_LUT6_O_1 (
-    .I0(mem2[14]),
-    .I1(mem1[14]),
-    .I2(dir_A),
-    .I3(mem3[14]),
-    .I4(temp_address[1]),
-    .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hf0f0ff00ccccaaaa)
-  ) dir_B_LUT6_I1_O_LUT6_O (
+    .INIT(64'hff00f0f0ccccaaaa)
+  ) dir_B_LUT6_I2_O_LUT6_O (
     .I0(mem0[5]),
     .I1(mem2[5]),
-    .I2(mem3[5]),
-    .I3(mem1[5]),
+    .I2(mem1[5]),
+    .I3(mem3[5]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
-    .O(dir_B_LUT6_I1_O[4])
+    .O(dir_B_LUT6_I2_O[4])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -1750,7 +1778,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(4'h2)
   ) i_tx_start_LUT2_I0_1 (
     .I0(i_tx_start),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[0]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
     .O(i_tx_start_LUT2_I0_1_O[2])
   );
   (* module_not_derived = 32'd1 *)
@@ -1770,8 +1798,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(32'd4042321442)
   ) i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O (
     .I0(i_tx_start_LUT2_I0_1_O[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(TX_DATA[4]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(TX_DATA[3]),
     .I3(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3[1]),
     .I4(i_tx_start_LUT2_I0_1_O[2]),
     .O(i_tx_start_LUT2_I0_1_O_FDCE_Q_D)
@@ -1793,8 +1821,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(32'd4042321442)
   ) i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0 (
     .I0(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(TX_DATA[5]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(TX_DATA[4]),
     .I3(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[1]),
     .I4(i_tx_start_LUT2_I0_1_O[2]),
     .O(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_FDCE_Q_D)
@@ -1816,8 +1844,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(32'd4042321442)
   ) i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0 (
     .I0(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(TX_DATA[6]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(TX_DATA[5]),
     .I3(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[1]),
     .I4(i_tx_start_LUT2_I0_1_O[2]),
     .O(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_FDCE_Q_D)
@@ -1834,26 +1862,49 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .Q(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[1])
   );
   (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT5 #(
+    .INIT(32'd4042321442)
+  ) i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0 (
+    .I0(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[1]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(TX_DATA[6]),
+    .I3(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1]),
+    .I4(i_tx_start_LUT2_I0_1_O[2]),
+    .O(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:183.3-195.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D),
+    .Q(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1])
+  );
+  (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT4 #(
     .INIT(16'hf0ee)
-  ) i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT4_I0 (
-    .I0(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+  ) i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_LUT4_I0 (
+    .I0(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
     .I2(TX_DATA[7]),
     .I3(i_tx_start_LUT2_I0_1_O[2]),
-    .O(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D)
+    .O(i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
   LUT5 #(
     .INIT(32'd4293918719)
   ) i_tx_start_LUT2_I0_I1_LUT5_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[1]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[2]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[3]),
-    .I4(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[4]),
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[0]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[1]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[2]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[3]),
+    .I4(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[4]),
     .O(i_tx_start_LUT2_I0_I1)
   );
   (* module_not_derived = 32'd1 *)
@@ -1865,439 +1916,299 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .CE(i_tx_start_LUT2_I0_O),
     .CLR(reset),
     .D(i_tx_start_LUT2_I0_I1),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:147.3-157.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D),
     .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT4 #(
-    .INIT(16'h0e02)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3[1]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h2)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1 (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h2)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1 (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1_I0[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1_O)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1_O_FDCE_D (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1_O),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h2)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2 (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_O)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:396.18-396.29|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
-  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O (
-    .CI(1'h0),
-    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h1),
-    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1_I0[0], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0[0], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O_1 }),
-    .S({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[2:1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[3], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_S })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_O_FDCE_D (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_O),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h1)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_3 (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O_I4),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_3_O)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:396.18-396.29|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O (
-    .CI(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO),
-    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0[0] }),
-    .S({ 3'h0, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[0] })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q_FDCE_Q (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd8192)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[1]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[2]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[3]),
-    .I4(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O_I4),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O_I4_FDCE_Q (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_3_O),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O_I4)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O_I4_INV_I (
-    .I(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O_I4),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_S)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:154.27-154.45|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O (
-    .CI(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI),
-    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3[1] }),
-    .S({ 3'h0, i_tx_start_LUT2_I0_O_FDCE_CE_Q[1] })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:154.27-154.45|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
-  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO (
-    .CI(1'h0),
-    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_CO_2 }),
-    .CYINIT(1'h0),
-    .DI(4'h1),
-    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2[0], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_3 }),
-    .S({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[4], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[2], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[3], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S })
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT2 #(
     .INIT(4'hd)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1_LUT2_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0])
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:154.27-154.45|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
+  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O (
+    .CI(1'h0),
+    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h1),
+    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1[0], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_2 }),
+    .S({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[4], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[2], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[3], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:154.27-154.45|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI (
+    .CI(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO),
+    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3[1] }),
+    .S({ 3'h0, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0] })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT4 #(
+    .INIT(16'h0e02)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3[1]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:147.3-157.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT4 #(
     .INIT(16'h00e2)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2_LUT4_I2 (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[3]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2[0]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2_LUT4_I2_O)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1_LUT4_I2 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[3]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1[0]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1_LUT4_I2_O)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:147.3-157.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
   FDCE #(
     .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2_LUT4_I2_O_FDCE_D (
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D (
     .C(clock),
     .CE(1'h1),
     .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2_LUT4_I2_O),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[3])
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1_LUT4_I2_O),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[3])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT4 #(
     .INIT(16'h0e02)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3 (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[4]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O[1]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O[1]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:147.3-157.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
   FDCE #(
     .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D (
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D (
     .C(clock),
     .CE(1'h1),
     .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[4])
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[2])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:147.3-157.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
   FDCE #(
     .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q (
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q (
     .C(clock),
     .CE(1'h1),
     .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[2])
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[4])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT4 #(
     .INIT(16'h0e02)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D_LUT4_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[2]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[1]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D_LUT4_O (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[4]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[1]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O (
-    .I(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S)
+  INV i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O (
+    .I(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:147.3-157.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
   FDCE #(
     .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_FDCE_Q (
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I_FDCE_Q (
     .C(clock),
     .CE(1'h1),
     .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_FDCE_Q_D),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I)
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I_FDCE_Q_D),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT3 #(
     .INIT(8'h06)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_FDCE_Q_D_LUT3_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_FDCE_Q_D)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h0000000000000008)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5 (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[2]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[3]),
-    .I4(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[4]),
-    .I5(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:159.3-169.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_FDCE_Q (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_FDCE_Q_D),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_INV_I (
-    .I(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_INV_I_O)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I_LUT3_I1 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I_FDCE_Q_D)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT3 #(
     .INIT(8'h48)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_LUT3_I2 (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[0]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_FDCE_Q_D)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_I2),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_O)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:159.3-169.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
   FDCE #(
     .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q (
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_O_FDCE_D (
     .C(clock),
     .CE(1'h1),
     .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:159.3-169.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1 (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[2])
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_O),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_I2)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT4 #(
     .INIT(16'he020)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[2]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q[0]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O_I3[1]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:159.3-169.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2 (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[3])
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[0]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3[1]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT4 #(
     .INIT(16'he020)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[3]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q[0]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O_I3[1]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[2]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1_I3[1]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1_O)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:159.3-169.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
   FDCE #(
     .INIT(1'hx)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3 (
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1_O_FDCE_D (
     .C(clock),
     .CE(1'h1),
     .CLR(reset),
-    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D),
-    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[1])
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1_O),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[2])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT4 #(
     .INIT(16'he020)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q[0]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3[1]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[3]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2_I3[1]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2_O)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:159.3-169.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2_O_FDCE_D (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2_O),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT4 #(
+    .INIT(16'he020)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3 (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[1]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3[1]),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_O)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:166.24-166.39|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
-  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O (
+  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O (
     .CI(1'h0),
-    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO_3 }),
+    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO_3 }),
     .CYINIT(1'h0),
     .DI(4'h1),
-    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O_I3[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O_I3[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_O }),
-    .S({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[2], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[3], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0_INV_I_O })
+    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1_I3[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2_I3[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_O }),
+    .S({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[2], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[3], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_S })
   );
   (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT4 #(
-    .INIT(16'he020)
-  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q[0]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3[1]),
-    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_S_INV_O (
+    .I(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_I2),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_S)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:159.3-169.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_O_FDCE_D (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_O),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[1])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:166.24-166.39|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O (
-    .CI(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3_CARRY4_O_CO),
-    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_3 }),
+  CARRY4 i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O (
+    .CI(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3_CARRY4_O_CO),
+    .CO({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_CO, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_CO_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_CO_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_CO_3 }),
     .CYINIT(1'h0),
     .DI(4'h0),
-    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3[1] }),
-    .S({ 3'h0, i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[0] })
+    .O({ i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_O, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_O_1, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3_CARRY4_O_O_2, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3[1] }),
+    .S({ 3'h0, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[0] })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:159.3-169.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O),
+    .Q(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'h0000000000000008)
+  ) i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q_LUT6_O (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_I2),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[2]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[3]),
+    .I4(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[4]),
+    .I5(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I),
+    .O(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[4])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -2305,1078 +2216,20 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) indefinite_mode_FDRE_Q (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O),
+    .CE(mem0_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
     .Q(indefinite_mode),
     .R(1'h0)
   );
   (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd2860559018)
-  ) indefinite_mode_LUT5_I0 (
-    .I0(indefinite_mode),
-    .I1(indefinite_mode_LUT5_I0_I1[1]),
-    .I2(indefinite_mode_LUT5_I0_I1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1[3]),
-    .I4(indefinite_mode_LUT5_I0_I1[4]),
-    .O(indefinite_mode_LUT5_I0_O[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h4000)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O (
-    .I0(mem2[15]),
-    .I1(mem2[14]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT4_O_I2[3]),
-    .O(indefinite_mode_LUT5_I0_I1[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h8000)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_1 (
-    .I0(indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0[0]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0[1]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0[3]),
-    .O(indefinite_mode_LUT5_I0_I1[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0001)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0_LUT4_O (
-    .I0(mem2[11]),
-    .I1(mem2[10]),
-    .I2(mem2[9]),
-    .I3(mem2[8]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0002)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0_LUT4_O_1 (
-    .I0(mem2[15]),
-    .I1(mem2[14]),
-    .I2(mem2[13]),
-    .I3(mem2[12]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0001)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0_LUT4_O_2 (
-    .I0(mem2[3]),
-    .I1(mem2[2]),
-    .I2(mem2[1]),
-    .I3(mem2[0]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0001)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0_LUT4_O_3 (
-    .I0(mem2[7]),
-    .I1(mem2[6]),
-    .I2(mem2[5]),
-    .I3(mem2[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_1_I0[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:254.41-254.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO (
-    .CI(1'h0),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_1, indefinite_mode_LUT5_I0_I1_LUT4_O_I2[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_2 }),
-    .CYINIT(1'h0),
-    .DI(4'h1),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_1[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_2[0], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_3 }),
-    .S({ mem2[3:1], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_S })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:254.41-254.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_1, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_2, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_1[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_2[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_3[2] }),
-    .S(mem2[7:4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:254.41-254.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_1, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_2, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2] }),
-    .S(mem2[11:8])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:254.41-254.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_1, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_2, indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2], indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2] }),
-    .S(mem2[15:12])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1_LUT3_I2 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2_LUT3_I2 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3_LUT3_I2 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O_LUT3_O (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[7])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O_LUT3_O_1 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[6])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O_LUT3_O_2 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O_LUT3_O_3 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_1_LUT3_I2 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'hac)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0 (
-    .I0(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_2[0]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O_LUT3_O (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[7])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O_LUT3_O_1 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[6])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O_LUT3_O_2 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_2[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'he2)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O_LUT3_O_3 (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_3[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT3 #(
-    .INIT(8'h5c)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O_LUT3_O_4 (
-    .I0(mem2[0]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_S_INV_O (
-    .I(mem2[0]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_S)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h8000)
-  ) indefinite_mode_LUT5_I0_I1_LUT4_O_I2_LUT4_O (
-    .I0(mem2[13]),
-    .I1(mem2[12]),
-    .I2(mem2[11]),
-    .I3(mem2[10]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT4_O_I2[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd2147483648)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O (
-    .I0(mem2[9]),
-    .I1(mem2[8]),
-    .I2(mem2[7]),
-    .I3(mem2[6]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_I4[4]),
-    .O(indefinite_mode_LUT5_I0_I1[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd1061137151)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1 (
-    .I0(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0[4]),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[1]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[4]),
-    .O(indefinite_mode_LUT5_I0_I1[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:246.41-246.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_2, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(mem1[11:8]),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_2[3] }),
-    .S({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_2, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_3 })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:243.41-243.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1 (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_2, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_2[4] }),
-    .S(mem1[11:8])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:243.41-243.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI_CARRY4_CO (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_CO),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI_CARRY4_CO_CO, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI_CARRY4_CO_CO_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CI_CARRY4_CO_CO_2 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_1[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_2[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_3[4] }),
-    .S(mem1[7:4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:243.41-243.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI_CO, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI_CO_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI_CO_2, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_1_CO_CARRY4_CI_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(4'h0),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_1[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_2[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_3[4] }),
-    .S(mem1[15:12])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:246.41-246.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_CO, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_CO_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_CO_2 }),
-    .CYINIT(1'h0),
-    .DI(mem1[7:4]),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_1[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_2[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_3[3] }),
-    .S({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_2, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_3 })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_1_INV_O (
-    .I(mem1[6]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_1)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_2_INV_O (
-    .I(mem1[5]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_2)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_3_INV_O (
-    .I(mem1[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_3)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S_INV_O (
-    .I(mem1[7]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_S)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:246.41-246.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI (
-    .CI(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_CO, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_CO_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_CO_2, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_CO_3 }),
-    .CYINIT(1'h0),
-    .DI(mem1[15:12]),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_1[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_2[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_3[3] }),
-    .S({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_2, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_3 })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_1_INV_O (
-    .I(mem1[14]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_1)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_2_INV_O (
-    .I(mem1[13]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_2)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_3_INV_O (
-    .I(mem1[12]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_3)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S_INV_O (
-    .I(mem1[15]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_S)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h8)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1_LUT2_O (
-    .I0(state[1]),
-    .I1(state[0]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_2_LUT5_I3 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_2[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_2[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O_LUT5_O (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[7])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O_LUT5_O_1 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_1[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_1[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[6])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O_LUT5_O_2 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_2[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_2[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O_LUT5_O_3 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_3[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_3[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O_LUT5_O_4 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O_LUT5_O_5 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_1_INV_O (
-    .I(mem1[10]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_1)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_2_INV_O (
-    .I(mem1[9]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_2)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_3_INV_O (
-    .I(mem1[8]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_3)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S_INV_O (
-    .I(mem1[11]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_S)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0001)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT4_O (
-    .I0(mem1[5]),
-    .I1(mem1[4]),
-    .I2(mem1[3]),
-    .I3(mem1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0001)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT4_O_1 (
-    .I0(mem1[9]),
-    .I1(mem1[8]),
-    .I2(mem1[7]),
-    .I3(mem1[6]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0200)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT4_O_2 (
-    .I0(mem1[15]),
-    .I1(mem1[14]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_2[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_2[3]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[4])
-  );
-  (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
-    .INIT(64'h4000000000000000)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O (
-    .I0(mem1[15]),
-    .I1(mem1[14]),
-    .I2(mem1[13]),
-    .I3(mem1[12]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4[4]),
-    .I5(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4[5]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:243.41-243.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO (
-    .CI(1'h0),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_CO, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_CO_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_CO_2 }),
-    .CYINIT(1'h0),
-    .DI(4'h1),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2[1], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_3 }),
-    .S({ mem1[3:1], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_S })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h66f0)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1 (
-    .I0(dir_A),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2[1]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O_LUT5_O (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[7])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O_LUT5_O_1 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_1[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_1[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[6])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O_LUT5_O_2 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_2[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_2[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O_LUT5_O_3 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_3[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_3[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4233931788)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O_LUT5_O_4 (
-    .I0(dir_A),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
-    .I2(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O[3]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:246.41-246.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
-  CARRY4 indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O (
-    .CI(1'h0),
-    .CO({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_2[2], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_3 }),
-    .CYINIT(1'h1),
-    .DI(mem1[3:0]),
-    .O({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O[3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O[4], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O_2 }),
-    .S({ indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_1, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_2, mem1[0] })
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0001)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_2_LUT4_O (
-    .I0(mem1[13]),
-    .I1(mem1[12]),
-    .I2(mem1[11]),
-    .I3(mem1[10]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_2[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4008710640)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O_LUT5_I4 (
-    .I0(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2[1]),
-    .I1(dir_A),
-    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O[4]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_1_INV_O (
-    .I(mem1[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_1)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_2_INV_O (
-    .I(mem1[1]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_2)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S_INV_O (
-    .I(mem1[3]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_S)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_S_INV_O (
-    .I(mem1[0]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_S)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h8)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_LUT2_O (
-    .I0(mem1[11]),
-    .I1(mem1[10]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h8000)
-  ) indefinite_mode_LUT5_I0_I1_LUT5_O_I4_LUT4_O (
-    .I0(mem2[5]),
-    .I1(mem2[4]),
-    .I2(mem2[3]),
-    .I3(mem2[2]),
-    .O(indefinite_mode_LUT5_I0_I1_LUT5_O_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd4718592)
-  ) indefinite_mode_LUT5_I0_O_LUT5_O (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
-    .I4(CLKB_EN_FDRE_Q_CE[4]),
-    .O(indefinite_mode_LUT5_I0_O[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h1000000000000000)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
-    .I4(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
-    .I5(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [5]),
-    .O(indefinite_mode_LUT5_I0_O[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h153f3f3f55ffffff)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1 (
-    .I0(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[0]),
-    .I1(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[1]),
-    .I2(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[2]),
-    .I3(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[3]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[4]),
-    .I5(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[5]),
-    .O(indefinite_mode_LUT5_I0_O[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd2415919104)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O (
-    .I0(mem3[8]),
-    .I1(mem1[8]),
-    .I2(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2[2]),
-    .I3(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2[3]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2[4]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd2415919104)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1 (
-    .I0(mem2[7]),
-    .I1(mem4[7]),
-    .I2(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2[2]),
-    .I3(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2[3]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2[4]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h9009)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT4_O (
-    .I0(mem2[14]),
-    .I1(mem4[14]),
-    .I2(mem4[6]),
-    .I3(mem2[6]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'hd0dd)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT4_O_1 (
-    .I0(mem2[13]),
-    .I1(mem4[13]),
-    .I2(mem2[5]),
-    .I3(mem4[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h0000000000009009)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O (
-    .I0(mem2[10]),
-    .I1(mem4[10]),
-    .I2(mem4[4]),
-    .I3(mem2[4]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O_I4[4]),
-    .I5(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O_I4[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O_I4_LUT2_O (
-    .I0(mem4[15]),
-    .I1(mem2[15]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O_I4_LUT2_O_1 (
-    .I0(mem2[8]),
-    .I1(mem4[8]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h9009)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT4_O (
-    .I0(mem1[12]),
-    .I1(mem3[12]),
-    .I2(mem3[3]),
-    .I3(mem1[3]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'hd0dd)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT4_O_1 (
-    .I0(mem3[13]),
-    .I1(mem1[13]),
-    .I2(mem3[0]),
-    .I3(mem1[0]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h0000000000009009)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O (
-    .I0(mem3[15]),
-    .I1(mem1[15]),
-    .I2(mem3[1]),
-    .I3(mem1[1]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O_I4[4]),
-    .I5(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O_I4[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O_I4_LUT2_O (
-    .I0(mem3[11]),
-    .I1(mem1[11]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O_I4_LUT2_O_1 (
-    .I0(mem1[7]),
-    .I1(mem3[7]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h0000000000009009)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O (
-    .I0(mem3[6]),
-    .I1(mem1[6]),
-    .I2(mem1[2]),
-    .I3(mem3[2]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_I4[4]),
-    .I5(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_I4[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h0000000000009009)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1 (
-    .I0(mem4[12]),
-    .I1(mem2[12]),
-    .I2(mem2[2]),
-    .I3(mem4[2]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1_I4[4]),
-    .I5(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1_I4[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1_I4_LUT2_O (
-    .I0(mem2[1]),
-    .I1(mem4[1]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1_I4_LUT2_O_1 (
-    .I0(mem4[3]),
-    .I1(mem2[3]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h0000900900000000)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2 (
-    .I0(mem2[11]),
-    .I1(mem4[11]),
-    .I2(mem4[9]),
-    .I3(mem2[9]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2_I4[4]),
-    .I5(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2_I4[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2_I4_LUT2_O (
-    .I0(mem4[0]),
-    .I1(mem2[0]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'hbb0b)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2_I4_LUT4_O (
-    .I0(mem2[13]),
-    .I1(mem4[13]),
-    .I2(mem2[5]),
-    .I3(mem4[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h9009000000000000)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3 (
-    .I0(mem1[14]),
-    .I1(mem3[14]),
-    .I2(mem1[9]),
-    .I3(mem3[9]),
-    .I4(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3_I4[4]),
-    .I5(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3_I4[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0[3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'hb0bb)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3_I4_LUT4_O (
-    .I0(mem3[13]),
-    .I1(mem1[13]),
-    .I2(mem1[4]),
-    .I3(mem3[4]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'hdd0d)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3_I4_LUT4_O_1 (
-    .I0(mem1[4]),
-    .I1(mem3[4]),
-    .I2(mem3[0]),
-    .I3(mem1[0]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_I4_LUT2_O (
-    .I0(mem3[5]),
-    .I1(mem1[5]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_I4[4])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h6)
-  ) indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_I4_LUT2_O_1 (
-    .I0(mem3[10]),
-    .I1(mem1[10]),
-    .O(indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hccccf0f0ff00aaaa)
+    .INIT(64'hff00ccccf0f0aaaa)
   ) indefinite_mode_LUT6_I0 (
     .I0(indefinite_mode),
-    .I1(mem3[15]),
-    .I2(mem1[15]),
-    .I3(mem2[15]),
+    .I1(mem1[15]),
+    .I2(mem2[15]),
+    .I3(mem3[15]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
     .O(indefinite_mode_LUT6_I0_O[5])
@@ -3384,25 +2237,12 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
   LUT6 #(
-    .INIT(64'hcfafc0afcfa0c0a0)
-  ) indefinite_mode_LUT6_I0_O_LUT6_I4 (
-    .I0(mem4[15]),
-    .I1(mem4[7]),
-    .I2(temp_address[2]),
-    .I3(read_state[0]),
-    .I4(indefinite_mode_LUT6_I0_O[4]),
-    .I5(indefinite_mode_LUT6_I0_O[5]),
-    .O(dir_B_LUT6_I1_O_LUT6_I4_O[7])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hff00ccccf0f0aaaa)
+    .INIT(64'hf0f0ff00ccccaaaa)
   ) indefinite_mode_LUT6_I0_O_LUT6_O (
     .I0(mem0[7]),
-    .I1(mem1[7]),
-    .I2(mem2[7]),
-    .I3(mem3[7]),
+    .I1(mem2[7]),
+    .I2(mem3[7]),
+    .I3(mem1[7]),
     .I4(temp_address[1]),
     .I5(temp_address[0]),
     .O(indefinite_mode_LUT6_I0_O[4])
@@ -3413,7 +2253,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O),
+    .CE(mem0_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
     .Q(mem0[12]),
     .R(1'h0)
@@ -3424,7 +2264,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_1 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O),
+    .CE(mem0_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
     .Q(mem0[11]),
     .R(1'h0)
@@ -3435,7 +2275,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_10 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
     .Q(mem0[2]),
     .R(1'h0)
@@ -3446,7 +2286,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_11 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
     .Q(mem0[1]),
     .R(1'h0)
@@ -3457,7 +2297,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_12 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
     .Q(mem0[0]),
     .R(1'h0)
@@ -3468,7 +2308,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_2 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O),
+    .CE(mem0_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
     .Q(mem0[10]),
     .R(1'h0)
@@ -3479,7 +2319,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_3 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O),
+    .CE(mem0_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
     .Q(mem0[9]),
     .R(1'h0)
@@ -3490,7 +2330,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_4 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O),
+    .CE(mem0_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
     .Q(mem0[8]),
     .R(1'h0)
@@ -3501,7 +2341,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_5 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
     .Q(mem0[7]),
     .R(1'h0)
@@ -3512,7 +2352,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_6 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
     .Q(mem0[6]),
     .R(1'h0)
@@ -3523,7 +2363,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_7 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
     .Q(mem0[5]),
     .R(1'h0)
@@ -3534,7 +2374,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_8 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
     .Q(mem0[4]),
     .R(1'h0)
@@ -3545,7 +2385,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem0_FDRE_Q_9 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
     .Q(mem0[3]),
     .R(1'h0)
@@ -3556,8 +2396,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem1_FDRE_Q (
     .C(clock),
-    .CE(mem1_FDRE_Q_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[7]),
+    .CE(write_state_LUT2_I0_1_O_LUT2_I0_O),
+    .D(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[7]),
     .Q(mem1[15]),
     .R(1'h0)
   );
@@ -3567,8 +2407,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem1_FDRE_Q_1 (
     .C(clock),
-    .CE(mem1_FDRE_Q_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[6]),
+    .CE(write_state_LUT2_I0_1_O_LUT2_I0_O),
+    .D(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[6]),
     .Q(mem1[14]),
     .R(1'h0)
   );
@@ -3579,7 +2419,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem1_FDRE_Q_10 (
     .C(clock),
     .CE(mem1_FDRE_Q_9_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[5]),
+    .D(mem1_FDRE_Q_9_D[5]),
     .Q(mem1[5]),
     .R(1'h0)
   );
@@ -3590,7 +2430,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem1_FDRE_Q_11 (
     .C(clock),
     .CE(mem1_FDRE_Q_9_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[4]),
+    .D(mem1_FDRE_Q_9_D[4]),
     .Q(mem1[4]),
     .R(1'h0)
   );
@@ -3601,7 +2441,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem1_FDRE_Q_12 (
     .C(clock),
     .CE(mem1_FDRE_Q_9_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[3]),
+    .D(mem1_FDRE_Q_9_D[3]),
     .Q(mem1[3]),
     .R(1'h0)
   );
@@ -3612,7 +2452,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem1_FDRE_Q_13 (
     .C(clock),
     .CE(mem1_FDRE_Q_9_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[2]),
+    .D(mem1_FDRE_Q_9_D[2]),
     .Q(mem1[2]),
     .R(1'h0)
   );
@@ -3623,7 +2463,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem1_FDRE_Q_14 (
     .C(clock),
     .CE(mem1_FDRE_Q_9_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[1]),
+    .D(mem1_FDRE_Q_9_D[1]),
     .Q(mem1[1]),
     .R(1'h0)
   );
@@ -3647,7 +2487,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .I1(write_state_LUT2_I0_O[0]),
     .I2(mem1[0]),
     .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
-    .I4(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
     .O(mem1_FDRE_Q_15_D)
   );
   (* module_not_derived = 32'd1 *)
@@ -3656,8 +2496,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem1_FDRE_Q_2 (
     .C(clock),
-    .CE(mem1_FDRE_Q_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[5]),
+    .CE(write_state_LUT2_I0_1_O_LUT2_I0_O),
+    .D(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[5]),
     .Q(mem1[13]),
     .R(1'h0)
   );
@@ -3667,8 +2507,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem1_FDRE_Q_3 (
     .C(clock),
-    .CE(mem1_FDRE_Q_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[4]),
+    .CE(write_state_LUT2_I0_1_O_LUT2_I0_O),
+    .D(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[4]),
     .Q(mem1[12]),
     .R(1'h0)
   );
@@ -3678,8 +2518,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem1_FDRE_Q_4 (
     .C(clock),
-    .CE(mem1_FDRE_Q_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[3]),
+    .CE(write_state_LUT2_I0_1_O_LUT2_I0_O),
+    .D(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[3]),
     .Q(mem1[11]),
     .R(1'h0)
   );
@@ -3689,8 +2529,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem1_FDRE_Q_5 (
     .C(clock),
-    .CE(mem1_FDRE_Q_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[2]),
+    .CE(write_state_LUT2_I0_1_O_LUT2_I0_O),
+    .D(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[2]),
     .Q(mem1[10]),
     .R(1'h0)
   );
@@ -3700,8 +2540,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem1_FDRE_Q_6 (
     .C(clock),
-    .CE(mem1_FDRE_Q_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[1]),
+    .CE(write_state_LUT2_I0_1_O_LUT2_I0_O),
+    .D(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[1]),
     .Q(mem1[9]),
     .R(1'h0)
   );
@@ -3711,8 +2551,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem1_FDRE_Q_7 (
     .C(clock),
-    .CE(mem1_FDRE_Q_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_LUT5_I3_O[0]),
+    .CE(write_state_LUT2_I0_1_O_LUT2_I0_O),
+    .D(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[0]),
     .Q(mem1[8]),
     .R(1'h0)
   );
@@ -3723,7 +2563,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem1_FDRE_Q_8 (
     .C(clock),
     .CE(mem1_FDRE_Q_9_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[7]),
+    .D(mem1_FDRE_Q_9_D[7]),
     .Q(mem1[7]),
     .R(1'h0)
   );
@@ -3734,18 +2574,430 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem1_FDRE_Q_9 (
     .C(clock),
     .CE(mem1_FDRE_Q_9_CE),
-    .D(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2_LUT4_I1_O[6]),
+    .D(mem1_FDRE_Q_9_D[6]),
     .Q(mem1[6]),
     .R(1'h0)
   );
   (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h4)
-  ) mem1_FDRE_Q_9_CE_LUT2_O (
-    .I0(write_state_LUT2_I0_O[0]),
-    .I1(write_state_LUT2_I0_O[1]),
-    .O(mem1_FDRE_Q_9_CE)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h66f0)
+  ) mem1_FDRE_Q_9_D_LUT4_O (
+    .I0(dir_A),
+    .I1(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_2[0]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .O(mem1_FDRE_Q_9_D[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3[4]),
+    .O(mem1_FDRE_Q_9_D[7])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_1 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_1_I3[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_1_I3[4]),
+    .O(mem1_FDRE_Q_9_D[6])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_2 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_2_I3[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_2_I3[4]),
+    .O(mem1_FDRE_Q_9_D[5])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_3 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_3_I3[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_3_I3[4]),
+    .O(mem1_FDRE_Q_9_D[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_4 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_4_I3[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_4_I3[4]),
+    .O(mem1_FDRE_Q_9_D[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:246.41-246.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
+  CARRY4 mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O (
+    .CI(1'h0),
+    .CO({ mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO, mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_1, mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_2[2], mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_3 }),
+    .CYINIT(1'h1),
+    .DI(mem1[3:0]),
+    .O({ mem1_FDRE_Q_9_D_LUT5_O_4_I3[3], mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_2[4], mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O, mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_1 }),
+    .S({ mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S, mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_1, mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_2, mem1[0] })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:243.41-243.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
+  CARRY4 mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1 (
+    .CI(1'h0),
+    .CO({ mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO, mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_1, mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_2[2], mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h1),
+    .O({ mem1_FDRE_Q_9_D_LUT5_O_4_I3[4], mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_O, mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_2[0], mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_O_1 }),
+    .S({ mem1[3:1], mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_S })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h8000)
+  ) mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_2_LUT4_O (
+    .I0(mem1[13]),
+    .I1(mem1[12]),
+    .I2(mem1[11]),
+    .I3(mem1[10]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_2[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_S_INV_O (
+    .I(mem1[0]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_S)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h0001)
+  ) mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_2_LUT4_O (
+    .I0(mem1[13]),
+    .I1(mem1[12]),
+    .I2(mem1[11]),
+    .I3(mem1[10]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_2[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_1_INV_O (
+    .I(mem1[2]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_1)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_2_INV_O (
+    .I(mem1[1]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_2)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S_INV_O (
+    .I(mem1[3]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_S)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4008710640)
+  ) mem1_FDRE_Q_9_D_LUT5_O_5 (
+    .I0(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_2[0]),
+    .I1(dir_A),
+    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_2[4]),
+    .O(mem1_FDRE_Q_9_D[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:246.41-246.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O (
+    .CI(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO),
+    .CO({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(mem1[7:4]),
+    .O({ mem1_FDRE_Q_9_D_LUT5_O_I3[3], mem1_FDRE_Q_9_D_LUT5_O_1_I3[3], mem1_FDRE_Q_9_D_LUT5_O_2_I3[3], mem1_FDRE_Q_9_D_LUT5_O_3_I3[3] }),
+    .S({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_3 })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:243.41-243.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1 (
+    .CI(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO),
+    .CO({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ mem1_FDRE_Q_9_D_LUT5_O_I3[4], mem1_FDRE_Q_9_D_LUT5_O_1_I3[4], mem1_FDRE_Q_9_D_LUT5_O_2_I3[4], mem1_FDRE_Q_9_D_LUT5_O_3_I3[4] }),
+    .S(mem1[7:4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:243.41-243.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI (
+    .CI(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO),
+    .CO({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_1[4], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[0], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_2[4], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_3[4] }),
+    .S(mem1[11:8])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:243.41-243.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI (
+    .CI(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO),
+    .CO({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI_CO, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI_CO_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI_CO_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_CO_CARRY4_CI_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O[4], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_1[4], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_2[4], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_3[4] }),
+    .S(mem1[15:12])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h0001)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O_LUT4_O (
+    .I0(mem1[9]),
+    .I1(mem1[8]),
+    .I2(mem1[7]),
+    .I3(mem1[6]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h0001)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O_LUT4_O_1 (
+    .I0(mem1[5]),
+    .I1(mem1[4]),
+    .I2(mem1[3]),
+    .I3(mem1[2]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h4000)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O_LUT4_O_2 (
+    .I0(mem1[15]),
+    .I1(mem1[14]),
+    .I2(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_2[2]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_2[3]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h0200)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O_LUT4_O_3 (
+    .I0(mem1[15]),
+    .I1(mem1[14]),
+    .I2(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_2[2]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_2[3]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:246.41-246.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI (
+    .CI(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO),
+    .CO({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(mem1[11:8]),
+    .O({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_1[3], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O[3], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_2[3], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_3[3] }),
+    .S({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_3 })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:246.41-246.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI (
+    .CI(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO),
+    .CO({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_CO, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_CO_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_CO_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(mem1[15:12]),
+    .O({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O[3], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_1[3], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_2[3], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_3[3] }),
+    .S({ mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_1, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_2, mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_3 })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_1_INV_O (
+    .I(mem1[14]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_1)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_2_INV_O (
+    .I(mem1[13]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_2)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_3_INV_O (
+    .I(mem1[12]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_3)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S_INV_O (
+    .I(mem1[15]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_S)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[0]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O_LUT5_O (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O[4]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[7])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O_LUT5_O_1 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_1[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_1[4]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[6])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O_LUT5_O_2 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_2[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_2[4]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[5])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O_LUT5_O_3 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_3[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_3[4]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O_LUT5_O_4 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_1[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_1[4]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O_LUT5_O_5 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_2[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_2[4]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd4233931788)
+  ) mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O_LUT5_O_6 (
+    .I0(dir_A),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_3[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_3[4]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_LUT5_I3_O[0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_1_INV_O (
+    .I(mem1[10]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_1)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_2_INV_O (
+    .I(mem1[9]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_2)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_3_INV_O (
+    .I(mem1[8]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_3)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S_INV_O (
+    .I(mem1[11]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_S)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_1_INV_O (
+    .I(mem1[6]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_1)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_2_INV_O (
+    .I(mem1[5]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_2)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_3_INV_O (
+    .I(mem1[4]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_3)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S_INV_O (
+    .I(mem1[7]),
+    .O(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_S)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -3754,7 +3006,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q (
     .C(clock),
     .CE(write_state_LUT5_I0_1_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[7]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[7]),
     .Q(mem2[15]),
     .R(1'h0)
   );
@@ -3765,7 +3017,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_1 (
     .C(clock),
     .CE(write_state_LUT5_I0_1_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[6]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[6]),
     .Q(mem2[14]),
     .R(1'h0)
   );
@@ -3776,7 +3028,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_10 (
     .C(clock),
     .CE(write_state_LUT5_I0_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[5]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[5]),
     .Q(mem2[5]),
     .R(1'h0)
   );
@@ -3787,7 +3039,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_11 (
     .C(clock),
     .CE(write_state_LUT5_I0_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[4]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[4]),
     .Q(mem2[4]),
     .R(1'h0)
   );
@@ -3798,7 +3050,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_12 (
     .C(clock),
     .CE(write_state_LUT5_I0_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[3]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[3]),
     .Q(mem2[3]),
     .R(1'h0)
   );
@@ -3809,7 +3061,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_13 (
     .C(clock),
     .CE(write_state_LUT5_I0_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[2]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[2]),
     .Q(mem2[2]),
     .R(1'h0)
   );
@@ -3820,7 +3072,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_14 (
     .C(clock),
     .CE(write_state_LUT5_I0_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[1]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[1]),
     .Q(mem2[1]),
     .R(1'h0)
   );
@@ -3831,7 +3083,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_15 (
     .C(clock),
     .CE(write_state_LUT5_I0_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[0]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[0]),
     .Q(mem2[0]),
     .R(1'h0)
   );
@@ -3842,7 +3094,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_2 (
     .C(clock),
     .CE(write_state_LUT5_I0_1_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[5]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[5]),
     .Q(mem2[13]),
     .R(1'h0)
   );
@@ -3853,7 +3105,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_3 (
     .C(clock),
     .CE(write_state_LUT5_I0_1_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[4]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[4]),
     .Q(mem2[12]),
     .R(1'h0)
   );
@@ -3864,7 +3116,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_4 (
     .C(clock),
     .CE(write_state_LUT5_I0_1_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[3]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[3]),
     .Q(mem2[11]),
     .R(1'h0)
   );
@@ -3875,7 +3127,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_5 (
     .C(clock),
     .CE(write_state_LUT5_I0_1_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[2]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[2]),
     .Q(mem2[10]),
     .R(1'h0)
   );
@@ -3886,7 +3138,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_6 (
     .C(clock),
     .CE(write_state_LUT5_I0_1_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[1]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[1]),
     .Q(mem2[9]),
     .R(1'h0)
   );
@@ -3897,7 +3149,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_7 (
     .C(clock),
     .CE(write_state_LUT5_I0_1_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[0]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[0]),
     .Q(mem2[8]),
     .R(1'h0)
   );
@@ -3908,7 +3160,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_8 (
     .C(clock),
     .CE(write_state_LUT5_I0_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[7]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[7]),
     .Q(mem2[7]),
     .R(1'h0)
   );
@@ -3919,7 +3171,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) mem2_FDRE_Q_9 (
     .C(clock),
     .CE(write_state_LUT5_I0_O),
-    .D(indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_LUT3_I2_O[6]),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[6]),
     .Q(mem2[6]),
     .R(1'h0)
   );
@@ -3929,7 +3181,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q (
     .C(clock),
-    .CE(mem3_FDRE_Q_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
     .Q(mem3[15]),
     .R(1'h0)
@@ -3940,7 +3192,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_1 (
     .C(clock),
-    .CE(mem3_FDRE_Q_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
     .Q(mem3[14]),
     .R(1'h0)
@@ -3951,7 +3203,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_10 (
     .C(clock),
-    .CE(mem3_FDRE_Q_9_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
     .Q(mem3[5]),
     .R(1'h0)
@@ -3962,7 +3214,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_11 (
     .C(clock),
-    .CE(mem3_FDRE_Q_9_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
     .Q(mem3[4]),
     .R(1'h0)
@@ -3973,7 +3225,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_12 (
     .C(clock),
-    .CE(mem3_FDRE_Q_9_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
     .Q(mem3[3]),
     .R(1'h0)
@@ -3984,7 +3236,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_13 (
     .C(clock),
-    .CE(mem3_FDRE_Q_9_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
     .Q(mem3[2]),
     .R(1'h0)
@@ -3995,7 +3247,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_14 (
     .C(clock),
-    .CE(mem3_FDRE_Q_9_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
     .Q(mem3[1]),
     .R(1'h0)
@@ -4006,7 +3258,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_15 (
     .C(clock),
-    .CE(mem3_FDRE_Q_9_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
     .Q(mem3[0]),
     .R(1'h0)
@@ -4017,7 +3269,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_2 (
     .C(clock),
-    .CE(mem3_FDRE_Q_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
     .Q(mem3[13]),
     .R(1'h0)
@@ -4028,7 +3280,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_3 (
     .C(clock),
-    .CE(mem3_FDRE_Q_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
     .Q(mem3[12]),
     .R(1'h0)
@@ -4039,7 +3291,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_4 (
     .C(clock),
-    .CE(mem3_FDRE_Q_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
     .Q(mem3[11]),
     .R(1'h0)
@@ -4050,7 +3302,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_5 (
     .C(clock),
-    .CE(mem3_FDRE_Q_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
     .Q(mem3[10]),
     .R(1'h0)
@@ -4061,7 +3313,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_6 (
     .C(clock),
-    .CE(mem3_FDRE_Q_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
     .Q(mem3[9]),
     .R(1'h0)
@@ -4072,7 +3324,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_7 (
     .C(clock),
-    .CE(mem3_FDRE_Q_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
     .Q(mem3[8]),
     .R(1'h0)
@@ -4083,7 +3335,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_8 (
     .C(clock),
-    .CE(mem3_FDRE_Q_9_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
     .Q(mem3[7]),
     .R(1'h0)
@@ -4094,31 +3346,10 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem3_FDRE_Q_9 (
     .C(clock),
-    .CE(mem3_FDRE_Q_9_CE),
+    .CE(write_state_LUT2_I0_1_O_LUT5_I4_1_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
     .Q(mem3[6]),
     .R(1'h0)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd1073741824)
-  ) mem3_FDRE_Q_CE_LUT5_O (
-    .I0(reset),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
-    .I2(mem3_FDRE_Q_CE_LUT5_O_I2[2]),
-    .I3(ripple_B_LUT5_I3_O[1]),
-    .I4(write_state_LUT2_I0_O[0]),
-    .O(mem3_FDRE_Q_CE)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h8)
-  ) mem3_FDRE_Q_CE_LUT5_O_I2_LUT2_O (
-    .I0(temp_address[1]),
-    .I1(temp_address[0]),
-    .O(mem3_FDRE_Q_CE_LUT5_O_I2[2])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -4126,7 +3357,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O),
+    .CE(mem4_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
     .Q(mem4[15]),
     .R(1'h0)
@@ -4137,7 +3368,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_1 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O),
+    .CE(mem4_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
     .Q(mem4[14]),
     .R(1'h0)
@@ -4148,7 +3379,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_10 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O),
+    .CE(write_state_LUT2_I0_1_O_LUT6_I5_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
     .Q(mem4[5]),
     .R(1'h0)
@@ -4159,7 +3390,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_11 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O),
+    .CE(write_state_LUT2_I0_1_O_LUT6_I5_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
     .Q(mem4[4]),
     .R(1'h0)
@@ -4170,7 +3401,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_12 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O),
+    .CE(write_state_LUT2_I0_1_O_LUT6_I5_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
     .Q(mem4[3]),
     .R(1'h0)
@@ -4181,7 +3412,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_13 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O),
+    .CE(write_state_LUT2_I0_1_O_LUT6_I5_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
     .Q(mem4[2]),
     .R(1'h0)
@@ -4192,7 +3423,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_14 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O),
+    .CE(write_state_LUT2_I0_1_O_LUT6_I5_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
     .Q(mem4[1]),
     .R(1'h0)
@@ -4203,7 +3434,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_15 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O),
+    .CE(write_state_LUT2_I0_1_O_LUT6_I5_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
     .Q(mem4[0]),
     .R(1'h0)
@@ -4214,7 +3445,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_2 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O),
+    .CE(mem4_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
     .Q(mem4[13]),
     .R(1'h0)
@@ -4225,7 +3456,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_3 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O),
+    .CE(mem4_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
     .Q(mem4[12]),
     .R(1'h0)
@@ -4236,7 +3467,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_4 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O),
+    .CE(mem4_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
     .Q(mem4[11]),
     .R(1'h0)
@@ -4247,7 +3478,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_5 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O),
+    .CE(mem4_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
     .Q(mem4[10]),
     .R(1'h0)
@@ -4258,7 +3489,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_6 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O),
+    .CE(mem4_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
     .Q(mem4[9]),
     .R(1'h0)
@@ -4269,7 +3500,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_7 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O),
+    .CE(mem4_FDRE_Q_CE),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
     .Q(mem4[8]),
     .R(1'h0)
@@ -4280,7 +3511,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_8 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O),
+    .CE(write_state_LUT2_I0_1_O_LUT6_I5_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
     .Q(mem4[7]),
     .R(1'h0)
@@ -4291,7 +3522,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(1'h0)
   ) mem4_FDRE_Q_9 (
     .C(clock),
-    .CE(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O),
+    .CE(write_state_LUT2_I0_1_O_LUT6_I5_O),
     .D(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
     .Q(mem4[6]),
     .R(1'h0)
@@ -4310,14 +3541,652 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
   LUT5 #(
-    .INIT(32'd1410352128)
+    .INIT(32'd1360084992)
   ) read_state_FDRE_Q_CE_LUT5_O (
     .I0(state[1]),
     .I1(state[0]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
-    .I3(state_FDRE_Q_CE_LUT6_O_I5[5]),
-    .I4(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [5]),
+    .I2(started_transaction),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I3),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4[5]),
     .O(read_state_FDRE_Q_CE)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:226.3-234.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) read_state_FDRE_Q_CE_LUT5_O_I3_FDCE_Q (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(read_state_FDRE_Q_CE_LUT5_O_I3_FDCE_Q_D),
+    .Q(read_state_FDRE_Q_CE_LUT5_O_I3)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd1048576)
+  ) read_state_FDRE_Q_CE_LUT5_O_I3_FDCE_Q_D_LUT5_O (
+    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[0]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[1]),
+    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[2]),
+    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[3]),
+    .I4(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_O_FDCE_D_Q[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I3_FDCE_Q_D)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd128)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT5_O (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
+    .I4(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4[5])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hefff0000ffff0000)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I5(read_state_FDRE_Q_CE_LUT5_O_I4[5]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd272629760)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
+    .I4(CLKB_EN_FDRE_Q_CE[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd125239296)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1 (
+    .I0(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[0]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[3]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h4000)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O (
+    .I0(mem2[15]),
+    .I1(mem2[14]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2[2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2[3]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:254.41-254.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
+  CARRY4 read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO (
+    .CI(1'h0),
+    .CO({ read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_1, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_2 }),
+    .CYINIT(1'h0),
+    .DI(4'h1),
+    .O({ read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_1[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2[0], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_3 }),
+    .S({ mem2[3:1], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_S })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:254.41-254.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI (
+    .CI(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO),
+    .CO({ read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_1, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_2, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_1[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_2[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_3[2] }),
+    .S(mem2[7:4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:254.41-254.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI (
+    .CI(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO),
+    .CO({ read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_1, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_2, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2] }),
+    .S(mem2[11:8])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:254.41-254.49|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI (
+    .CI(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO),
+    .CO({ read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_1, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_2, read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_CO_3 }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2] }),
+    .S(mem2[15:12])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1_LUT3_I2 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2_LUT3_I2 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3_LUT3_I2 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O_LUT3_O (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[7])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O_LUT3_O_1 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[6])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O_LUT3_O_2 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[5])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O_LUT3_O_3 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_LUT3_I2_O[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_1_LUT3_I2 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [2]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_1[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'hac)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0 (
+    .I0(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2[0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O_LUT3_O (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[7])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O_LUT3_O_1 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_1[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[6])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O_LUT3_O_2 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_2[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[5])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O_LUT3_O_3 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_3[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'he2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O_LUT3_O_4 (
+    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [3]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
+  LUT3 #(
+    .INIT(8'h5c)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O_LUT3_O_5 (
+    .I0(mem2[0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [0]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2_LUT3_I0_O[0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h8)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_LUT2_O (
+    .I0(state[1]),
+    .I1(state[0]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_S_INV_O (
+    .I(mem2[0]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_S)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h8000)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_LUT4_O (
+    .I0(mem2[13]),
+    .I1(mem2[12]),
+    .I2(mem2[11]),
+    .I3(mem2[10]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd2147483648)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O (
+    .I0(mem2[5]),
+    .I1(mem2[4]),
+    .I2(mem2[3]),
+    .I3(mem2[2]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_I4[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd131072)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_1 (
+    .I0(mem2[15]),
+    .I1(mem2[14]),
+    .I2(mem2[13]),
+    .I3(mem2[12]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_1_I4[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h0001)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_1_I4_LUT4_O (
+    .I0(mem2[11]),
+    .I1(mem2[10]),
+    .I2(mem2[9]),
+    .I3(mem2[8]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_1_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd65536)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_2 (
+    .I0(mem2[7]),
+    .I1(mem2[6]),
+    .I2(mem2[5]),
+    .I3(mem2[4]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_2_I4[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h0001)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_2_I4_LUT4_O (
+    .I0(mem2[3]),
+    .I1(mem2[2]),
+    .I2(mem2[1]),
+    .I3(mem2[0]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_2_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd1061137151)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_3 (
+    .I0(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[0]),
+    .I1(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[1]),
+    .I2(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[2]),
+    .I3(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[3]),
+    .I4(mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h8000)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_I4_LUT4_O (
+    .I0(mem2[9]),
+    .I1(mem2[8]),
+    .I2(mem2[7]),
+    .I3(mem2[6]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'h5555555540000000)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O (
+    .I0(indefinite_mode),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[3]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[4]),
+    .I5(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[5]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd2415919104)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O (
+    .I0(mem1[12]),
+    .I1(mem3[12]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2[2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2[3]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd2147483648)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1 (
+    .I0(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[0]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[3]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[5])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd2416508928)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O (
+    .I0(mem2[15]),
+    .I1(mem4[15]),
+    .I2(mem2[8]),
+    .I3(mem4[8]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_I4[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd2416508928)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_1 (
+    .I0(mem4[12]),
+    .I1(mem2[12]),
+    .I2(mem4[2]),
+    .I3(mem2[2]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_1_I4[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h9009)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_1_I4_LUT4_O (
+    .I0(mem4[3]),
+    .I1(mem2[3]),
+    .I2(mem4[1]),
+    .I3(mem2[1]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_1_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd2416508928)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_2 (
+    .I0(mem4[14]),
+    .I1(mem2[14]),
+    .I2(mem4[6]),
+    .I3(mem2[6]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_2_I4[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hdd0d00000000dd0d)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_2_I4_LUT6_O (
+    .I0(mem4[11]),
+    .I1(mem2[11]),
+    .I2(mem2[9]),
+    .I3(mem4[9]),
+    .I4(mem4[0]),
+    .I5(mem2[0]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_2_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h9009)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_I4_LUT4_O (
+    .I0(mem4[10]),
+    .I1(mem2[10]),
+    .I2(mem4[4]),
+    .I3(mem2[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hb0bb00000000b0bb)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT6_O (
+    .I0(mem2[13]),
+    .I1(mem4[13]),
+    .I2(mem2[9]),
+    .I3(mem4[9]),
+    .I4(mem2[7]),
+    .I5(mem4[7]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hd0dd00000000d0dd)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT6_O_1 (
+    .I0(mem2[13]),
+    .I1(mem4[13]),
+    .I2(mem4[11]),
+    .I3(mem2[11]),
+    .I4(mem2[5]),
+    .I5(mem4[5]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h9009)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O (
+    .I0(mem1[3]),
+    .I1(mem3[3]),
+    .I2(mem3[2]),
+    .I3(mem1[2]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'hdd0d)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_1 (
+    .I0(mem1[15]),
+    .I1(mem3[15]),
+    .I2(mem1[9]),
+    .I3(mem3[9]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h0900)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2 (
+    .I0(mem1[6]),
+    .I1(mem3[6]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2_I2[2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2_I2[3]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h6)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2_I2_LUT2_O (
+    .I0(mem3[8]),
+    .I1(mem1[8]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2_I2[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h9009)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2_I2_LUT4_O (
+    .I0(mem3[11]),
+    .I1(mem1[11]),
+    .I2(mem1[4]),
+    .I3(mem3[4]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2_I2[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hd0dd00000000d0dd)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O (
+    .I0(mem1[13]),
+    .I1(mem3[13]),
+    .I2(mem1[1]),
+    .I3(mem3[1]),
+    .I4(mem3[0]),
+    .I5(mem1[0]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'h9099909900009099)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_1 (
+    .I0(mem1[10]),
+    .I1(mem3[10]),
+    .I2(mem1[9]),
+    .I3(mem3[9]),
+    .I4(mem1[1]),
+    .I5(mem3[1]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'h0000b00b00000000)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2 (
+    .I0(mem1[13]),
+    .I1(mem3[13]),
+    .I2(mem1[5]),
+    .I3(mem3[5]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2_I4[4]),
+    .I5(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2_I4[5]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h2)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2_I4_LUT2_O (
+    .I0(mem1[14]),
+    .I1(mem3[14]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2_I4[4])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'hb0bb00000000b0bb)
+  ) read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2_I4_LUT6_O (
+    .I0(mem1[15]),
+    .I1(mem3[15]),
+    .I2(mem1[14]),
+    .I3(mem3[14]),
+    .I4(mem3[7]),
+    .I5(mem1[7]),
+    .O(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2_I4[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
@@ -4347,19 +4216,6 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .D(DATA1_LUT2_O_I1_LUT2_I0_O[1]),
     .Q(ripple_A),
     .R(1'h0)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h0bbb0fff0fff0fff)
-  ) ripple_A_LUT6_I2 (
-    .I0(temp_address[1]),
-    .I1(temp_address[0]),
-    .I2(ripple_A),
-    .I3(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I4(ripple_B_LUT5_I3_O[1]),
-    .I5(ripple_B_LUT5_I3_O[3]),
-    .O(ripple_A_LUT6_I2_O[3])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -4399,9 +4255,9 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   LUT4 #(
     .INIT(16'h8421)
   ) ripple_B_FDRE_Q_D_LUT6_O_I4_LUT4_O (
-    .I0(mem0[4]),
+    .I0(mem0[2]),
     .I1(mem0[0]),
-    .I2(counter_A[12]),
+    .I2(counter_A[10]),
     .I3(counter_A[8]),
     .O(ripple_B_FDRE_Q_D_LUT6_O_I4[4])
   );
@@ -4410,24 +4266,12 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   LUT5 #(
     .INIT(32'd2216755200)
   ) ripple_B_FDRE_Q_D_LUT6_O_I4_LUT5_O (
-    .I0(mem0[3]),
-    .I1(mem0[2]),
-    .I2(counter_A[11]),
-    .I3(counter_A[10]),
-    .I4(ripple_B_FDRE_Q_D_LUT6_O_I4_LUT5_O_I4[4]),
-    .O(ripple_B_FDRE_Q_D_LUT6_O_I4[5])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd2216755200)
-  ) ripple_B_FDRE_Q_D_LUT6_O_I4_LUT5_O_I4_LUT5_I4 (
-    .I0(mem0[11]),
-    .I1(mem0[9]),
-    .I2(counter_A[13]),
+    .I0(mem0[4]),
+    .I1(mem0[3]),
+    .I2(counter_A[12]),
     .I3(counter_A[11]),
     .I4(ripple_B_FDRE_Q_D_LUT6_O_I4_LUT5_O_I4[4]),
-    .O(DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4[5])
+    .O(ripple_B_FDRE_Q_D_LUT6_O_I4[5])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
@@ -4461,7 +4305,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .I1(state[1]),
     .I2(state[0]),
     .I3(ripple_B),
-    .I4(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
+    .I4(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
     .O(ripple_B_LUT5_I3_O[4])
   );
   (* module_not_derived = 32'd1 *)
@@ -4703,7 +4547,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .I1(started_transaction),
     .I2(read_state_FDRE_Q_D_LUT2_O_I1[1]),
     .I3(reset),
-    .I4(started_transaction_FDSE_Q_D_LUT5_O_I4),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I3),
     .O(started_transaction_FDSE_Q_D)
   );
   (* module_not_derived = 32'd1 *)
@@ -4733,7 +4577,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .I1(temp_address[2]),
     .I2(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2]),
     .I3(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[3]),
-    .O(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT4_I2_O)
+    .O(TX_DATA_FDRE_Q_CE)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
@@ -4741,23 +4585,11 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(32'd1073741824)
   ) started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2 (
     .I0(reset),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
-    .I2(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2]),
-    .I3(ripple_B_LUT5_I3_O[1]),
-    .I4(write_state_LUT2_I0_1_O[4]),
-    .O(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_O)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd1073741824)
-  ) started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1 (
-    .I0(reset),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
     .I2(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2]),
     .I3(ripple_B_LUT5_I3_O[1]),
     .I4(write_state_LUT2_I0_O[0]),
-    .O(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT5_I2_1_O)
+    .O(mem0_FDRE_Q_CE)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
@@ -4767,23 +4599,10 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .I0(reset),
     .I1(temp_address[3]),
     .I2(temp_address[2]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
-    .I4(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2]),
-    .I5(write_state_LUT2_I0_1_O[4]),
-    .O(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_O)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h1000000000000000)
-  ) started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1 (
-    .I0(reset),
-    .I1(temp_address[3]),
-    .I2(temp_address[2]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
     .I4(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2]),
     .I5(write_state_LUT2_I0_O[0]),
-    .O(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O_LUT6_I4_1_O)
+    .O(mem4_FDRE_Q_CE)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
@@ -4793,29 +4612,6 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .I0(reset),
     .I1(read_state_FDRE_Q_D_LUT2_O_I1[1]),
     .O(started_transaction_FDSE_Q_D_LUT5_O_I0[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:226.3-234.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) started_transaction_FDSE_Q_D_LUT5_O_I4_FDCE_Q (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(started_transaction_FDSE_Q_D_LUT5_O_I4_FDCE_Q_D),
-    .Q(started_transaction_FDSE_Q_D_LUT5_O_I4)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
-  LUT5 #(
-    .INIT(32'd1048576)
-  ) started_transaction_FDSE_Q_D_LUT5_O_I4_FDCE_Q_D_LUT5_O (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[1]),
-    .I2(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[2]),
-    .I3(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[3]),
-    .I4(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O[4]),
-    .O(started_transaction_FDSE_Q_D_LUT5_O_I4_FDCE_Q_D)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -4840,64 +4636,62 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .R(reset)
   );
   (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'heef5ee00aaf5aa00)
-  ) state_FDRE_Q_CE_LUT6_O (
-    .I0(state[1]),
-    .I1(read_state[0]),
-    .I2(write_state[0]),
-    .I3(state[0]),
-    .I4(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
-    .I5(state_FDRE_Q_CE_LUT6_O_I5[5]),
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h000e)
+  ) state_FDRE_Q_CE_LUT4_O (
+    .I0(state[0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
+    .I2(write_state_LUT2_I0_O[0]),
+    .I3(state_FDRE_Q_CE_LUT4_O_I3[3]),
     .O(state_FDRE_Q_CE)
   );
   (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT2 #(
-    .INIT(4'h8)
-  ) state_FDRE_Q_CE_LUT6_O_I5_LUT2_O (
-    .I0(started_transaction),
-    .I1(started_transaction_FDSE_Q_D_LUT5_O_I4),
-    .O(state_FDRE_Q_CE_LUT6_O_I5[5])
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
+  LUT4 #(
+    .INIT(16'h7f00)
+  ) state_FDRE_Q_CE_LUT4_O_I3_LUT4_O (
+    .I0(read_state[0]),
+    .I1(started_transaction),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I3),
+    .I3(read_state_FDRE_Q_D_LUT2_O_I1[1]),
+    .O(state_FDRE_Q_CE_LUT4_O_I3[3])
   );
   (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hf0f0f0f0f0fcf0f8)
-  ) state_FDRE_Q_D_LUT6_O (
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd3435986140)
+  ) state_FDRE_Q_D_LUT5_O (
     .I0(indefinite_mode),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(indefinite_mode_LUT5_I0_O[2]),
-    .I3(indefinite_mode_LUT5_I0_O[3]),
-    .I4(indefinite_mode_LUT5_I0_O[4]),
-    .I5(indefinite_mode_LUT5_I0_O[5]),
+    .I1(state_FDRE_Q_D_LUT5_O_I1[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[3]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[4]),
     .O(state_FDRE_Q_D[0])
   );
   (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'hf0f0f0f0f0fcf0f8)
-  ) state_FDRE_Q_D_LUT6_O_1 (
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd3435986140)
+  ) state_FDRE_Q_D_LUT5_O_1 (
     .I0(indefinite_mode),
-    .I1(indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2]),
-    .I2(state_FDRE_Q_D_LUT6_O_1_I2[2]),
-    .I3(indefinite_mode_LUT5_I0_O[3]),
-    .I4(indefinite_mode_LUT5_I0_O[4]),
-    .I5(indefinite_mode_LUT5_I0_O[5]),
+    .I1(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[1]),
+    .I2(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[2]),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[3]),
+    .I4(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[4]),
     .O(state_FDRE_Q_D[1])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
   LUT5 #(
-    .INIT(32'd272629760)
-  ) state_FDRE_Q_D_LUT6_O_1_I2_LUT5_O (
+    .INIT(32'd4718592)
+  ) state_FDRE_Q_D_LUT5_O_I1_LUT5_O (
     .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
     .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
     .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
     .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
     .I4(CLKB_EN_FDRE_Q_CE[4]),
-    .O(state_FDRE_Q_D_LUT6_O_1_I2[2])
+    .O(state_FDRE_Q_D_LUT5_O_I1[1])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -4948,7 +4742,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   LUT2 #(
     .INIT(4'h8)
   ) temp_address_FDRE_Q_CE_LUT2_O (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
     .I1(CLKB_EN_FDRE_Q_CE[4]),
     .O(temp_address_FDRE_Q_CE)
   );
@@ -5045,7 +4839,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   LUT2 #(
     .INIT(4'h4)
   ) \transceiver.uart_receiver_trx_wrapper.o_rx_data_FDCE_Q_CE_LUT2_O  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [1]),
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [1]),
     .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
     .O(\transceiver.uart_receiver_trx_wrapper.o_rx_data_FDCE_Q_CE )
   );
@@ -5111,28 +4905,17 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .CE(1'h1),
     .CLR(reset),
     .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O ),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
-  LUT4 #(
-    .INIT(16'h0008)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q_LUT4_O  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.o_rx_data [5]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.o_rx_data [7]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.o_rx_data [6]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.o_rx_data [4]),
-    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [5])
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
   LUT4 #(
     .INIT(16'hfbff)
   ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT4_O  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [0]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [1]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [2]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [3]),
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [1]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [2]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [3]),
     .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3 )
   );
   (* module_not_derived = 32'd1 *)
@@ -5144,18 +4927,123 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .CE(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O ),
     .CLR(reset),
     .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3 ),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2])
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0])
   );
   (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:271.3-277.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:42.41-42.97" *)
-  FDPE #(
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:320.24-320.39|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
+  CARRY4 \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O  (
+    .CI(1'h0),
+    .CO({ \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_CO , \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_CO_1 , \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_CO_2 , \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_CO_3  }),
+    .CYINIT(1'h0),
+    .DI(4'h1),
+    .O({ \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [1], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O [1], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1 [1], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_2  }),
+    .S({ \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [1], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [2], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S  })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT4 #(
+    .INIT(16'he020)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1_LUT4_I3  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1 [1]),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1_LUT4_I3_O )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:313.3-323.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
     .INIT(1'hx)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_FDPE_Q  (
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1_LUT4_I3_O_FDCE_D  (
     .C(clock),
     .CE(1'h1),
-    .D(\transceiver.uart_receiver_trx_wrapper.r_rx_sync [1]),
-    .PRE(reset),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [1])
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1_LUT4_I3_O ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT4 #(
+    .INIT(16'he020)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O [1]),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:313.3-323.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:313.3-323.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT4 #(
+    .INIT(16'he020)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D_LUT4_O  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [1]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [1]),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_FDCE_Q_D )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'h0000000000000004)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q_LUT6_O  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I ),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [2]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [3]),
+    .I4(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [2]),
+    .I5(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q [3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O  (
+    .I(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:313.3-323.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I_FDCE_Q  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I_FDCE_Q_D ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT3 #(
+    .INIT(8'h48)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I_FDCE_Q_D_LUT3_O  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I_FDCE_Q_D )
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
@@ -5172,16 +5060,27 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(8'h04)
   ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT3_O  (
     .I0(\transceiver.uart_receiver_trx_wrapper.r_rx_sync [1]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [1]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT3_O_I1 [1]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0]),
     .O(\transceiver.uart_receiver_trx_wrapper.w_start_det )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:271.3-277.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:42.41-42.97" *)
+  FDPE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT3_O_I1_FDPE_Q  (
+    .C(clock),
+    .CE(1'h1),
+    .D(\transceiver.uart_receiver_trx_wrapper.r_rx_sync [1]),
+    .PRE(reset),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT3_O_I1 [1])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
   LUT4 #(
     .INIT(16'h0023)
   ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2]),
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0]),
     .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
     .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [2]),
     .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det ),
@@ -5194,7 +5093,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .CO({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO_1 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO_2 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO_3  }),
     .CYINIT(1'h0),
     .DI(4'h1),
-    .O({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1 [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_2  }),
+    .O({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1 [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_2  }),
     .S({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [2], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [2], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [3], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S  })
   );
   (* module_not_derived = 32'd1 *)
@@ -5213,7 +5112,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(16'he200)
   ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I2  (
     .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
     .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO_CARRY4_CI_O_3 [0]),
     .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1]),
     .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I2_O )
@@ -5223,8 +5122,8 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   LUT4 #(
     .INIT(16'he200)
   ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [2]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [3]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
     .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1 [0]),
     .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1]),
     .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O )
@@ -5238,7 +5137,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .CE(1'h1),
     .CLR(reset),
     .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O ),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [2])
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [3])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:301.3-311.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
@@ -5249,15 +5148,15 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .CE(1'h1),
     .CLR(reset),
     .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q_FDCE_Q_D ),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [3])
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [2])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT4 #(
     .INIT(16'he200)
   ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q_FDCE_Q_D_LUT4_O  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [3]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
     .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [0]),
     .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1]),
     .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q_FDCE_Q_D )
@@ -5268,10 +5167,150 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(16'he200)
   ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2  (
     .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [2]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
     .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O [0]),
     .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1]),
     .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h2)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0 [0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h2)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1_I0 [0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1_O )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1_O_FDCE_D  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1_O ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h2)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0 [0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_O )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:396.18-396.29|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
+  CARRY4 \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O  (
+    .CI(1'h0),
+    .CO({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_1 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_2 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO_3  }),
+    .CYINIT(1'h0),
+    .DI(4'h1),
+    .O({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1_I0 [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0 [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O_1  }),
+    .S({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [2:1], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [3], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_S  })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_O_FDCE_D  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_O ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [3])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h1)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_3  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O_I4 ),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_3_O )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:396.18-396.29|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:186.14-194.8" *)
+  CARRY4 \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O  (
+    .CI(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_CO ),
+    .CO({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_1 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_2 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_CO_3  }),
+    .CYINIT(1'h0),
+    .DI(4'h0),
+    .O({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O_1 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0_CARRY4_O_O_2 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0 [0] }),
+    .S({ 3'h0, \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [0] })
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [0])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q_FDCE_Q  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_O ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd8192)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [0]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [1]),
+    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [2]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [3]),
+    .I4(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O_I4 ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:391.3-403.6|../lib/uart_transceiver.v:106.5-110.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
+  FDCE #(
+    .INIT(1'hx)
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O_I4_FDCE_Q  (
+    .C(clock),
+    .CE(1'h1),
+    .CLR(reset),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_3_O ),
+    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O_I4 )
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
+  INV \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O_I4_INV_I  (
+    .I(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O_I4 ),
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0_CARRY4_O_S )
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:301.3-311.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
@@ -5309,134 +5348,18 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .C(clock),
     .CE(1'h1),
     .CLR(reset),
-    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_LUT3_I2_O ),
+    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_FDCE_Q_D ),
     .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I )
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
-  LUT6 #(
-    .INIT(64'h0000000000000004)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0 ),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [2]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [3]),
-    .I4(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [2]),
-    .I5(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I ),
-    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [3])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:313.3-323.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_FDCE_Q  (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_FDCE_Q_D ),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0 )
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:36.13-36.48" *)
-  INV \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_INV_I  (
-    .I(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0 ),
-    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_INV_I_O )
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT3 #(
-    .INIT(8'h48)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_LUT3_I2  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0 ),
-    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_FDCE_Q_D )
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:313.3-323.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q  (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D ),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:313.3-323.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1  (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D ),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [2])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT4 #(
-    .INIT(16'he020)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [2]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O_I3 [1]),
-    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D )
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:313.3-323.6|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2  (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D ),
-    .Q(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [0])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT4 #(
-    .INIT(16'he020)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [0]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O_I3 [1]),
-    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D )
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
-  LUT4 #(
-    .INIT(16'he020)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O  (
-    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [1]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [1]),
-    .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2]),
-    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3 [1]),
-    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D )
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:320.24-320.39|../lib/uart_transceiver.v:91.5-99.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/arith_map.v:176.11-184.5" *)
-  CARRY4 \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O  (
-    .CI(1'h0),
-    .CO({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_1 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_2 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CO_3  }),
-    .CYINIT(1'h0),
-    .DI(4'h1),
-    .O({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3 [1], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O_I3 [1], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O_I3 [1], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3_CARRY4_O_O  }),
-    .S({ \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [1], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [2], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O [0], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0_INV_I_O  })
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
   LUT3 #(
     .INIT(8'h60)
-  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_LUT3_I2  (
-    .I0(i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[0]),
+  ) \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_FDCE_Q_D_LUT3_O  (
+    .I0(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [0]),
     .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I ),
     .I2(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1]),
-    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_LUT3_I2_O )
+    .O(\transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_FDCE_Q_D )
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:208.3-224.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:42.41-42.97" *)
@@ -5455,7 +5378,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(16'h00e2)
   ) tx_LUT4_I0 (
     .I0(tx),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
     .I2(tx_LUT4_I0_I2[0]),
     .I3(i_tx_start_LUT2_I0_1_O[2]),
     .O(tx_FDPE_Q_D)
@@ -5477,7 +5400,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(32'd4042321442)
   ) tx_LUT4_I0_I2_LUT5_I0 (
     .I0(tx_LUT4_I0_I2[0]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
     .I2(TX_DATA[0]),
     .I3(tx_LUT4_I0_I2_LUT5_I0_I3[1]),
     .I4(i_tx_start_LUT2_I0_1_O[2]),
@@ -5500,7 +5423,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(32'd4042321442)
   ) tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0 (
     .I0(tx_LUT4_I0_I2_LUT5_I0_I3[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
     .I2(TX_DATA[1]),
     .I3(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3[1]),
     .I4(i_tx_start_LUT2_I0_1_O[2]),
@@ -5523,34 +5446,11 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(32'd4042321442)
   ) tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0 (
     .I0(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
+    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0]),
     .I2(TX_DATA[2]),
-    .I3(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1]),
-    .I4(i_tx_start_LUT2_I0_1_O[2]),
-    .O(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D)
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "../src/main.v:32.22-43.6|../lib/uart_transceiver.v:183.3-195.6|../lib/uart_transceiver.v:72.5-81.4|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:31.41-31.97" *)
-  FDCE #(
-    .INIT(1'hx)
-  ) tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q (
-    .C(clock),
-    .CE(1'h1),
-    .CLR(reset),
-    .D(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D),
-    .Q(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1])
-  );
-  (* module_not_derived = 32'd1 *)
-  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:47.26-48.41" *)
-  LUT5 #(
-    .INIT(32'd4042321442)
-  ) tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0 (
-    .I0(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1]),
-    .I1(i_tx_start_LUT2_I0_O_FDCE_CE_Q[1]),
-    .I2(TX_DATA[3]),
     .I3(i_tx_start_LUT2_I0_1_O[1]),
     .I4(i_tx_start_LUT2_I0_1_O[2]),
-    .O(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D)
+    .O(tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_FDCE_Q_D)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "../src/main.v:107.5-284.8|/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/ff_map.v:68.41-68.95" *)
@@ -5569,7 +5469,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(8'h04)
   ) write_state_FDRE_Q_CE_LUT3_O (
     .I0(state[0]),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
     .I2(write_state_FDRE_Q_CE_LUT3_O_I2[2]),
     .O(write_state_FDRE_Q_CE)
   );
@@ -5610,7 +5510,7 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
   ) write_state_LUT2_I0_1_O_LUT2_I0 (
     .I0(write_state_LUT2_I0_1_O[4]),
     .I1(write_state_LUT2_I0_O[1]),
-    .O(mem1_FDRE_Q_CE)
+    .O(write_state_LUT2_I0_1_O_LUT2_I0_O)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
@@ -5618,11 +5518,66 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(32'd1073741824)
   ) write_state_LUT2_I0_1_O_LUT5_I4 (
     .I0(reset),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
-    .I2(mem3_FDRE_Q_CE_LUT5_O_I2[2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
+    .I2(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2]),
     .I3(ripple_B_LUT5_I3_O[1]),
     .I4(write_state_LUT2_I0_1_O[4]),
-    .O(mem3_FDRE_Q_9_CE)
+    .O(write_state_LUT2_I0_1_O_LUT5_I4_O)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd1073741824)
+  ) write_state_LUT2_I0_1_O_LUT5_I4_1 (
+    .I0(reset),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
+    .I2(write_state_LUT2_I0_1_O_LUT5_I4_1_I2[2]),
+    .I3(ripple_B_LUT5_I3_O[1]),
+    .I4(write_state_LUT2_I0_1_O[4]),
+    .O(write_state_LUT2_I0_1_O_LUT5_I4_1_O)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h8)
+  ) write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT2_O (
+    .I0(temp_address[1]),
+    .I1(temp_address[0]),
+    .O(write_state_LUT2_I0_1_O_LUT5_I4_1_I2[2])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
+  LUT5 #(
+    .INIT(32'd1073741824)
+  ) write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2 (
+    .I0(reset),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
+    .I2(write_state_LUT2_I0_1_O_LUT5_I4_1_I2[2]),
+    .I3(ripple_B_LUT5_I3_O[1]),
+    .I4(write_state_LUT2_I0_O[0]),
+    .O(write_state_LUT2_I0_1_O_LUT5_I4_1_I2_LUT5_I2_O)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'h1000000000000000)
+  ) write_state_LUT2_I0_1_O_LUT6_I5 (
+    .I0(reset),
+    .I1(temp_address[3]),
+    .I2(temp_address[2]),
+    .I3(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
+    .I4(started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2]),
+    .I5(write_state_LUT2_I0_1_O[4]),
+    .O(write_state_LUT2_I0_1_O_LUT6_I5_O)
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:43.26-44.30" *)
+  LUT2 #(
+    .INIT(4'h4)
+  ) write_state_LUT2_I0_O_LUT2_I0 (
+    .I0(write_state_LUT2_I0_O[0]),
+    .I1(write_state_LUT2_I0_O[1]),
+    .O(mem1_FDRE_Q_9_CE)
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:51.26-53.19" *)
@@ -5630,10 +5585,23 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .INIT(16'h0045)
   ) write_state_LUT2_I0_O_LUT4_O (
     .I0(reset),
-    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2]),
+    .I1(\transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0]),
     .I2(ripple_B_LUT5_I3_O[3]),
-    .I3(ripple_A_LUT6_I2_O[3]),
+    .I3(write_state_LUT2_I0_O_LUT4_O_I3[3]),
     .O(write_state_LUT2_I0_O[1])
+  );
+  (* module_not_derived = 32'd1 *)
+  (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:61.26-63.41" *)
+  LUT6 #(
+    .INIT(64'h0bbb0fff0fff0fff)
+  ) write_state_LUT2_I0_O_LUT4_O_I3_LUT6_O (
+    .I0(temp_address[1]),
+    .I1(temp_address[0]),
+    .I2(ripple_A),
+    .I3(read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1]),
+    .I4(ripple_B_LUT5_I3_O[1]),
+    .I5(ripple_B_LUT5_I3_O[3]),
+    .O(write_state_LUT2_I0_O_LUT4_O_I3[3])
   );
   (* module_not_derived = 32'd1 *)
   (* src = "/opt/go-configure-sw-hub/bin/external/yosys/v59/share/xilinx/lut_map.v:56.26-58.30" *)
@@ -5659,109 +5627,109 @@ module main(clock, rx, reset, tx, clock_en, tx_en, DATA1, CLKA, CLKB, DATA2, DAT
     .I4(ripple_B_LUT5_I3_O[4]),
     .O(write_state_LUT5_I0_1_O)
   );
-  assign dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_2_I4[3:0] = { read_state[0], temp_address[2], mem4[3], mem4[11] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[1:0] = { \transceiver.uart_receiver_trx_wrapper.o_rx_data [1], dir_A };
-  assign dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_4_I4[3:0] = { read_state[0], mem4[1], temp_address[2], mem4[9] };
-  assign { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2[3:2], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2[0] } = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [1], dir_A };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q [4] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT5_O_I4 ;
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_1_I0 [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ;
+  assign { \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT3_O_I1 [2], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT3_O_I1 [0] } = { \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0], \transceiver.uart_receiver_trx_wrapper.r_rx_sync [1] };
+  assign { \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [3], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [0] } = { \transceiver.uart_receiver_trx_wrapper.w_start_det , \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0] };
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q[0] = i_tx_start;
+  assign i_tx_start_LUT2_I0_1_O[0] = TX_DATA[2];
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_2_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q[1];
   assign CLKB_EN_FDRE_Q_CE[3:0] = { \transceiver.uart_receiver_trx_wrapper.o_rx_data [4], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5] };
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0];
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3] };
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_O_FDCE_D_Q[4] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT5_O_I4;
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_1_I0[1] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D;
-  assign i_tx_start_LUT2_I0_1_O[0] = TX_DATA[3];
-  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0] = \transceiver.uart_receiver_trx_wrapper.r_rx_sync [1];
-  assign { \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [3], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [0] } = { \transceiver.uart_receiver_trx_wrapper.w_start_det , \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2], dir_A };
-  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1 [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1];
-  assign { tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[2], tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[2] };
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q[0];
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1[1] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0];
-  assign { \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [5:4], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [1:0] } = { \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [2:1], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_I0  };
-  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O_I3 [0] = \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2];
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_CO_2[1:0] = { mem1[14], mem1[15] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4[3:0] = { mem1[12], mem1[13], mem1[14], mem1[15] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1[0] = indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0[4];
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_I4[3:0] = { mem2[6], mem2[7], mem2[8], mem2[9] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2[1:0] = { mem2[14], mem2[15] };
-  assign indefinite_mode_LUT5_I0_I1[0] = indefinite_mode;
-  assign indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2_LUT6_O_I4[3:0] = { mem2[4], mem4[4], mem4[10], mem2[10] };
-  assign indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_1_I2[1:0] = { mem4[7], mem2[7] };
-  assign indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2_LUT6_O_I4[3:0] = { mem1[1], mem3[1], mem1[15], mem3[15] };
-  assign indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT5_O_I2[1:0] = { mem1[8], mem3[8] };
-  assign indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_3_I4[3:0] = { mem3[9], mem1[9], mem3[14], mem1[14] };
-  assign indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_2_I4[3:0] = { mem2[9], mem4[9], mem4[11], mem2[11] };
-  assign indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_1_I4[3:0] = { mem4[2], mem2[2], mem2[12], mem4[12] };
-  assign indefinite_mode_LUT5_I0_O_LUT6_O_1_I0_LUT6_O_I4[3:0] = { mem3[2], mem1[2], mem1[6], mem3[6] };
-  assign { \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [4:3], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [1:0] } = { \transceiver.uart_receiver_trx_wrapper.o_rx_data [1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3], \transceiver.uart_receiver_trx_wrapper.o_rx_data [0], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2] };
-  assign indefinite_mode_LUT5_I0_O[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], indefinite_mode };
-  assign { state_FDRE_Q_D_LUT6_O_1_I2[5:3], state_FDRE_Q_D_LUT6_O_1_I2[1:0] } = { indefinite_mode_LUT5_I0_O[5:3], indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], indefinite_mode };
-  assign { i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[5], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_LUT4_I3_O_FDCE_D_Q[1:0] } = { i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I, i_tx_start_LUT2_I0_O_FDCE_CE_Q[1], i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_I0 };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7], dir_A };
-  assign state_FDRE_Q_CE_LUT6_O_I5[4:0] = { \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2], state[0], write_state[0], read_state[0], state[1] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_CARRY4_O_O[3:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2], dir_A, indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O_2[1] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_1[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2] };
-  assign dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_3_I4[3:0] = { read_state[0], mem4[2], temp_address[2], mem4[10] };
-  assign indefinite_mode_LUT6_I0_O[3:0] = { read_state[0], temp_address[2], mem4[7], mem4[15] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2] };
-  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3 [0] = \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2];
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3], dir_A };
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_1_D_LUT4_O_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q[0];
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I1_LUT6_O_I4_CARRY4_CO_O[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3], dir_A };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[0] = \transceiver.uart_receiver_trx_wrapper.o_rx_data [3];
+  assign mem1_FDRE_Q_9_D_LUT5_O_4_I3[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3], dir_A };
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_1_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q[1];
   assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1];
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_D_LUT4_O_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q[0];
-  assign dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_1_I4[3:0] = { read_state[0], temp_address[2], mem4[4], mem4[12] };
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0];
-  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO_CARRY4_CI_O_3 [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1];
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_3[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [4], dir_A };
-  assign { i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3[2], i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[4] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_3[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [4] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_3[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [4], dir_A };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_3[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [4] };
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_I0[1] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D;
-  assign { i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[2], i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[5] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_2[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_2[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_2[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5], dir_A };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_2[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5], dir_A };
-  assign dir_B_LUT6_I1_O[3:0] = { read_state[0], temp_address[2], mem4[5], mem4[13] };
-  assign { i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[2], i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[6] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_1[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6] };
-  assign dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_I4[3:0] = { read_state[0], temp_address[2], mem4[6], mem4[14] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CI_CARRY4_CO_O_1[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6], dir_A };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O_1[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6], dir_A };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_1[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7] };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7] };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_CO_CARRY4_CI_O[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7], dir_A };
+  assign mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_1[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3], dir_A };
+  assign mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_2[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [1], dir_A };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_1[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2] };
+  assign { \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [5:4], \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1_LUT4_I2_O_FDCE_D_Q [1:0] } = { \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [2:1], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_S_INV_O_I  };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1 [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1];
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[1] = i_tx_start_LUT2_I0_1_O[2];
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_2_I4[3:0] = { mem2[6], mem4[6], mem2[14], mem4[14] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_1_I4[3:0] = { mem2[2], mem4[2], mem2[12], mem4[12] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_1_I0_LUT5_O_I4[3:0] = { mem4[8], mem2[8], mem4[15], mem2[15] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2_LUT4_O_2_I2[1:0] = { mem3[6], mem1[6] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT5_O_I2[1:0] = { mem3[12], mem1[12] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1_LUT6_O_2_I4[3:0] = { mem3[5], mem1[5], mem3[13], mem1[13] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT6_O_I1[0] = indefinite_mode;
+  assign mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_CO_2[1:0] = { mem1[14], mem1[15] };
+  assign mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_1_CO_2[1:0] = { mem1[14], mem1[15] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_2_I4[3:0] = { mem2[4], mem2[5], mem2[6], mem2[7] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_1_I4[3:0] = { mem2[12], mem2[13], mem2[14], mem2[15] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT5_O_I4[3:0] = { mem2[2], mem2[3], mem2[4], mem2[5] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2[1:0] = { mem2[14], mem2[15] };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [4:1] = { \transceiver.uart_receiver_trx_wrapper.o_rx_data [4], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4[4:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3], \transceiver.uart_receiver_trx_wrapper.o_rx_data [0], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[0] = indefinite_mode;
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0];
+  assign mem1_FDRE_Q_9_D_LUT5_O_4_I3_CARRY4_O_O_2[3:1] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2], dir_A };
+  assign dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_4_I4[3:0] = { read_state[0], temp_address[2], mem4[2], mem4[10] };
   assign DATA1_LUT2_O_I1[0] = seq_M_A[3];
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_1[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [3] };
+  assign { i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3[2], i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[3] };
+  assign dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_3_I4[3:0] = { read_state[0], temp_address[2], mem4[3], mem4[11] };
+  assign dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_2_I4[3:0] = { read_state[0], temp_address[2], mem4[4], mem4[12] };
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0];
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q[1];
+  assign mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_3[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [4], dir_A };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_CO_CARRY4_CI_O_3 [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1];
+  assign { i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[2], i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[4] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_3[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [4] };
+  assign mem1_FDRE_Q_9_D_LUT5_O_3_I3[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [4], dir_A };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_3[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [4] };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_I0 [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ;
+  assign { i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[2], i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[5] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_2[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_2[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5] };
+  assign mem1_FDRE_Q_9_D_LUT5_O_2_I3[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5], dir_A };
+  assign mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_2[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [5], dir_A };
+  assign dir_B_LUT6_I2_O[3:0] = { read_state[0], temp_address[2], mem4[5], mem4[13] };
+  assign { i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[2], i_tx_start_LUT2_I0_1_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[6] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O_1[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6] };
+  assign dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_1_I4[3:0] = { read_state[0], temp_address[2], mem4[6], mem4[14] };
+  assign mem1_FDRE_Q_9_D_LUT5_O_1_I3[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6], dir_A };
+  assign mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O_1[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6], dir_A };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O_1[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [6] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_CO_CARRY4_CI_O[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7] };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_O[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7] };
+  assign mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_CO_CARRY4_CI_O[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7], dir_A };
+  assign mem1_FDRE_Q_9_D_LUT5_O_I3[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [7], dir_A };
+  assign indefinite_mode_LUT6_I0_O[3:0] = { read_state[0], temp_address[2], mem4[7], mem4[15] };
   assign DATA2_LUT2_O_I1[0] = seq_M_B[3];
   assign ripple_B_LUT5_I3_O[0] = write_state[0];
-  assign ripple_A_LUT6_I2_O[2:0] = { ripple_B_LUT5_I3_O[3], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2], reset };
+  assign write_state_LUT2_I0_O_LUT4_O_I3[2:0] = { ripple_B_LUT5_I3_O[3], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0], reset };
   assign { tx_LUT4_I0_I2_LUT5_I0_I3[2], tx_LUT4_I0_I2_LUT5_I0_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[0] };
-  assign write_state_FDRE_Q_CE_LUT3_O_I2[1:0] = { \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2], state[0] };
+  assign write_state_FDRE_Q_CE_LUT3_O_I2[1:0] = { \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0], state[0] };
+  assign { i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[5], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_LUT4_I3_O_FDCE_D_Q[1:0] } = { i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_S_INV_O_I, i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_CO_CARRY4_CI_O_3_LUT4_I3_O_FDCE_D_Q[0], i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT3_I1_I2 };
   assign tx_LUT4_I0_I2[1] = i_tx_start_LUT2_I0_1_O[2];
   assign ripple_B_FDRE_Q_D_LUT6_O_I4_LUT5_O_I4_LUT5_O_I4[3:0] = { counter_A[0], counter_A[1], counter_A[2], counter_A[3] };
-  assign ripple_B_FDRE_Q_D_LUT6_O_I4_LUT5_O_I4[3:0] = { counter_A[11], counter_A[13], mem0[9], mem0[11] };
-  assign DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4[3:0] = { counter_A[10], counter_A[12], mem0[8], mem0[10] };
+  assign ripple_B_FDRE_Q_D_LUT6_O_I4_LUT5_O_I4[3:0] = { counter_A[11], counter_A[12], mem0[9], mem0[10] };
+  assign DATA1_LUT2_O_I1_LUT2_I0_O_LUT6_O_I4[3:0] = { counter_A[9], counter_A[13], mem0[7], mem0[11] };
   assign DATA1_LUT2_O_I1_LUT2_I0_I1[0] = DATA1_LUT2_O_I1[1];
   assign read_state_FDRE_Q_D_LUT2_O_I1[0] = reset;
   assign started_transaction_FDSE_Q_D_LUT5_O_I0[0] = started_transaction;
   assign started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[1:0] = { temp_address[2], temp_address[3] };
-  assign write_state_LUT2_I0_1_O[3:0] = { ripple_B_LUT5_I3_O[1], started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2], reset };
+  assign state_FDRE_Q_CE_LUT4_O_I3[2:0] = { write_state_LUT2_I0_O[0], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0], state[0] };
+  assign write_state_LUT2_I0_1_O[3:0] = { ripple_B_LUT5_I3_O[1], started_transaction_FDSE_Q_D_LUT5_O_I0_LUT2_I1_O[2], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0], reset };
   assign ripple_B_FDRE_Q_D_LUT6_O_I4[3:0] = { counter_A[9], counter_A[13], mem0[1], mem0[5] };
-  assign { mem3_FDRE_Q_CE_LUT5_O_I2[4:3], mem3_FDRE_Q_CE_LUT5_O_I2[1:0] } = { write_state_LUT2_I0_1_O[4], ripple_B_LUT5_I3_O[1], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [2], reset };
-  assign indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_2[2:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [0], dir_A };
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [0] };
-  assign dir_B_LUT6_I1_O_LUT6_I4_O_LUT6_O_5_I4[3:0] = { mem4[0], read_state[0], temp_address[2], mem4[8] };
-  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_S_INV_O_I_LUT6_I5_O_FDCE_Q_2_D_LUT4_O_I3 [0] = \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [2];
+  assign { write_state_LUT2_I0_1_O_LUT5_I4_1_I2[4:3], write_state_LUT2_I0_1_O_LUT5_I4_1_I2[1:0] } = { write_state_LUT2_I0_1_O[4], ripple_B_LUT5_I3_O[1], \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3_LUT2_I1_O_FDCE_D_Q [0], reset };
+  assign mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O_3[2:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [0], dir_A };
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_3[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [0] };
+  assign dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_6_I4[3:0] = { mem4[0], read_state[0], temp_address[2], mem4[8] };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O_1 [0] = \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0];
   assign { tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3[2], tx_LUT4_I0_I2_LUT5_I0_I3_LUT5_I0_I3[0] } = { i_tx_start_LUT2_I0_1_O[2], TX_DATA[1] };
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D_LUT2_I1_2_I0[1] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I1_FDCE_Q_D;
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_S_INV_O_I_LUT6_I5_O_FDCE_Q_3_D_LUT4_O_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q[0];
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_O_2[2:1] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [1] };
-  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_2[1] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_FDCE_Q_D_LUT4_O_I3_CARRY4_O_CI_CARRY4_CO_O_1[0];
-  assign indefinite_mode_LUT5_I0_I1_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2[1:0] = { indefinite_mode_LUT5_I0_I1_LUT5_O_1_I0_CARRY4_O_O_1[2], \transceiver.uart_receiver_trx_wrapper.o_rx_data [1] };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D_LUT2_I1_2_I0 [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_I1_FDCE_Q_D ;
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT4_I2_3_I3[0] = i_tx_start_LUT2_I0_O_FDCE_CE_Q[1];
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O_2[2:1] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [1] };
+  assign i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O_CARRY4_O_O_1[1] = i_tx_start_LUT2_I0_O_FDCE_CE_Q_LUT2_I0_O[0];
+  assign read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_CO_CARRY4_CI_CO_CARRY4_CI_O_2[1:0] = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [1] };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_1 [1] = \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O [1];
+  assign dir_B_LUT6_I2_O_LUT6_I4_O_LUT6_O_5_I4[3:0] = { read_state[0], mem4[1], temp_address[2], mem4[9] };
+  assign \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q_CARRY4_O_O [0] = \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_O_FDCE_CE_Q [0];
+  assign { mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O[4], mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_CO_CARRY4_CI_O[2:0] } = { mem1_FDRE_Q_9_D_LUT5_O_I3_CARRY4_O_1_CO_CARRY4_CI_O[0], read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O_LUT5_O_1_I0_LUT4_O_I2_CARRY4_CO_O[1], \transceiver.uart_receiver_trx_wrapper.o_rx_data [2], dir_A };
   assign \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q [3:1] = { \transceiver.uart_receiver_trx_wrapper.w_start_det_FDCE_D_Q_LUT4_I0_I3 , \transceiver.uart_receiver_trx_wrapper.w_start_det_LUT4_I3_O_CARRY4_O_O_LUT4_I2_O_FDCE_D_Q [2], \transceiver.uart_receiver_trx_wrapper.r_rx_sync [1] };
+  assign { state_FDRE_Q_D_LUT5_O_I1[4:2], state_FDRE_Q_D_LUT5_O_I1[0] } = { read_state_FDRE_Q_CE_LUT5_O_I4_LUT6_I5_O[4:2], indefinite_mode };
   assign CLKA_EN = CLKB_EN;
   assign DATA1_EN = 1'h1;
   assign DATA2_EN = 1'h1;
