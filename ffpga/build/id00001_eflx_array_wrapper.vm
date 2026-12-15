@@ -1,0 +1,1670 @@
+// EFLX generated Verilog wrapper file to instantiate the EFLX array as a verilog model
+
+module id00001_eflx_array_wrapper (
+  input TILE_00_CLK_IN_N1,
+  input TILE_00_EFLX_IN_0_0_0,
+  input TILE_00_EFLX_IN_0_0_1,
+  input TILE_00_EFLX_IN_0_1_0,
+  input TILE_00_EFLX_IN_0_1_1,
+  input TILE_00_EFLX_IN_0_2_0,
+  input TILE_00_EFLX_IN_0_2_1,
+  input TILE_00_EFLX_IN_0_3_0,
+  input TILE_00_EFLX_IN_0_3_1,
+  input TILE_00_EFLX_IN_0_4_0,
+  input TILE_00_EFLX_IN_0_4_1,
+  input TILE_00_EFLX_IN_0_5_0,
+  input TILE_00_EFLX_IN_0_5_1,
+  input TILE_00_EFLX_IN_0_6_0,
+  input TILE_00_EFLX_IN_0_6_1,
+  input TILE_00_EFLX_IN_0_7_0,
+  input TILE_00_EFLX_IN_0_7_1,
+  input TILE_00_EFLX_IN_0_8_0,
+  input TILE_00_EFLX_IN_0_8_1,
+  input TILE_00_EFLX_IN_0_9_0,
+  input TILE_00_EFLX_IN_0_9_1,
+  input TILE_00_EFLX_IN_0_10_0,
+  input TILE_00_EFLX_IN_0_10_1,
+  input TILE_00_EFLX_IN_0_11_0,
+  input TILE_00_EFLX_IN_0_11_1,
+  input TILE_00_EFLX_IN_0_12_0,
+  input TILE_00_EFLX_IN_0_12_1,
+  input TILE_00_EFLX_IN_0_13_0,
+  input TILE_00_EFLX_IN_0_13_1,
+  input TILE_00_EFLX_IN_0_14_0,
+  input TILE_00_EFLX_IN_0_14_1,
+  input TILE_00_EFLX_IN_0_15_0,
+  input TILE_00_EFLX_IN_0_15_1,
+  input TILE_00_EFLX_IN_0_16_0,
+  input TILE_00_EFLX_IN_0_16_1,
+  input TILE_00_EFLX_IN_0_17_0,
+  input TILE_00_EFLX_IN_0_17_1,
+  input TILE_00_EFLX_IN_0_18_0,
+  input TILE_00_EFLX_IN_0_18_1,
+  input TILE_00_EFLX_IN_0_19_0,
+  input TILE_00_EFLX_IN_0_19_1,
+  input TILE_00_EFLX_IN_0_20_0,
+  input TILE_00_EFLX_IN_0_20_1,
+  input TILE_00_EFLX_IN_0_21_0,
+  input TILE_00_EFLX_IN_0_21_1,
+  input TILE_00_EFLX_IN_0_22_0,
+  input TILE_00_EFLX_IN_0_22_1,
+  input TILE_00_EFLX_IN_0_23_0,
+  input TILE_00_EFLX_IN_0_23_1,
+  input TILE_00_EFLX_IN_0_24_0,
+  input TILE_00_EFLX_IN_0_24_1,
+  input TILE_00_EFLX_IN_0_25_0,
+  input TILE_00_EFLX_IN_0_25_1,
+  input TILE_00_EFLX_IN_0_26_0,
+  input TILE_00_EFLX_IN_0_26_1,
+  input TILE_00_EFLX_IN_0_27_0,
+  input TILE_00_EFLX_IN_0_27_1,
+  input TILE_00_EFLX_IN_0_28_0,
+  input TILE_00_EFLX_IN_0_28_1,
+  input TILE_00_EFLX_IN_0_29_0,
+  input TILE_00_EFLX_IN_0_29_1,
+  input TILE_00_EFLX_IN_0_30_0,
+  input TILE_00_EFLX_IN_0_30_1,
+  input TILE_00_EFLX_IN_0_31_0,
+  input TILE_00_EFLX_IN_0_31_1,
+  input TILE_00_EFLX_IN_1_0_0,
+  input TILE_00_EFLX_IN_1_0_1,
+  input TILE_00_EFLX_IN_1_1_0,
+  input TILE_00_EFLX_IN_1_1_1,
+  input TILE_00_EFLX_IN_1_30_0,
+  input TILE_00_EFLX_IN_1_30_1,
+  input TILE_00_EFLX_IN_1_31_0,
+  input TILE_00_EFLX_IN_1_31_1,
+  input TILE_00_EFLX_IN_2_0_0,
+  input TILE_00_EFLX_IN_2_0_1,
+  input TILE_00_EFLX_IN_2_1_0,
+  input TILE_00_EFLX_IN_2_1_1,
+  input TILE_00_EFLX_IN_2_30_0,
+  input TILE_00_EFLX_IN_2_30_1,
+  input TILE_00_EFLX_IN_2_31_0,
+  input TILE_00_EFLX_IN_2_31_1,
+  input TILE_00_EFLX_IN_3_0_0,
+  input TILE_00_EFLX_IN_3_0_1,
+  input TILE_00_EFLX_IN_3_1_0,
+  input TILE_00_EFLX_IN_3_1_1,
+  input TILE_00_EFLX_IN_3_30_0,
+  input TILE_00_EFLX_IN_3_30_1,
+  input TILE_00_EFLX_IN_3_31_0,
+  input TILE_00_EFLX_IN_3_31_1,
+  input TILE_00_EFLX_IN_4_0_0,
+  input TILE_00_EFLX_IN_4_0_1,
+  input TILE_00_EFLX_IN_4_1_0,
+  input TILE_00_EFLX_IN_4_1_1,
+  input TILE_00_EFLX_IN_4_30_0,
+  input TILE_00_EFLX_IN_4_30_1,
+  input TILE_00_EFLX_IN_4_31_0,
+  input TILE_00_EFLX_IN_4_31_1,
+  input TILE_00_EFLX_IN_5_0_0,
+  input TILE_00_EFLX_IN_5_0_1,
+  input TILE_00_EFLX_IN_5_1_0,
+  input TILE_00_EFLX_IN_5_1_1,
+  input TILE_00_EFLX_IN_5_30_0,
+  input TILE_00_EFLX_IN_5_30_1,
+  input TILE_00_EFLX_IN_5_31_0,
+  input TILE_00_EFLX_IN_5_31_1,
+  input TILE_00_EFLX_IN_6_0_0,
+  input TILE_00_EFLX_IN_6_0_1,
+  input TILE_00_EFLX_IN_6_1_0,
+  input TILE_00_EFLX_IN_6_1_1,
+  input TILE_00_EFLX_IN_6_30_0,
+  input TILE_00_EFLX_IN_6_30_1,
+  input TILE_00_EFLX_IN_6_31_0,
+  input TILE_00_EFLX_IN_6_31_1,
+  input TILE_00_EFLX_IN_7_0_0,
+  input TILE_00_EFLX_IN_7_0_1,
+  input TILE_00_EFLX_IN_7_1_0,
+  input TILE_00_EFLX_IN_7_1_1,
+  input TILE_00_EFLX_IN_7_30_0,
+  input TILE_00_EFLX_IN_7_30_1,
+  input TILE_00_EFLX_IN_7_31_0,
+  input TILE_00_EFLX_IN_7_31_1,
+  input TILE_00_EFLX_IN_8_0_0,
+  input TILE_00_EFLX_IN_8_0_1,
+  input TILE_00_EFLX_IN_8_1_0,
+  input TILE_00_EFLX_IN_8_1_1,
+  input TILE_00_EFLX_IN_8_30_0,
+  input TILE_00_EFLX_IN_8_30_1,
+  input TILE_00_EFLX_IN_8_31_0,
+  input TILE_00_EFLX_IN_8_31_1,
+  input TILE_00_EFLX_IN_9_0_0,
+  input TILE_00_EFLX_IN_9_0_1,
+  input TILE_00_EFLX_IN_9_1_0,
+  input TILE_00_EFLX_IN_9_1_1,
+  input TILE_00_EFLX_IN_9_30_0,
+  input TILE_00_EFLX_IN_9_30_1,
+  input TILE_00_EFLX_IN_9_31_0,
+  input TILE_00_EFLX_IN_9_31_1,
+  input TILE_00_EFLX_IN_10_0_0,
+  input TILE_00_EFLX_IN_10_0_1,
+  input TILE_00_EFLX_IN_10_1_0,
+  input TILE_00_EFLX_IN_10_1_1,
+  input TILE_00_EFLX_IN_10_30_0,
+  input TILE_00_EFLX_IN_10_30_1,
+  input TILE_00_EFLX_IN_10_31_0,
+  input TILE_00_EFLX_IN_10_31_1,
+  input TILE_00_EFLX_IN_11_0_0,
+  input TILE_00_EFLX_IN_11_0_1,
+  input TILE_00_EFLX_IN_11_1_0,
+  input TILE_00_EFLX_IN_11_1_1,
+  input TILE_00_EFLX_IN_11_30_0,
+  input TILE_00_EFLX_IN_11_30_1,
+  input TILE_00_EFLX_IN_11_31_0,
+  input TILE_00_EFLX_IN_11_31_1,
+  input TILE_00_EFLX_IN_12_0_0,
+  input TILE_00_EFLX_IN_12_0_1,
+  input TILE_00_EFLX_IN_12_1_0,
+  input TILE_00_EFLX_IN_12_1_1,
+  input TILE_00_EFLX_IN_12_30_0,
+  input TILE_00_EFLX_IN_12_30_1,
+  input TILE_00_EFLX_IN_12_31_0,
+  input TILE_00_EFLX_IN_12_31_1,
+  input TILE_00_EFLX_IN_13_0_0,
+  input TILE_00_EFLX_IN_13_0_1,
+  input TILE_00_EFLX_IN_13_1_0,
+  input TILE_00_EFLX_IN_13_1_1,
+  input TILE_00_EFLX_IN_13_30_0,
+  input TILE_00_EFLX_IN_13_30_1,
+  input TILE_00_EFLX_IN_13_31_0,
+  input TILE_00_EFLX_IN_13_31_1,
+  input TILE_00_EFLX_IN_14_0_0,
+  input TILE_00_EFLX_IN_14_0_1,
+  input TILE_00_EFLX_IN_14_1_0,
+  input TILE_00_EFLX_IN_14_1_1,
+  input TILE_00_EFLX_IN_14_30_0,
+  input TILE_00_EFLX_IN_14_30_1,
+  input TILE_00_EFLX_IN_14_31_0,
+  input TILE_00_EFLX_IN_14_31_1,
+  input TILE_00_EFLX_IN_15_0_0,
+  input TILE_00_EFLX_IN_15_0_1,
+  input TILE_00_EFLX_IN_15_1_0,
+  input TILE_00_EFLX_IN_15_1_1,
+  input TILE_00_EFLX_IN_15_30_0,
+  input TILE_00_EFLX_IN_15_30_1,
+  input TILE_00_EFLX_IN_15_31_0,
+  input TILE_00_EFLX_IN_15_31_1,
+  input TILE_00_EFLX_IN_16_0_0,
+  input TILE_00_EFLX_IN_16_0_1,
+  input TILE_00_EFLX_IN_16_1_0,
+  input TILE_00_EFLX_IN_16_1_1,
+  input TILE_00_EFLX_IN_16_30_0,
+  input TILE_00_EFLX_IN_16_30_1,
+  input TILE_00_EFLX_IN_16_31_0,
+  input TILE_00_EFLX_IN_16_31_1,
+  input TILE_00_EFLX_IN_17_0_0,
+  input TILE_00_EFLX_IN_17_0_1,
+  input TILE_00_EFLX_IN_17_1_0,
+  input TILE_00_EFLX_IN_17_1_1,
+  input TILE_00_EFLX_IN_17_30_0,
+  input TILE_00_EFLX_IN_17_30_1,
+  input TILE_00_EFLX_IN_17_31_0,
+  input TILE_00_EFLX_IN_17_31_1,
+  input TILE_00_EFLX_IN_18_0_0,
+  input TILE_00_EFLX_IN_18_0_1,
+  input TILE_00_EFLX_IN_18_1_0,
+  input TILE_00_EFLX_IN_18_1_1,
+  input TILE_00_EFLX_IN_18_30_0,
+  input TILE_00_EFLX_IN_18_30_1,
+  input TILE_00_EFLX_IN_18_31_0,
+  input TILE_00_EFLX_IN_18_31_1,
+  input TILE_00_EFLX_IN_19_0_0,
+  input TILE_00_EFLX_IN_19_0_1,
+  input TILE_00_EFLX_IN_19_1_0,
+  input TILE_00_EFLX_IN_19_1_1,
+  input TILE_00_EFLX_IN_19_30_0,
+  input TILE_00_EFLX_IN_19_30_1,
+  input TILE_00_EFLX_IN_19_31_0,
+  input TILE_00_EFLX_IN_19_31_1,
+  input TILE_00_EFLX_IN_20_0_0,
+  input TILE_00_EFLX_IN_20_0_1,
+  input TILE_00_EFLX_IN_20_1_0,
+  input TILE_00_EFLX_IN_20_1_1,
+  input TILE_00_EFLX_IN_20_30_0,
+  input TILE_00_EFLX_IN_20_30_1,
+  input TILE_00_EFLX_IN_20_31_0,
+  input TILE_00_EFLX_IN_20_31_1,
+  input TILE_00_EFLX_IN_21_0_0,
+  input TILE_00_EFLX_IN_21_0_1,
+  input TILE_00_EFLX_IN_21_1_0,
+  input TILE_00_EFLX_IN_21_1_1,
+  input TILE_00_EFLX_IN_21_30_0,
+  input TILE_00_EFLX_IN_21_30_1,
+  input TILE_00_EFLX_IN_21_31_0,
+  input TILE_00_EFLX_IN_21_31_1,
+  input TILE_00_EFLX_IN_22_0_0,
+  input TILE_00_EFLX_IN_22_0_1,
+  input TILE_00_EFLX_IN_22_1_0,
+  input TILE_00_EFLX_IN_22_1_1,
+  input TILE_00_EFLX_IN_22_30_0,
+  input TILE_00_EFLX_IN_22_30_1,
+  input TILE_00_EFLX_IN_22_31_0,
+  input TILE_00_EFLX_IN_22_31_1,
+  input TILE_00_EFLX_IN_23_0_0,
+  input TILE_00_EFLX_IN_23_0_1,
+  input TILE_00_EFLX_IN_23_1_0,
+  input TILE_00_EFLX_IN_23_1_1,
+  input TILE_00_EFLX_IN_23_30_0,
+  input TILE_00_EFLX_IN_23_30_1,
+  input TILE_00_EFLX_IN_23_31_0,
+  input TILE_00_EFLX_IN_23_31_1,
+  input TILE_00_EFLX_IN_24_0_0,
+  input TILE_00_EFLX_IN_24_0_1,
+  input TILE_00_EFLX_IN_24_1_0,
+  input TILE_00_EFLX_IN_24_1_1,
+  input TILE_00_EFLX_IN_24_30_0,
+  input TILE_00_EFLX_IN_24_30_1,
+  input TILE_00_EFLX_IN_24_31_0,
+  input TILE_00_EFLX_IN_24_31_1,
+  input TILE_00_EFLX_IN_25_0_0,
+  input TILE_00_EFLX_IN_25_0_1,
+  input TILE_00_EFLX_IN_25_1_0,
+  input TILE_00_EFLX_IN_25_1_1,
+  input TILE_00_EFLX_IN_25_30_0,
+  input TILE_00_EFLX_IN_25_30_1,
+  input TILE_00_EFLX_IN_25_31_0,
+  input TILE_00_EFLX_IN_25_31_1,
+  input TILE_00_EFLX_IN_26_0_0,
+  input TILE_00_EFLX_IN_26_0_1,
+  input TILE_00_EFLX_IN_26_1_0,
+  input TILE_00_EFLX_IN_26_1_1,
+  input TILE_00_EFLX_IN_26_30_0,
+  input TILE_00_EFLX_IN_26_30_1,
+  input TILE_00_EFLX_IN_26_31_0,
+  input TILE_00_EFLX_IN_26_31_1,
+  input TILE_00_EFLX_IN_27_0_0,
+  input TILE_00_EFLX_IN_27_0_1,
+  input TILE_00_EFLX_IN_27_1_0,
+  input TILE_00_EFLX_IN_27_1_1,
+  input TILE_00_EFLX_IN_27_30_0,
+  input TILE_00_EFLX_IN_27_30_1,
+  input TILE_00_EFLX_IN_27_31_0,
+  input TILE_00_EFLX_IN_27_31_1,
+  input TILE_00_EFLX_IN_28_0_0,
+  input TILE_00_EFLX_IN_28_0_1,
+  input TILE_00_EFLX_IN_28_1_0,
+  input TILE_00_EFLX_IN_28_1_1,
+  input TILE_00_EFLX_IN_28_30_0,
+  input TILE_00_EFLX_IN_28_30_1,
+  input TILE_00_EFLX_IN_28_31_0,
+  input TILE_00_EFLX_IN_28_31_1,
+  input TILE_00_EFLX_IN_29_0_0,
+  input TILE_00_EFLX_IN_29_0_1,
+  input TILE_00_EFLX_IN_29_1_0,
+  input TILE_00_EFLX_IN_29_1_1,
+  input TILE_00_EFLX_IN_29_30_0,
+  input TILE_00_EFLX_IN_29_30_1,
+  input TILE_00_EFLX_IN_29_31_0,
+  input TILE_00_EFLX_IN_29_31_1,
+  input TILE_00_EFLX_IN_30_0_0,
+  input TILE_00_EFLX_IN_30_0_1,
+  input TILE_00_EFLX_IN_30_1_0,
+  input TILE_00_EFLX_IN_30_1_1,
+  input TILE_00_EFLX_IN_30_30_0,
+  input TILE_00_EFLX_IN_30_30_1,
+  input TILE_00_EFLX_IN_30_31_0,
+  input TILE_00_EFLX_IN_30_31_1,
+  input TILE_00_EFLX_IN_31_0_0,
+  input TILE_00_EFLX_IN_31_0_1,
+  input TILE_00_EFLX_IN_31_1_0,
+  input TILE_00_EFLX_IN_31_1_1,
+  input TILE_00_EFLX_IN_31_2_0,
+  input TILE_00_EFLX_IN_31_2_1,
+  input TILE_00_EFLX_IN_31_3_0,
+  input TILE_00_EFLX_IN_31_3_1,
+  input TILE_00_EFLX_IN_31_4_0,
+  input TILE_00_EFLX_IN_31_4_1,
+  input TILE_00_EFLX_IN_31_5_0,
+  input TILE_00_EFLX_IN_31_5_1,
+  input TILE_00_EFLX_IN_31_6_0,
+  input TILE_00_EFLX_IN_31_6_1,
+  input TILE_00_EFLX_IN_31_7_0,
+  input TILE_00_EFLX_IN_31_7_1,
+  input TILE_00_EFLX_IN_31_8_0,
+  input TILE_00_EFLX_IN_31_8_1,
+  input TILE_00_EFLX_IN_31_9_0,
+  input TILE_00_EFLX_IN_31_9_1,
+  input TILE_00_EFLX_IN_31_10_0,
+  input TILE_00_EFLX_IN_31_10_1,
+  input TILE_00_EFLX_IN_31_11_0,
+  input TILE_00_EFLX_IN_31_11_1,
+  input TILE_00_EFLX_IN_31_12_0,
+  input TILE_00_EFLX_IN_31_12_1,
+  input TILE_00_EFLX_IN_31_13_0,
+  input TILE_00_EFLX_IN_31_13_1,
+  input TILE_00_EFLX_IN_31_14_0,
+  input TILE_00_EFLX_IN_31_14_1,
+  input TILE_00_EFLX_IN_31_15_0,
+  input TILE_00_EFLX_IN_31_15_1,
+  input TILE_00_EFLX_IN_31_16_0,
+  input TILE_00_EFLX_IN_31_16_1,
+  input TILE_00_EFLX_IN_31_17_0,
+  input TILE_00_EFLX_IN_31_17_1,
+  input TILE_00_EFLX_IN_31_18_0,
+  input TILE_00_EFLX_IN_31_18_1,
+  input TILE_00_EFLX_IN_31_19_0,
+  input TILE_00_EFLX_IN_31_19_1,
+  input TILE_00_EFLX_IN_31_20_0,
+  input TILE_00_EFLX_IN_31_20_1,
+  input TILE_00_EFLX_IN_31_21_0,
+  input TILE_00_EFLX_IN_31_21_1,
+  input TILE_00_EFLX_IN_31_22_0,
+  input TILE_00_EFLX_IN_31_22_1,
+  input TILE_00_EFLX_IN_31_23_0,
+  input TILE_00_EFLX_IN_31_23_1,
+  input TILE_00_EFLX_IN_31_24_0,
+  input TILE_00_EFLX_IN_31_24_1,
+  input TILE_00_EFLX_IN_31_25_0,
+  input TILE_00_EFLX_IN_31_25_1,
+  input TILE_00_EFLX_IN_31_26_0,
+  input TILE_00_EFLX_IN_31_26_1,
+  input TILE_00_EFLX_IN_31_27_0,
+  input TILE_00_EFLX_IN_31_27_1,
+  input TILE_00_EFLX_IN_31_28_0,
+  input TILE_00_EFLX_IN_31_28_1,
+  input TILE_00_EFLX_IN_31_29_0,
+  input TILE_00_EFLX_IN_31_29_1,
+  input TILE_00_EFLX_IN_31_30_0,
+  input TILE_00_EFLX_IN_31_30_1,
+  input TILE_00_EFLX_IN_31_31_0,
+  input TILE_00_EFLX_IN_31_31_1,
+  output TILE_00_EFLX_OUT_0_0_0,
+  output TILE_00_EFLX_OUT_0_0_1,
+  output TILE_00_EFLX_OUT_0_1_0,
+  output TILE_00_EFLX_OUT_0_1_1,
+  output TILE_00_EFLX_OUT_0_2_0,
+  output TILE_00_EFLX_OUT_0_2_1,
+  output TILE_00_EFLX_OUT_0_3_0,
+  output TILE_00_EFLX_OUT_0_3_1,
+  output TILE_00_EFLX_OUT_0_4_0,
+  output TILE_00_EFLX_OUT_0_4_1,
+  output TILE_00_EFLX_OUT_0_5_0,
+  output TILE_00_EFLX_OUT_0_5_1,
+  output TILE_00_EFLX_OUT_0_6_0,
+  output TILE_00_EFLX_OUT_0_6_1,
+  output TILE_00_EFLX_OUT_0_7_0,
+  output TILE_00_EFLX_OUT_0_7_1,
+  output TILE_00_EFLX_OUT_0_8_0,
+  output TILE_00_EFLX_OUT_0_8_1,
+  output TILE_00_EFLX_OUT_0_9_0,
+  output TILE_00_EFLX_OUT_0_9_1,
+  output TILE_00_EFLX_OUT_0_10_0,
+  output TILE_00_EFLX_OUT_0_10_1,
+  output TILE_00_EFLX_OUT_0_11_0,
+  output TILE_00_EFLX_OUT_0_11_1,
+  output TILE_00_EFLX_OUT_0_12_0,
+  output TILE_00_EFLX_OUT_0_12_1,
+  output TILE_00_EFLX_OUT_0_13_0,
+  output TILE_00_EFLX_OUT_0_13_1,
+  output TILE_00_EFLX_OUT_0_14_0,
+  output TILE_00_EFLX_OUT_0_14_1,
+  output TILE_00_EFLX_OUT_0_15_0,
+  output TILE_00_EFLX_OUT_0_15_1,
+  output TILE_00_EFLX_OUT_0_16_0,
+  output TILE_00_EFLX_OUT_0_16_1,
+  output TILE_00_EFLX_OUT_0_17_0,
+  output TILE_00_EFLX_OUT_0_17_1,
+  output TILE_00_EFLX_OUT_0_18_0,
+  output TILE_00_EFLX_OUT_0_18_1,
+  output TILE_00_EFLX_OUT_0_19_0,
+  output TILE_00_EFLX_OUT_0_19_1,
+  output TILE_00_EFLX_OUT_0_20_0,
+  output TILE_00_EFLX_OUT_0_20_1,
+  output TILE_00_EFLX_OUT_0_21_0,
+  output TILE_00_EFLX_OUT_0_21_1,
+  output TILE_00_EFLX_OUT_0_22_0,
+  output TILE_00_EFLX_OUT_0_22_1,
+  output TILE_00_EFLX_OUT_0_23_0,
+  output TILE_00_EFLX_OUT_0_23_1,
+  output TILE_00_EFLX_OUT_0_24_0,
+  output TILE_00_EFLX_OUT_0_24_1,
+  output TILE_00_EFLX_OUT_0_25_0,
+  output TILE_00_EFLX_OUT_0_25_1,
+  output TILE_00_EFLX_OUT_0_26_0,
+  output TILE_00_EFLX_OUT_0_26_1,
+  output TILE_00_EFLX_OUT_0_27_0,
+  output TILE_00_EFLX_OUT_0_27_1,
+  output TILE_00_EFLX_OUT_0_28_0,
+  output TILE_00_EFLX_OUT_0_28_1,
+  output TILE_00_EFLX_OUT_0_29_0,
+  output TILE_00_EFLX_OUT_0_29_1,
+  output TILE_00_EFLX_OUT_0_30_0,
+  output TILE_00_EFLX_OUT_0_30_1,
+  output TILE_00_EFLX_OUT_0_31_0,
+  output TILE_00_EFLX_OUT_0_31_1,
+  output TILE_00_EFLX_OUT_1_0_0,
+  output TILE_00_EFLX_OUT_1_0_1,
+  output TILE_00_EFLX_OUT_1_1_0,
+  output TILE_00_EFLX_OUT_1_1_1,
+  output TILE_00_EFLX_OUT_1_30_0,
+  output TILE_00_EFLX_OUT_1_30_1,
+  output TILE_00_EFLX_OUT_1_31_0,
+  output TILE_00_EFLX_OUT_1_31_1,
+  output TILE_00_EFLX_OUT_2_0_0,
+  output TILE_00_EFLX_OUT_2_0_1,
+  output TILE_00_EFLX_OUT_2_1_0,
+  output TILE_00_EFLX_OUT_2_1_1,
+  output TILE_00_EFLX_OUT_2_30_0,
+  output TILE_00_EFLX_OUT_2_30_1,
+  output TILE_00_EFLX_OUT_2_31_0,
+  output TILE_00_EFLX_OUT_2_31_1,
+  output TILE_00_EFLX_OUT_3_0_0,
+  output TILE_00_EFLX_OUT_3_0_1,
+  output TILE_00_EFLX_OUT_3_1_0,
+  output TILE_00_EFLX_OUT_3_1_1,
+  output TILE_00_EFLX_OUT_3_30_0,
+  output TILE_00_EFLX_OUT_3_30_1,
+  output TILE_00_EFLX_OUT_3_31_0,
+  output TILE_00_EFLX_OUT_3_31_1,
+  output TILE_00_EFLX_OUT_4_0_0,
+  output TILE_00_EFLX_OUT_4_0_1,
+  output TILE_00_EFLX_OUT_4_1_0,
+  output TILE_00_EFLX_OUT_4_1_1,
+  output TILE_00_EFLX_OUT_4_30_0,
+  output TILE_00_EFLX_OUT_4_30_1,
+  output TILE_00_EFLX_OUT_4_31_0,
+  output TILE_00_EFLX_OUT_4_31_1,
+  output TILE_00_EFLX_OUT_5_0_0,
+  output TILE_00_EFLX_OUT_5_0_1,
+  output TILE_00_EFLX_OUT_5_1_0,
+  output TILE_00_EFLX_OUT_5_1_1,
+  output TILE_00_EFLX_OUT_5_30_0,
+  output TILE_00_EFLX_OUT_5_30_1,
+  output TILE_00_EFLX_OUT_5_31_0,
+  output TILE_00_EFLX_OUT_5_31_1,
+  output TILE_00_EFLX_OUT_6_0_0,
+  output TILE_00_EFLX_OUT_6_0_1,
+  output TILE_00_EFLX_OUT_6_1_0,
+  output TILE_00_EFLX_OUT_6_1_1,
+  output TILE_00_EFLX_OUT_6_30_0,
+  output TILE_00_EFLX_OUT_6_30_1,
+  output TILE_00_EFLX_OUT_6_31_0,
+  output TILE_00_EFLX_OUT_6_31_1,
+  output TILE_00_EFLX_OUT_7_0_0,
+  output TILE_00_EFLX_OUT_7_0_1,
+  output TILE_00_EFLX_OUT_7_1_0,
+  output TILE_00_EFLX_OUT_7_1_1,
+  output TILE_00_EFLX_OUT_7_30_0,
+  output TILE_00_EFLX_OUT_7_30_1,
+  output TILE_00_EFLX_OUT_7_31_0,
+  output TILE_00_EFLX_OUT_7_31_1,
+  output TILE_00_EFLX_OUT_8_0_0,
+  output TILE_00_EFLX_OUT_8_0_1,
+  output TILE_00_EFLX_OUT_8_1_0,
+  output TILE_00_EFLX_OUT_8_1_1,
+  output TILE_00_EFLX_OUT_8_30_0,
+  output TILE_00_EFLX_OUT_8_30_1,
+  output TILE_00_EFLX_OUT_8_31_0,
+  output TILE_00_EFLX_OUT_8_31_1,
+  output TILE_00_EFLX_OUT_9_0_0,
+  output TILE_00_EFLX_OUT_9_0_1,
+  output TILE_00_EFLX_OUT_9_1_0,
+  output TILE_00_EFLX_OUT_9_1_1,
+  output TILE_00_EFLX_OUT_9_30_0,
+  output TILE_00_EFLX_OUT_9_30_1,
+  output TILE_00_EFLX_OUT_9_31_0,
+  output TILE_00_EFLX_OUT_9_31_1,
+  output TILE_00_EFLX_OUT_10_0_0,
+  output TILE_00_EFLX_OUT_10_0_1,
+  output TILE_00_EFLX_OUT_10_1_0,
+  output TILE_00_EFLX_OUT_10_1_1,
+  output TILE_00_EFLX_OUT_10_30_0,
+  output TILE_00_EFLX_OUT_10_30_1,
+  output TILE_00_EFLX_OUT_10_31_0,
+  output TILE_00_EFLX_OUT_10_31_1,
+  output TILE_00_EFLX_OUT_11_0_0,
+  output TILE_00_EFLX_OUT_11_0_1,
+  output TILE_00_EFLX_OUT_11_1_0,
+  output TILE_00_EFLX_OUT_11_1_1,
+  output TILE_00_EFLX_OUT_11_30_0,
+  output TILE_00_EFLX_OUT_11_30_1,
+  output TILE_00_EFLX_OUT_11_31_0,
+  output TILE_00_EFLX_OUT_11_31_1,
+  output TILE_00_EFLX_OUT_12_0_0,
+  output TILE_00_EFLX_OUT_12_0_1,
+  output TILE_00_EFLX_OUT_12_1_0,
+  output TILE_00_EFLX_OUT_12_1_1,
+  output TILE_00_EFLX_OUT_12_30_0,
+  output TILE_00_EFLX_OUT_12_30_1,
+  output TILE_00_EFLX_OUT_12_31_0,
+  output TILE_00_EFLX_OUT_12_31_1,
+  output TILE_00_EFLX_OUT_13_0_0,
+  output TILE_00_EFLX_OUT_13_0_1,
+  output TILE_00_EFLX_OUT_13_1_0,
+  output TILE_00_EFLX_OUT_13_1_1,
+  output TILE_00_EFLX_OUT_13_30_0,
+  output TILE_00_EFLX_OUT_13_30_1,
+  output TILE_00_EFLX_OUT_13_31_0,
+  output TILE_00_EFLX_OUT_13_31_1,
+  output TILE_00_EFLX_OUT_14_0_0,
+  output TILE_00_EFLX_OUT_14_0_1,
+  output TILE_00_EFLX_OUT_14_1_0,
+  output TILE_00_EFLX_OUT_14_1_1,
+  output TILE_00_EFLX_OUT_14_30_0,
+  output TILE_00_EFLX_OUT_14_30_1,
+  output TILE_00_EFLX_OUT_14_31_0,
+  output TILE_00_EFLX_OUT_14_31_1,
+  output TILE_00_EFLX_OUT_15_0_0,
+  output TILE_00_EFLX_OUT_15_0_1,
+  output TILE_00_EFLX_OUT_15_1_0,
+  output TILE_00_EFLX_OUT_15_1_1,
+  output TILE_00_EFLX_OUT_15_30_0,
+  output TILE_00_EFLX_OUT_15_30_1,
+  output TILE_00_EFLX_OUT_15_31_0,
+  output TILE_00_EFLX_OUT_15_31_1,
+  output TILE_00_EFLX_OUT_16_0_0,
+  output TILE_00_EFLX_OUT_16_0_1,
+  output TILE_00_EFLX_OUT_16_1_0,
+  output TILE_00_EFLX_OUT_16_1_1,
+  output TILE_00_EFLX_OUT_16_30_0,
+  output TILE_00_EFLX_OUT_16_30_1,
+  output TILE_00_EFLX_OUT_16_31_0,
+  output TILE_00_EFLX_OUT_16_31_1,
+  output TILE_00_EFLX_OUT_17_0_0,
+  output TILE_00_EFLX_OUT_17_0_1,
+  output TILE_00_EFLX_OUT_17_1_0,
+  output TILE_00_EFLX_OUT_17_1_1,
+  output TILE_00_EFLX_OUT_17_30_0,
+  output TILE_00_EFLX_OUT_17_30_1,
+  output TILE_00_EFLX_OUT_17_31_0,
+  output TILE_00_EFLX_OUT_17_31_1,
+  output TILE_00_EFLX_OUT_18_0_0,
+  output TILE_00_EFLX_OUT_18_0_1,
+  output TILE_00_EFLX_OUT_18_1_0,
+  output TILE_00_EFLX_OUT_18_1_1,
+  output TILE_00_EFLX_OUT_18_30_0,
+  output TILE_00_EFLX_OUT_18_30_1,
+  output TILE_00_EFLX_OUT_18_31_0,
+  output TILE_00_EFLX_OUT_18_31_1,
+  output TILE_00_EFLX_OUT_19_0_0,
+  output TILE_00_EFLX_OUT_19_0_1,
+  output TILE_00_EFLX_OUT_19_1_0,
+  output TILE_00_EFLX_OUT_19_1_1,
+  output TILE_00_EFLX_OUT_19_30_0,
+  output TILE_00_EFLX_OUT_19_30_1,
+  output TILE_00_EFLX_OUT_19_31_0,
+  output TILE_00_EFLX_OUT_19_31_1,
+  output TILE_00_EFLX_OUT_20_0_0,
+  output TILE_00_EFLX_OUT_20_0_1,
+  output TILE_00_EFLX_OUT_20_1_0,
+  output TILE_00_EFLX_OUT_20_1_1,
+  output TILE_00_EFLX_OUT_20_30_0,
+  output TILE_00_EFLX_OUT_20_30_1,
+  output TILE_00_EFLX_OUT_20_31_0,
+  output TILE_00_EFLX_OUT_20_31_1,
+  output TILE_00_EFLX_OUT_21_0_0,
+  output TILE_00_EFLX_OUT_21_0_1,
+  output TILE_00_EFLX_OUT_21_1_0,
+  output TILE_00_EFLX_OUT_21_1_1,
+  output TILE_00_EFLX_OUT_21_30_0,
+  output TILE_00_EFLX_OUT_21_30_1,
+  output TILE_00_EFLX_OUT_21_31_0,
+  output TILE_00_EFLX_OUT_21_31_1,
+  output TILE_00_EFLX_OUT_22_0_0,
+  output TILE_00_EFLX_OUT_22_0_1,
+  output TILE_00_EFLX_OUT_22_1_0,
+  output TILE_00_EFLX_OUT_22_1_1,
+  output TILE_00_EFLX_OUT_22_30_0,
+  output TILE_00_EFLX_OUT_22_30_1,
+  output TILE_00_EFLX_OUT_22_31_0,
+  output TILE_00_EFLX_OUT_22_31_1,
+  output TILE_00_EFLX_OUT_23_0_0,
+  output TILE_00_EFLX_OUT_23_0_1,
+  output TILE_00_EFLX_OUT_23_1_0,
+  output TILE_00_EFLX_OUT_23_1_1,
+  output TILE_00_EFLX_OUT_23_30_0,
+  output TILE_00_EFLX_OUT_23_30_1,
+  output TILE_00_EFLX_OUT_23_31_0,
+  output TILE_00_EFLX_OUT_23_31_1,
+  output TILE_00_EFLX_OUT_24_0_0,
+  output TILE_00_EFLX_OUT_24_0_1,
+  output TILE_00_EFLX_OUT_24_1_0,
+  output TILE_00_EFLX_OUT_24_1_1,
+  output TILE_00_EFLX_OUT_24_30_0,
+  output TILE_00_EFLX_OUT_24_30_1,
+  output TILE_00_EFLX_OUT_24_31_0,
+  output TILE_00_EFLX_OUT_24_31_1,
+  output TILE_00_EFLX_OUT_25_0_0,
+  output TILE_00_EFLX_OUT_25_0_1,
+  output TILE_00_EFLX_OUT_25_1_0,
+  output TILE_00_EFLX_OUT_25_1_1,
+  output TILE_00_EFLX_OUT_25_30_0,
+  output TILE_00_EFLX_OUT_25_30_1,
+  output TILE_00_EFLX_OUT_25_31_0,
+  output TILE_00_EFLX_OUT_25_31_1,
+  output TILE_00_EFLX_OUT_26_0_0,
+  output TILE_00_EFLX_OUT_26_0_1,
+  output TILE_00_EFLX_OUT_26_1_0,
+  output TILE_00_EFLX_OUT_26_1_1,
+  output TILE_00_EFLX_OUT_26_30_0,
+  output TILE_00_EFLX_OUT_26_30_1,
+  output TILE_00_EFLX_OUT_26_31_0,
+  output TILE_00_EFLX_OUT_26_31_1,
+  output TILE_00_EFLX_OUT_27_0_0,
+  output TILE_00_EFLX_OUT_27_0_1,
+  output TILE_00_EFLX_OUT_27_1_0,
+  output TILE_00_EFLX_OUT_27_1_1,
+  output TILE_00_EFLX_OUT_27_30_0,
+  output TILE_00_EFLX_OUT_27_30_1,
+  output TILE_00_EFLX_OUT_27_31_0,
+  output TILE_00_EFLX_OUT_27_31_1,
+  output TILE_00_EFLX_OUT_28_0_0,
+  output TILE_00_EFLX_OUT_28_0_1,
+  output TILE_00_EFLX_OUT_28_1_0,
+  output TILE_00_EFLX_OUT_28_1_1,
+  output TILE_00_EFLX_OUT_28_30_0,
+  output TILE_00_EFLX_OUT_28_30_1,
+  output TILE_00_EFLX_OUT_28_31_0,
+  output TILE_00_EFLX_OUT_28_31_1,
+  output TILE_00_EFLX_OUT_29_0_0,
+  output TILE_00_EFLX_OUT_29_0_1,
+  output TILE_00_EFLX_OUT_29_1_0,
+  output TILE_00_EFLX_OUT_29_1_1,
+  output TILE_00_EFLX_OUT_29_30_0,
+  output TILE_00_EFLX_OUT_29_30_1,
+  output TILE_00_EFLX_OUT_29_31_0,
+  output TILE_00_EFLX_OUT_29_31_1,
+  output TILE_00_EFLX_OUT_30_0_0,
+  output TILE_00_EFLX_OUT_30_0_1,
+  output TILE_00_EFLX_OUT_30_1_0,
+  output TILE_00_EFLX_OUT_30_1_1,
+  output TILE_00_EFLX_OUT_30_30_0,
+  output TILE_00_EFLX_OUT_30_30_1,
+  output TILE_00_EFLX_OUT_30_31_0,
+  output TILE_00_EFLX_OUT_30_31_1,
+  output TILE_00_EFLX_OUT_31_0_0,
+  output TILE_00_EFLX_OUT_31_0_1,
+  output TILE_00_EFLX_OUT_31_1_0,
+  output TILE_00_EFLX_OUT_31_1_1,
+  output TILE_00_EFLX_OUT_31_2_0,
+  output TILE_00_EFLX_OUT_31_2_1,
+  output TILE_00_EFLX_OUT_31_3_0,
+  output TILE_00_EFLX_OUT_31_3_1,
+  output TILE_00_EFLX_OUT_31_4_0,
+  output TILE_00_EFLX_OUT_31_4_1,
+  output TILE_00_EFLX_OUT_31_5_0,
+  output TILE_00_EFLX_OUT_31_5_1,
+  output TILE_00_EFLX_OUT_31_6_0,
+  output TILE_00_EFLX_OUT_31_6_1,
+  output TILE_00_EFLX_OUT_31_7_0,
+  output TILE_00_EFLX_OUT_31_7_1,
+  output TILE_00_EFLX_OUT_31_8_0,
+  output TILE_00_EFLX_OUT_31_8_1,
+  output TILE_00_EFLX_OUT_31_9_0,
+  output TILE_00_EFLX_OUT_31_9_1,
+  output TILE_00_EFLX_OUT_31_10_0,
+  output TILE_00_EFLX_OUT_31_10_1,
+  output TILE_00_EFLX_OUT_31_11_0,
+  output TILE_00_EFLX_OUT_31_11_1,
+  output TILE_00_EFLX_OUT_31_12_0,
+  output TILE_00_EFLX_OUT_31_12_1,
+  output TILE_00_EFLX_OUT_31_13_0,
+  output TILE_00_EFLX_OUT_31_13_1,
+  output TILE_00_EFLX_OUT_31_14_0,
+  output TILE_00_EFLX_OUT_31_14_1,
+  output TILE_00_EFLX_OUT_31_15_0,
+  output TILE_00_EFLX_OUT_31_15_1,
+  output TILE_00_EFLX_OUT_31_16_0,
+  output TILE_00_EFLX_OUT_31_16_1,
+  output TILE_00_EFLX_OUT_31_17_0,
+  output TILE_00_EFLX_OUT_31_17_1,
+  output TILE_00_EFLX_OUT_31_18_0,
+  output TILE_00_EFLX_OUT_31_18_1,
+  output TILE_00_EFLX_OUT_31_19_0,
+  output TILE_00_EFLX_OUT_31_19_1,
+  output TILE_00_EFLX_OUT_31_20_0,
+  output TILE_00_EFLX_OUT_31_20_1,
+  output TILE_00_EFLX_OUT_31_21_0,
+  output TILE_00_EFLX_OUT_31_21_1,
+  output TILE_00_EFLX_OUT_31_22_0,
+  output TILE_00_EFLX_OUT_31_22_1,
+  output TILE_00_EFLX_OUT_31_23_0,
+  output TILE_00_EFLX_OUT_31_23_1,
+  output TILE_00_EFLX_OUT_31_24_0,
+  output TILE_00_EFLX_OUT_31_24_1,
+  output TILE_00_EFLX_OUT_31_25_0,
+  output TILE_00_EFLX_OUT_31_25_1,
+  output TILE_00_EFLX_OUT_31_26_0,
+  output TILE_00_EFLX_OUT_31_26_1,
+  output TILE_00_EFLX_OUT_31_27_0,
+  output TILE_00_EFLX_OUT_31_27_1,
+  output TILE_00_EFLX_OUT_31_28_0,
+  output TILE_00_EFLX_OUT_31_28_1,
+  output TILE_00_EFLX_OUT_31_29_0,
+  output TILE_00_EFLX_OUT_31_29_1,
+  output TILE_00_EFLX_OUT_31_30_0,
+  output TILE_00_EFLX_OUT_31_30_1,
+  output TILE_00_EFLX_OUT_31_31_0,
+  output TILE_00_EFLX_OUT_31_31_1,
+  input CHIP_RST
+)
+;
+  wire i_rst_n ;
+  wire i_tick ;
+  wire [7:0] i_tx_data ;
+  wire i_tx_start ;
+  wire i_clk_BUFG_I_O ;
+  wire o_transmit ;
+  wire o_tx ;
+  wire o_tx_done ;
+wire EFLX_CHIP_RST = CHIP_RST;
+wire GND_NET ;
+assign GND_NET = 1'b0 ;
+assign i_clk_BUFG_I_O = TILE_00_CLK_IN_N1;
+assign i_tx_start = TILE_00_EFLX_IN_14_0_0;
+assign i_rst_n = TILE_00_EFLX_IN_14_1_0;
+assign i_tick = TILE_00_EFLX_IN_14_1_1;
+assign i_tx_data[6] = TILE_00_EFLX_IN_15_0_0;
+assign i_tx_data[7] = TILE_00_EFLX_IN_15_0_1;
+assign i_tx_data[0] = TILE_00_EFLX_IN_15_1_0;
+assign i_tx_data[1] = TILE_00_EFLX_IN_15_1_1;
+assign TILE_00_EFLX_OUT_16_1_0 = o_tx;
+assign TILE_00_EFLX_OUT_16_1_1 = o_tx_done;
+assign TILE_00_EFLX_OUT_17_0_0 = o_transmit;
+assign i_tx_data[2] = TILE_00_EFLX_IN_17_1_0;
+assign i_tx_data[3] = TILE_00_EFLX_IN_17_1_1;
+assign i_tx_data[4] = TILE_00_EFLX_IN_18_1_0;
+assign i_tx_data[5] = TILE_00_EFLX_IN_18_1_1;
+  RBBIO TILE_00_RBB_14_1 (
+    .CE(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CLK(1'b0),
+    .EFLX_IN({i_tick, i_rst_n}),
+    .I0(_$w$_i_rst_n),
+    .I1(\i_tick_LUT3_I0_I2[0] ),
+    .O0(1'b0),
+    .O1(1'b0),
+    .SR(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_14_1.CE_SEL_I=1'h0;
+defparam TILE_00_RBB_14_1.CE_SEL_O=1'h0;
+defparam TILE_00_RBB_14_1.FF_SEL_I0=1'h0;
+defparam TILE_00_RBB_14_1.FF_SEL_I1=1'h0;
+defparam TILE_00_RBB_14_1.FF_SEL_O0=1'h1;
+defparam TILE_00_RBB_14_1.FF_SEL_O1=1'h1;
+defparam TILE_00_RBB_14_1.I0pol=1'h0;
+defparam TILE_00_RBB_14_1.I1pol=1'h0;
+defparam TILE_00_RBB_14_1.IasyncSRen=1'h1;
+defparam TILE_00_RBB_14_1.IsyncSRen=1'h0;
+defparam TILE_00_RBB_14_1.MUX_IOpol=4'b0000;
+defparam TILE_00_RBB_14_1.O0pol=1'h0;
+defparam TILE_00_RBB_14_1.O1pol=1'h0;
+defparam TILE_00_RBB_14_1.OasyncSRen=1'h1;
+defparam TILE_00_RBB_14_1.OsyncSRen=1'h0;
+  RBBIO TILE_00_RBB_15_1 (
+    .CE(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CLK(1'b0),
+    .EFLX_IN({i_tx_data[1], i_tx_data[0]}),
+    .I0(\o_tx_LUT4_I0_I2_LUT5_I0_I3[0] ),
+    .I1(\i_tx_start_LUT2_I0_O[0] ),
+    .O0(1'b0),
+    .O1(1'b0),
+    .SR(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_15_1.CE_SEL_I=1'h0;
+defparam TILE_00_RBB_15_1.CE_SEL_O=1'h0;
+defparam TILE_00_RBB_15_1.FF_SEL_I0=1'h0;
+defparam TILE_00_RBB_15_1.FF_SEL_I1=1'h0;
+defparam TILE_00_RBB_15_1.FF_SEL_O0=1'h1;
+defparam TILE_00_RBB_15_1.FF_SEL_O1=1'h1;
+defparam TILE_00_RBB_15_1.I0pol=1'h0;
+defparam TILE_00_RBB_15_1.I1pol=1'h0;
+defparam TILE_00_RBB_15_1.IasyncSRen=1'h1;
+defparam TILE_00_RBB_15_1.IsyncSRen=1'h0;
+defparam TILE_00_RBB_15_1.MUX_IOpol=4'b0000;
+defparam TILE_00_RBB_15_1.O0pol=1'h0;
+defparam TILE_00_RBB_15_1.O1pol=1'h0;
+defparam TILE_00_RBB_15_1.OasyncSRen=1'h1;
+defparam TILE_00_RBB_15_1.OsyncSRen=1'h0;
+  RBB6M TILE_00_RBB_16_6 (
+    .A1(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O[1] ),
+    .A2(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[2] ),
+    .A3(i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0),
+    .A4(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[0] ),
+    .A5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .A6(i_rst_n_INV_I_O),
+    .AQ(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[2] ),
+    .B1(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[3] ),
+    .B2(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_2[1] ),
+    .B3(1'b0),
+    .B4(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[0] ),
+    .B5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .B6(1'b0),
+    .BMUX(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_2[1] ),
+    .BQ(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[3] ),
+    .C1(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[1] ),
+    .C2(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_1[1] ),
+    .C3(1'b0),
+    .C4(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[0] ),
+    .C5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .C6(1'b0),
+    .CEin(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CIN(1'b0),
+    .CLK(i_clk_BUFG_I_O),
+    .CMUX(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_1[1] ),
+    .COUT(i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO),
+    .CQ(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[1] ),
+    .D1(1'b0),
+    .D2(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[2] ),
+    .D3(i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0),
+    .D4(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[0] ),
+    .D5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .D6(1'b0),
+    .DMUX(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O[1] ),
+    .DQ(i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0),
+    .SFTin(1'b0),
+    .SRin(1'b0),
+    .WEin(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_16_6.A6_TIE=1'h0;
+defparam TILE_00_RBB_16_6.AMX_SEL_A=5'b00010;
+defparam TILE_00_RBB_16_6.AMX_SEL_B=5'b10000;
+defparam TILE_00_RBB_16_6.AMX_SEL_C=5'b10000;
+defparam TILE_00_RBB_16_6.AMX_SEL_D=4'b1000;
+defparam TILE_00_RBB_16_6.AQ1_SEL_A=6'b000100;
+defparam TILE_00_RBB_16_6.AQ1_SEL_B=6'b000100;
+defparam TILE_00_RBB_16_6.AQ1_SEL_C=6'b000100;
+defparam TILE_00_RBB_16_6.AQ1_SEL_D=5'b00010;
+defparam TILE_00_RBB_16_6.AQpol=1'h1;
+defparam TILE_00_RBB_16_6.AQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_6.B6_TIE=1'h0;
+defparam TILE_00_RBB_16_6.BC=256'h0f0f0f0faa00cc00aaaaaaaacc00aa00aaaaaaaacc00aa00cccccccc0f00f000;
+defparam TILE_00_RBB_16_6.BQpol=1'h1;
+defparam TILE_00_RBB_16_6.BQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_6.C6_TIE=1'h0;
+defparam TILE_00_RBB_16_6.CE_TIE=1'h0;
+defparam TILE_00_RBB_16_6.CIN_SEL=2'b00;
+defparam TILE_00_RBB_16_6.CQpol=1'h1;
+defparam TILE_00_RBB_16_6.CQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_6.CRY_SEL_A=1'h0;
+defparam TILE_00_RBB_16_6.CRY_SEL_B=1'h0;
+defparam TILE_00_RBB_16_6.CRY_SEL_C=1'h0;
+defparam TILE_00_RBB_16_6.CRY_SEL_D=1'h0;
+defparam TILE_00_RBB_16_6.D6_TIE=1'h0;
+defparam TILE_00_RBB_16_6.DQpol=1'h1;
+defparam TILE_00_RBB_16_6.DQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_6.LH_ON=1'h0;
+defparam TILE_00_RBB_16_6.LUT_IPT_SEL=5'b00000;
+defparam TILE_00_RBB_16_6.LUT_ON_A=1'h1;
+defparam TILE_00_RBB_16_6.LUT_ON_B=1'h1;
+defparam TILE_00_RBB_16_6.LUT_ON_C=1'h1;
+defparam TILE_00_RBB_16_6.LUT_ON_D=1'h1;
+defparam TILE_00_RBB_16_6.MUX_A5=4'b0001;
+defparam TILE_00_RBB_16_6.MUX_A6=4'b0001;
+defparam TILE_00_RBB_16_6.MUX_AI=6'b110000;
+defparam TILE_00_RBB_16_6.MUX_B5=4'b0010;
+defparam TILE_00_RBB_16_6.MUX_B6=4'b0010;
+defparam TILE_00_RBB_16_6.MUX_BI=6'b010000;
+defparam TILE_00_RBB_16_6.MUX_C5=4'b0100;
+defparam TILE_00_RBB_16_6.MUX_C6=4'b0100;
+defparam TILE_00_RBB_16_6.MUX_CE=6'b010010;
+defparam TILE_00_RBB_16_6.MUX_CI=6'b010000;
+defparam TILE_00_RBB_16_6.MUX_D5=4'b1000;
+defparam TILE_00_RBB_16_6.MUX_D6=4'b1000;
+defparam TILE_00_RBB_16_6.MUX_DI=6'b010000;
+defparam TILE_00_RBB_16_6.MUX_SR=6'b100001;
+defparam TILE_00_RBB_16_6.OAQ_SEL_A=3'b010;
+defparam TILE_00_RBB_16_6.OAQ_SEL_B=3'b010;
+defparam TILE_00_RBB_16_6.OAQ_SEL_C=3'b010;
+defparam TILE_00_RBB_16_6.OAQ_SEL_D=3'b010;
+defparam TILE_00_RBB_16_6.OAQpol=1'h1;
+defparam TILE_00_RBB_16_6.OAQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_6.OBQpol=1'h1;
+defparam TILE_00_RBB_16_6.OBQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_6.OCQpol=1'h1;
+defparam TILE_00_RBB_16_6.OCQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_6.ODQpol=1'h1;
+defparam TILE_00_RBB_16_6.ODQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_6.OQasyncSRen=1'h1;
+defparam TILE_00_RBB_16_6.QasyncSRen=1'h1;
+defparam TILE_00_RBB_16_6.RAM_MODE=2'b00;
+defparam TILE_00_RBB_16_6.WE_SEL=3'b000;
+defparam TILE_00_RBB_16_6.WE_TIE=1'h0;
+defparam TILE_00_RBB_16_6.WEpol=1'h1;
+defparam TILE_00_RBB_16_6.XOR_A=5'b00000;
+defparam TILE_00_RBB_16_6.XOR_B=5'b00000;
+defparam TILE_00_RBB_16_6.XOR_C=5'b00000;
+defparam TILE_00_RBB_16_6.XOR_D=5'b00000;
+  RBB6M TILE_00_RBB_19_6 (
+    .A1(1'b0),
+    .A2(1'b0),
+    .A3(1'b0),
+    .A4(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[0] ),
+    .A5(1'b0),
+    .A6(1'b0),
+    .AMUX(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[1] ),
+    .B1(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[0] ),
+    .B2(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .B3(\i_tx_start_LUT2_I0_O[2] ),
+    .B4(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .B5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .B6(1'b0),
+    .BQ(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .C1(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[1] ),
+    .C2(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[0] ),
+    .C3(\i_tx_start_LUT2_I0_O[2] ),
+    .C4(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .C5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .C6(1'b0),
+    .CEin(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CIN(i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO),
+    .CLK(i_clk_BUFG_I_O),
+    .CQ(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[1] ),
+    .D1(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[0] ),
+    .D2(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[1] ),
+    .D3(1'b0),
+    .D4(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[0] ),
+    .D5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .D6(1'b0),
+    .DQ(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[0] ),
+    .SFTin(1'b0),
+    .SRin(i_rst_n_INV_I_O),
+    .WEin(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_19_6.A6_TIE=1'h0;
+defparam TILE_00_RBB_19_6.AMX_SEL_A=5'b10000;
+defparam TILE_00_RBB_19_6.AMX_SEL_B=5'b00010;
+defparam TILE_00_RBB_19_6.AMX_SEL_C=5'b00010;
+defparam TILE_00_RBB_19_6.AMX_SEL_D=4'b0001;
+defparam TILE_00_RBB_19_6.AQ1_SEL_A=6'b100000;
+defparam TILE_00_RBB_19_6.AQ1_SEL_B=6'b000100;
+defparam TILE_00_RBB_19_6.AQ1_SEL_C=6'b000100;
+defparam TILE_00_RBB_19_6.AQ1_SEL_D=5'b00010;
+defparam TILE_00_RBB_19_6.AQpol=1'h1;
+defparam TILE_00_RBB_19_6.AQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_6.B6_TIE=1'h0;
+defparam TILE_00_RBB_19_6.BC=256'hff00ff00ff00ff0000000000acacafa000000000cfc0caca000000008888aa00;
+defparam TILE_00_RBB_19_6.BQpol=1'h1;
+defparam TILE_00_RBB_19_6.BQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_6.C6_TIE=1'h0;
+defparam TILE_00_RBB_19_6.CE_TIE=1'h0;
+defparam TILE_00_RBB_19_6.CIN_SEL=2'b11;
+defparam TILE_00_RBB_19_6.CQpol=1'h1;
+defparam TILE_00_RBB_19_6.CQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_6.CRY_SEL_A=1'h0;
+defparam TILE_00_RBB_19_6.CRY_SEL_B=1'h0;
+defparam TILE_00_RBB_19_6.CRY_SEL_C=1'h0;
+defparam TILE_00_RBB_19_6.CRY_SEL_D=1'h0;
+defparam TILE_00_RBB_19_6.D6_TIE=1'h0;
+defparam TILE_00_RBB_19_6.DQpol=1'h1;
+defparam TILE_00_RBB_19_6.DQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_6.LH_ON=1'h0;
+defparam TILE_00_RBB_19_6.LUT_IPT_SEL=5'b00000;
+defparam TILE_00_RBB_19_6.LUT_ON_A=1'h1;
+defparam TILE_00_RBB_19_6.LUT_ON_B=1'h1;
+defparam TILE_00_RBB_19_6.LUT_ON_C=1'h1;
+defparam TILE_00_RBB_19_6.LUT_ON_D=1'h1;
+defparam TILE_00_RBB_19_6.MUX_A5=4'b0001;
+defparam TILE_00_RBB_19_6.MUX_A6=4'b0001;
+defparam TILE_00_RBB_19_6.MUX_AI=6'b010000;
+defparam TILE_00_RBB_19_6.MUX_B5=4'b0010;
+defparam TILE_00_RBB_19_6.MUX_B6=4'b0010;
+defparam TILE_00_RBB_19_6.MUX_BI=6'b010000;
+defparam TILE_00_RBB_19_6.MUX_C5=4'b0100;
+defparam TILE_00_RBB_19_6.MUX_C6=4'b0100;
+defparam TILE_00_RBB_19_6.MUX_CE=6'b010001;
+defparam TILE_00_RBB_19_6.MUX_CI=6'b010000;
+defparam TILE_00_RBB_19_6.MUX_D5=4'b1000;
+defparam TILE_00_RBB_19_6.MUX_D6=4'b1000;
+defparam TILE_00_RBB_19_6.MUX_DI=6'b010000;
+defparam TILE_00_RBB_19_6.MUX_SR=6'b110000;
+defparam TILE_00_RBB_19_6.OAQ_SEL_A=3'b010;
+defparam TILE_00_RBB_19_6.OAQ_SEL_B=3'b010;
+defparam TILE_00_RBB_19_6.OAQ_SEL_C=3'b010;
+defparam TILE_00_RBB_19_6.OAQ_SEL_D=3'b010;
+defparam TILE_00_RBB_19_6.OAQpol=1'h1;
+defparam TILE_00_RBB_19_6.OAQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_6.OBQpol=1'h1;
+defparam TILE_00_RBB_19_6.OBQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_6.OCQpol=1'h1;
+defparam TILE_00_RBB_19_6.OCQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_6.ODQpol=1'h1;
+defparam TILE_00_RBB_19_6.ODQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_6.OQasyncSRen=1'h1;
+defparam TILE_00_RBB_19_6.QasyncSRen=1'h1;
+defparam TILE_00_RBB_19_6.RAM_MODE=2'b00;
+defparam TILE_00_RBB_19_6.WE_SEL=3'b000;
+defparam TILE_00_RBB_19_6.WE_TIE=1'h0;
+defparam TILE_00_RBB_19_6.WEpol=1'h1;
+defparam TILE_00_RBB_19_6.XOR_A=5'b00000;
+defparam TILE_00_RBB_19_6.XOR_B=5'b00000;
+defparam TILE_00_RBB_19_6.XOR_C=5'b00000;
+defparam TILE_00_RBB_19_6.XOR_D=5'b00000;
+  RBB6L TILE_00_RBB_13_4 (
+    .A(o_tx_LUT4_I0_O),
+    .A1(_$w$_o_tx),
+    .A2(\o_tx_LUT4_I0_I2[0] ),
+    .A3(1'b0),
+    .A4(\i_tx_start_LUT2_I0_O[2] ),
+    .A5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .A6(i_rst_n_INV_I_O),
+    .AQ(_$w$_o_tx),
+    .B(\i_tx_start_LUT2_I0_O[2] ),
+    .B1(\i_tick_LUT4_I1_3_O_FDCE_D_Q[0] ),
+    .B2(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[0] ),
+    .B3(1'b0),
+    .B4(1'b0),
+    .B5(1'b0),
+    .B6(1'b0),
+    .C1(\i_tx_data[7] ),
+    .C2(1'b0),
+    .C3(1'b0),
+    .C4(\i_tx_start_LUT2_I0_O[2] ),
+    .C5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .C6(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .CEin(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CIN(1'b0),
+    .CLK(i_clk_BUFG_I_O),
+    .CQ(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .D1(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .D2(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[0] ),
+    .D3(1'b0),
+    .D4(\i_tx_start_LUT2_I0_O[2] ),
+    .D5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .D6(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .DQ(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[1] ),
+    .SRin(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_13_4.A6_TIE=1'h0;
+defparam TILE_00_RBB_13_4.AMX_SEL_A=5'b00010;
+defparam TILE_00_RBB_13_4.AMX_SEL_B=5'b00010;
+defparam TILE_00_RBB_13_4.AMX_SEL_C=5'b00010;
+defparam TILE_00_RBB_13_4.AMX_SEL_D=4'b0001;
+defparam TILE_00_RBB_13_4.AQ1_SEL_A=6'b100000;
+defparam TILE_00_RBB_13_4.AQ1_SEL_B=6'b100000;
+defparam TILE_00_RBB_13_4.AQ1_SEL_C=6'b100000;
+defparam TILE_00_RBB_13_4.AQ1_SEL_D=5'b10000;
+defparam TILE_00_RBB_13_4.AQpol=1'h0;
+defparam TILE_00_RBB_13_4.AQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_4.B6_TIE=1'h0;
+defparam TILE_00_RBB_13_4.BC=256'h00cc00aa00cc00aa2222222222222222aaffaaffaaffaa00ccffccaacc00ccaa;
+defparam TILE_00_RBB_13_4.BQpol=1'h1;
+defparam TILE_00_RBB_13_4.BQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_4.C6_TIE=1'h1;
+defparam TILE_00_RBB_13_4.CE_TIE=1'h0;
+defparam TILE_00_RBB_13_4.CIN_SEL=2'b00;
+defparam TILE_00_RBB_13_4.CQpol=1'h1;
+defparam TILE_00_RBB_13_4.CQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_4.CRY_SEL_A=1'h0;
+defparam TILE_00_RBB_13_4.CRY_SEL_B=1'h0;
+defparam TILE_00_RBB_13_4.CRY_SEL_C=1'h0;
+defparam TILE_00_RBB_13_4.CRY_SEL_D=1'h0;
+defparam TILE_00_RBB_13_4.D6_TIE=1'h1;
+defparam TILE_00_RBB_13_4.DQpol=1'h1;
+defparam TILE_00_RBB_13_4.DQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_4.LH_ON=1'h0;
+defparam TILE_00_RBB_13_4.MUX_A5=4'b0001;
+defparam TILE_00_RBB_13_4.MUX_A6=4'b0001;
+defparam TILE_00_RBB_13_4.MUX_AI=6'b110000;
+defparam TILE_00_RBB_13_4.MUX_B5=4'b0010;
+defparam TILE_00_RBB_13_4.MUX_B6=4'b0010;
+defparam TILE_00_RBB_13_4.MUX_BI=6'b110000;
+defparam TILE_00_RBB_13_4.MUX_C5=4'b0100;
+defparam TILE_00_RBB_13_4.MUX_C6=4'b0100;
+defparam TILE_00_RBB_13_4.MUX_CE=6'b010010;
+defparam TILE_00_RBB_13_4.MUX_CI=6'b110000;
+defparam TILE_00_RBB_13_4.MUX_D5=4'b1000;
+defparam TILE_00_RBB_13_4.MUX_D6=4'b1000;
+defparam TILE_00_RBB_13_4.MUX_DI=6'b110000;
+defparam TILE_00_RBB_13_4.MUX_SR=6'b100001;
+defparam TILE_00_RBB_13_4.OAQ_SEL_A=3'b010;
+defparam TILE_00_RBB_13_4.OAQ_SEL_B=3'b010;
+defparam TILE_00_RBB_13_4.OAQ_SEL_C=3'b010;
+defparam TILE_00_RBB_13_4.OAQ_SEL_D=3'b010;
+defparam TILE_00_RBB_13_4.OAQpol=1'h1;
+defparam TILE_00_RBB_13_4.OAQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_4.OBQpol=1'h1;
+defparam TILE_00_RBB_13_4.OBQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_4.OCQpol=1'h1;
+defparam TILE_00_RBB_13_4.OCQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_4.ODQpol=1'h1;
+defparam TILE_00_RBB_13_4.ODQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_4.OQasyncSRen=1'h1;
+defparam TILE_00_RBB_13_4.QasyncSRen=1'h1;
+  RBB6L TILE_00_RBB_16_4 (
+    .A(\i_tick_LUT4_I1_3_O_FDCE_D_Q[5] ),
+    .A1(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[0] ),
+    .A2(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[1] ),
+    .A3(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[2] ),
+    .A4(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_O_LUT4_I3_O_FDCE_D_Q[3] ),
+    .A5(1'b0),
+    .A6(o_transmit_FDCE_Q_CE),
+    .B(\i_tick_LUT4_I1_3_O_FDCE_D_Q[3] ),
+    .B1(i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0),
+    .B2(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .B3(\i_tick_LUT4_I1_2_O_FDCE_D_Q[0] ),
+    .B4(i_tick_LUT3_I0_I1),
+    .B5(1'b0),
+    .B6(i_rst_n_INV_I_O),
+    .BMUX(\i_tick_LUT4_I1_3_O_FDCE_D_Q[4] ),
+    .C(o_transmit_FDCE_Q_CE),
+    .C1(\i_tick_LUT4_I1_3_O_FDCE_D_Q[0] ),
+    .C2(\i_tick_LUT4_I1_3_O_FDCE_D_Q[4] ),
+    .C3(\i_tick_LUT4_I1_3_O_FDCE_D_Q[3] ),
+    .C4(\i_tick_LUT4_I1_3_O_FDCE_D_Q[2] ),
+    .C5(\i_tick_LUT4_I1_3_O_FDCE_D_Q[1] ),
+    .C6(\i_tick_LUT4_I1_3_O_FDCE_D_Q[5] ),
+    .CEin(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CIN(1'b0),
+    .CLK(i_clk_BUFG_I_O),
+    .D(o_transmit_FDCE_Q_D),
+    .D1(\i_tick_LUT4_I1_3_O_FDCE_D_Q[5] ),
+    .D2(\i_tick_LUT4_I1_3_O_FDCE_D_Q[4] ),
+    .D3(\i_tick_LUT4_I1_3_O_FDCE_D_Q[3] ),
+    .D4(\i_tick_LUT4_I1_3_O_FDCE_D_Q[2] ),
+    .D5(\i_tick_LUT4_I1_3_O_FDCE_D_Q[1] ),
+    .D6(1'b0),
+    .DMUX(o_tx_done_FDCE_Q_D),
+    .DQ(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[0] ),
+    .SRin(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_16_4.A6_TIE=1'h0;
+defparam TILE_00_RBB_16_4.AMX_SEL_A=5'b00010;
+defparam TILE_00_RBB_16_4.AMX_SEL_B=5'b00100;
+defparam TILE_00_RBB_16_4.AMX_SEL_C=5'b00010;
+defparam TILE_00_RBB_16_4.AMX_SEL_D=4'b0010;
+defparam TILE_00_RBB_16_4.AQ1_SEL_A=6'b100000;
+defparam TILE_00_RBB_16_4.AQ1_SEL_B=6'b100000;
+defparam TILE_00_RBB_16_4.AQ1_SEL_C=6'b100000;
+defparam TILE_00_RBB_16_4.AQ1_SEL_D=5'b10000;
+defparam TILE_00_RBB_16_4.AQpol=1'h1;
+defparam TILE_00_RBB_16_4.AQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_4.B6_TIE=1'h0;
+defparam TILE_00_RBB_16_4.BC=256'h001000100010001088888888000f000faaaaaaeaaaaaaaaaffffff7f00000080;
+defparam TILE_00_RBB_16_4.BQpol=1'h1;
+defparam TILE_00_RBB_16_4.BQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_4.C6_TIE=1'h1;
+defparam TILE_00_RBB_16_4.CE_TIE=1'h1;
+defparam TILE_00_RBB_16_4.CIN_SEL=2'b00;
+defparam TILE_00_RBB_16_4.CQpol=1'h1;
+defparam TILE_00_RBB_16_4.CQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_4.CRY_SEL_A=1'h0;
+defparam TILE_00_RBB_16_4.CRY_SEL_B=1'h0;
+defparam TILE_00_RBB_16_4.CRY_SEL_C=1'h0;
+defparam TILE_00_RBB_16_4.CRY_SEL_D=1'h0;
+defparam TILE_00_RBB_16_4.D6_TIE=1'h0;
+defparam TILE_00_RBB_16_4.DQpol=1'h1;
+defparam TILE_00_RBB_16_4.DQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_4.LH_ON=1'h0;
+defparam TILE_00_RBB_16_4.MUX_A5=4'b0001;
+defparam TILE_00_RBB_16_4.MUX_A6=4'b0001;
+defparam TILE_00_RBB_16_4.MUX_AI=6'b110000;
+defparam TILE_00_RBB_16_4.MUX_B5=4'b0010;
+defparam TILE_00_RBB_16_4.MUX_B6=4'b0010;
+defparam TILE_00_RBB_16_4.MUX_BI=6'b110000;
+defparam TILE_00_RBB_16_4.MUX_C5=4'b0100;
+defparam TILE_00_RBB_16_4.MUX_C6=4'b0100;
+defparam TILE_00_RBB_16_4.MUX_CE=6'b000001;
+defparam TILE_00_RBB_16_4.MUX_CI=6'b110000;
+defparam TILE_00_RBB_16_4.MUX_D5=4'b1000;
+defparam TILE_00_RBB_16_4.MUX_D6=4'b1000;
+defparam TILE_00_RBB_16_4.MUX_DI=6'b110000;
+defparam TILE_00_RBB_16_4.MUX_SR=6'b100010;
+defparam TILE_00_RBB_16_4.OAQ_SEL_A=3'b010;
+defparam TILE_00_RBB_16_4.OAQ_SEL_B=3'b010;
+defparam TILE_00_RBB_16_4.OAQ_SEL_C=3'b010;
+defparam TILE_00_RBB_16_4.OAQ_SEL_D=3'b010;
+defparam TILE_00_RBB_16_4.OAQpol=1'h1;
+defparam TILE_00_RBB_16_4.OAQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_4.OBQpol=1'h1;
+defparam TILE_00_RBB_16_4.OBQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_4.OCQpol=1'h1;
+defparam TILE_00_RBB_16_4.OCQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_4.ODQpol=1'h1;
+defparam TILE_00_RBB_16_4.ODQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_4.OQasyncSRen=1'h1;
+defparam TILE_00_RBB_16_4.QasyncSRen=1'h1;
+  RBB6L TILE_00_RBB_13_2 (
+    .A1(1'b0),
+    .A2(1'b0),
+    .A3(1'b0),
+    .A4(1'b0),
+    .A5(1'b0),
+    .A6(i_rst_n_INV_I_O),
+    .B(i_rst_n_INV_I_O),
+    .B1(_$w$_i_rst_n),
+    .B2(1'b0),
+    .B3(1'b0),
+    .B4(1'b0),
+    .B5(1'b0),
+    .B6(1'b0),
+    .C1(\i_tx_start_LUT2_I0_O[0] ),
+    .C2(\i_tx_start_LUT2_I0_O[1] ),
+    .C3(1'b0),
+    .C4(\i_tx_start_LUT2_I0_O[2] ),
+    .C5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .C6(\o_tx_LUT4_I0_I2_LUT5_I0_I3[1] ),
+    .CEin(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CIN(1'b0),
+    .CLK(i_clk_BUFG_I_O),
+    .CQ(\o_tx_LUT4_I0_I2_LUT5_I0_I3[1] ),
+    .D1(\o_tx_LUT4_I0_I2[0] ),
+    .D2(\o_tx_LUT4_I0_I2_LUT5_I0_I3[0] ),
+    .D3(1'b0),
+    .D4(\i_tx_start_LUT2_I0_O[2] ),
+    .D5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .D6(\o_tx_LUT4_I0_I2_LUT5_I0_I3[1] ),
+    .DQ(\o_tx_LUT4_I0_I2[0] ),
+    .SRin(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_13_2.A6_TIE=1'h0;
+defparam TILE_00_RBB_13_2.AMX_SEL_A=5'b00010;
+defparam TILE_00_RBB_13_2.AMX_SEL_B=5'b00010;
+defparam TILE_00_RBB_13_2.AMX_SEL_C=5'b00010;
+defparam TILE_00_RBB_13_2.AMX_SEL_D=4'b0001;
+defparam TILE_00_RBB_13_2.AQ1_SEL_A=6'b100000;
+defparam TILE_00_RBB_13_2.AQ1_SEL_B=6'b100000;
+defparam TILE_00_RBB_13_2.AQ1_SEL_C=6'b100000;
+defparam TILE_00_RBB_13_2.AQ1_SEL_D=5'b10000;
+defparam TILE_00_RBB_13_2.AQpol=1'h1;
+defparam TILE_00_RBB_13_2.AQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_2.B6_TIE=1'h0;
+defparam TILE_00_RBB_13_2.BC=256'h00000000000000005555555555555555aaccaaffaaccaa00ccffccaacc00ccaa;
+defparam TILE_00_RBB_13_2.BQpol=1'h1;
+defparam TILE_00_RBB_13_2.BQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_2.C6_TIE=1'h1;
+defparam TILE_00_RBB_13_2.CE_TIE=1'h0;
+defparam TILE_00_RBB_13_2.CIN_SEL=2'b00;
+defparam TILE_00_RBB_13_2.CQpol=1'h1;
+defparam TILE_00_RBB_13_2.CQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_2.CRY_SEL_A=1'h0;
+defparam TILE_00_RBB_13_2.CRY_SEL_B=1'h0;
+defparam TILE_00_RBB_13_2.CRY_SEL_C=1'h0;
+defparam TILE_00_RBB_13_2.CRY_SEL_D=1'h0;
+defparam TILE_00_RBB_13_2.D6_TIE=1'h1;
+defparam TILE_00_RBB_13_2.DQpol=1'h1;
+defparam TILE_00_RBB_13_2.DQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_2.LH_ON=1'h0;
+defparam TILE_00_RBB_13_2.MUX_A5=4'b0001;
+defparam TILE_00_RBB_13_2.MUX_A6=4'b0001;
+defparam TILE_00_RBB_13_2.MUX_AI=6'b110000;
+defparam TILE_00_RBB_13_2.MUX_B5=4'b0010;
+defparam TILE_00_RBB_13_2.MUX_B6=4'b0010;
+defparam TILE_00_RBB_13_2.MUX_BI=6'b110000;
+defparam TILE_00_RBB_13_2.MUX_C5=4'b0100;
+defparam TILE_00_RBB_13_2.MUX_C6=4'b0100;
+defparam TILE_00_RBB_13_2.MUX_CE=6'b010010;
+defparam TILE_00_RBB_13_2.MUX_CI=6'b110000;
+defparam TILE_00_RBB_13_2.MUX_D5=4'b1000;
+defparam TILE_00_RBB_13_2.MUX_D6=4'b1000;
+defparam TILE_00_RBB_13_2.MUX_DI=6'b110000;
+defparam TILE_00_RBB_13_2.MUX_SR=6'b100001;
+defparam TILE_00_RBB_13_2.OAQ_SEL_A=3'b010;
+defparam TILE_00_RBB_13_2.OAQ_SEL_B=3'b010;
+defparam TILE_00_RBB_13_2.OAQ_SEL_C=3'b010;
+defparam TILE_00_RBB_13_2.OAQ_SEL_D=3'b010;
+defparam TILE_00_RBB_13_2.OAQpol=1'h1;
+defparam TILE_00_RBB_13_2.OAQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_2.OBQpol=1'h1;
+defparam TILE_00_RBB_13_2.OBQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_2.OCQpol=1'h1;
+defparam TILE_00_RBB_13_2.OCQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_2.ODQpol=1'h1;
+defparam TILE_00_RBB_13_2.ODQsyncSRen=1'h0;
+defparam TILE_00_RBB_13_2.OQasyncSRen=1'h1;
+defparam TILE_00_RBB_13_2.QasyncSRen=1'h1;
+  RBBIO TILE_00_RBB_17_1 (
+    .CE(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CLK(1'b0),
+    .EFLX_IN({i_tx_data[3], i_tx_data[2]}),
+    .I0(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3[0] ),
+    .I1(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[0] ),
+    .O0(1'b0),
+    .O1(1'b0),
+    .SR(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_17_1.CE_SEL_I=1'h0;
+defparam TILE_00_RBB_17_1.CE_SEL_O=1'h0;
+defparam TILE_00_RBB_17_1.FF_SEL_I0=1'h0;
+defparam TILE_00_RBB_17_1.FF_SEL_I1=1'h0;
+defparam TILE_00_RBB_17_1.FF_SEL_O0=1'h1;
+defparam TILE_00_RBB_17_1.FF_SEL_O1=1'h1;
+defparam TILE_00_RBB_17_1.I0pol=1'h0;
+defparam TILE_00_RBB_17_1.I1pol=1'h0;
+defparam TILE_00_RBB_17_1.IasyncSRen=1'h1;
+defparam TILE_00_RBB_17_1.IsyncSRen=1'h0;
+defparam TILE_00_RBB_17_1.MUX_IOpol=4'b0000;
+defparam TILE_00_RBB_17_1.O0pol=1'h0;
+defparam TILE_00_RBB_17_1.O1pol=1'h0;
+defparam TILE_00_RBB_17_1.OasyncSRen=1'h1;
+defparam TILE_00_RBB_17_1.OsyncSRen=1'h0;
+  RBBIO TILE_00_RBB_18_1 (
+    .CE(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CLK(1'b0),
+    .EFLX_IN({i_tx_data[5], i_tx_data[4]}),
+    .I0(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3[0] ),
+    .I1(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[0] ),
+    .O0(1'b0),
+    .O1(1'b0),
+    .SR(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_18_1.CE_SEL_I=1'h0;
+defparam TILE_00_RBB_18_1.CE_SEL_O=1'h0;
+defparam TILE_00_RBB_18_1.FF_SEL_I0=1'h0;
+defparam TILE_00_RBB_18_1.FF_SEL_I1=1'h0;
+defparam TILE_00_RBB_18_1.FF_SEL_O0=1'h1;
+defparam TILE_00_RBB_18_1.FF_SEL_O1=1'h1;
+defparam TILE_00_RBB_18_1.I0pol=1'h0;
+defparam TILE_00_RBB_18_1.I1pol=1'h0;
+defparam TILE_00_RBB_18_1.IasyncSRen=1'h1;
+defparam TILE_00_RBB_18_1.IsyncSRen=1'h0;
+defparam TILE_00_RBB_18_1.MUX_IOpol=4'b0000;
+defparam TILE_00_RBB_18_1.O0pol=1'h0;
+defparam TILE_00_RBB_18_1.O1pol=1'h0;
+defparam TILE_00_RBB_18_1.OasyncSRen=1'h1;
+defparam TILE_00_RBB_18_1.OsyncSRen=1'h0;
+  RBBIO TILE_00_RBB_15_0 (
+    .CE(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CLK(1'b0),
+    .EFLX_IN({i_tx_data[7], i_tx_data[6]}),
+    .I0(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3_LUT5_I0_I3[0] ),
+    .I1(\i_tx_data[7] ),
+    .O0(1'b0),
+    .O1(1'b0),
+    .SR(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_15_0.CE_SEL_I=1'h0;
+defparam TILE_00_RBB_15_0.CE_SEL_O=1'h0;
+defparam TILE_00_RBB_15_0.FF_SEL_I0=1'h0;
+defparam TILE_00_RBB_15_0.FF_SEL_I1=1'h0;
+defparam TILE_00_RBB_15_0.FF_SEL_O0=1'h1;
+defparam TILE_00_RBB_15_0.FF_SEL_O1=1'h1;
+defparam TILE_00_RBB_15_0.I0pol=1'h0;
+defparam TILE_00_RBB_15_0.I1pol=1'h0;
+defparam TILE_00_RBB_15_0.IasyncSRen=1'h1;
+defparam TILE_00_RBB_15_0.IsyncSRen=1'h0;
+defparam TILE_00_RBB_15_0.MUX_IOpol=4'b0000;
+defparam TILE_00_RBB_15_0.O0pol=1'h0;
+defparam TILE_00_RBB_15_0.O1pol=1'h0;
+defparam TILE_00_RBB_15_0.OasyncSRen=1'h1;
+defparam TILE_00_RBB_15_0.OsyncSRen=1'h0;
+  RBBIO TILE_00_RBB_14_0 (
+    .CE(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CLK(1'b0),
+    .EFLX_IN({1'b0, i_tx_start}),
+    .I0(\i_tick_LUT4_I1_3_O_FDCE_D_Q[0] ),
+    .O0(1'b0),
+    .O1(1'b0),
+    .SR(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_14_0.CE_SEL_I=1'h0;
+defparam TILE_00_RBB_14_0.CE_SEL_O=1'h0;
+defparam TILE_00_RBB_14_0.FF_SEL_I0=1'h0;
+defparam TILE_00_RBB_14_0.FF_SEL_I1=1'h1;
+defparam TILE_00_RBB_14_0.FF_SEL_O0=1'h1;
+defparam TILE_00_RBB_14_0.FF_SEL_O1=1'h1;
+defparam TILE_00_RBB_14_0.I0pol=1'h0;
+defparam TILE_00_RBB_14_0.I1pol=1'h0;
+defparam TILE_00_RBB_14_0.IasyncSRen=1'h1;
+defparam TILE_00_RBB_14_0.IsyncSRen=1'h0;
+defparam TILE_00_RBB_14_0.MUX_IOpol=4'b0000;
+defparam TILE_00_RBB_14_0.O0pol=1'h0;
+defparam TILE_00_RBB_14_0.O1pol=1'h0;
+defparam TILE_00_RBB_14_0.OasyncSRen=1'h1;
+defparam TILE_00_RBB_14_0.OsyncSRen=1'h0;
+  RBBIO TILE_00_RBB_17_0 (
+    .CE(o_transmit_FDCE_Q_CE),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CLK(i_clk_BUFG_I_O),
+    .EFLX_IN({1'b0, 1'b0}),
+    .EFLX_OUT({UNCON_RBB_6_EFLX_OUT_1, o_transmit}),
+    .O0(o_transmit_FDCE_Q_D),
+    .O1(1'b0),
+    .SR(i_rst_n_INV_I_O)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_17_0.CE_SEL_I=1'h0;
+defparam TILE_00_RBB_17_0.CE_SEL_O=1'h1;
+defparam TILE_00_RBB_17_0.FF_SEL_I0=1'h1;
+defparam TILE_00_RBB_17_0.FF_SEL_I1=1'h1;
+defparam TILE_00_RBB_17_0.FF_SEL_O0=1'h1;
+defparam TILE_00_RBB_17_0.FF_SEL_O1=1'h1;
+defparam TILE_00_RBB_17_0.I0pol=1'h0;
+defparam TILE_00_RBB_17_0.I1pol=1'h0;
+defparam TILE_00_RBB_17_0.IasyncSRen=1'h1;
+defparam TILE_00_RBB_17_0.IsyncSRen=1'h0;
+defparam TILE_00_RBB_17_0.MUX_IOpol=4'b0000;
+defparam TILE_00_RBB_17_0.O0pol=1'h0;
+defparam TILE_00_RBB_17_0.O1pol=1'h0;
+defparam TILE_00_RBB_17_0.OasyncSRen=1'h1;
+defparam TILE_00_RBB_17_0.OsyncSRen=1'h0;
+  RBBIO TILE_00_RBB_16_1 (
+    .CE(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CLK(i_clk_BUFG_I_O),
+    .EFLX_IN({1'b0, 1'b0}),
+    .EFLX_OUT({o_tx_done, o_tx}),
+    .O0(o_tx_LUT4_I0_O),
+    .O1(o_tx_done_FDCE_Q_D),
+    .SR(i_rst_n_INV_I_O)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_16_1.CE_SEL_I=1'h0;
+defparam TILE_00_RBB_16_1.CE_SEL_O=1'h0;
+defparam TILE_00_RBB_16_1.FF_SEL_I0=1'h1;
+defparam TILE_00_RBB_16_1.FF_SEL_I1=1'h1;
+defparam TILE_00_RBB_16_1.FF_SEL_O0=1'h1;
+defparam TILE_00_RBB_16_1.FF_SEL_O1=1'h1;
+defparam TILE_00_RBB_16_1.I0pol=1'h0;
+defparam TILE_00_RBB_16_1.I1pol=1'h0;
+defparam TILE_00_RBB_16_1.IasyncSRen=1'h1;
+defparam TILE_00_RBB_16_1.IsyncSRen=1'h0;
+defparam TILE_00_RBB_16_1.MUX_IOpol=4'b0001;
+defparam TILE_00_RBB_16_1.O0pol=1'h1;
+defparam TILE_00_RBB_16_1.O1pol=1'h0;
+defparam TILE_00_RBB_16_1.OasyncSRen=1'h1;
+defparam TILE_00_RBB_16_1.OsyncSRen=1'h0;
+  RBB6L TILE_00_RBB_16_2 (
+    .A1(\i_tick_LUT4_I1_2_I3[1] ),
+    .A2(\i_tick_LUT4_I1_2_O_FDCE_D_Q[0] ),
+    .A3(i_tick_LUT3_I0_I1),
+    .A4(\i_tick_LUT3_I0_I2[1] ),
+    .A5(\i_tick_LUT3_I0_I2[0] ),
+    .A6(i_rst_n_INV_I_O),
+    .AQ(\i_tick_LUT4_I1_2_O_FDCE_D_Q[0] ),
+    .B1(\i_tick_LUT4_I1_3_O_FDCE_D_Q[1] ),
+    .B2(1'b0),
+    .B3(i_tick_LUT3_I0_I1),
+    .B4(\i_tick_LUT3_I0_I2[1] ),
+    .B5(\i_tick_LUT3_I0_I2[0] ),
+    .B6(1'b0),
+    .BMUX(\i_tick_LUT4_I1_3_I2[0] ),
+    .BQ(i_tick_LUT3_I0_I1),
+    .C1(\i_tick_LUT4_I1_3_O_FDCE_D_Q[1] ),
+    .C2(\i_tick_LUT4_I1_2_O_FDCE_D_Q[0] ),
+    .C3(\i_tick_LUT4_I1_3_I2[0] ),
+    .C4(\i_tick_LUT3_I0_I2[1] ),
+    .C5(\i_tick_LUT3_I0_I2[0] ),
+    .C6(1'b0),
+    .CEin(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CIN(1'b0),
+    .CLK(i_clk_BUFG_I_O),
+    .CMUX(\i_tick_LUT4_I1_2_I3[1] ),
+    .COUT(i_tick_LUT4_I1_3_I2_CARRY4_O_CO),
+    .CQ(\i_tick_LUT4_I1_3_O_FDCE_D_Q[1] ),
+    .D1(\i_tick_LUT4_I1_3_O_FDCE_D_Q[2] ),
+    .D2(\i_tick_LUT4_I1_1_I3[1] ),
+    .D3(1'b0),
+    .D4(\i_tick_LUT3_I0_I2[1] ),
+    .D5(\i_tick_LUT3_I0_I2[0] ),
+    .D6(1'b0),
+    .DMUX(\i_tick_LUT4_I1_1_I3[1] ),
+    .DQ(\i_tick_LUT4_I1_3_O_FDCE_D_Q[2] ),
+    .SRin(1'b0)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_16_2.A6_TIE=1'h0;
+defparam TILE_00_RBB_16_2.AMX_SEL_A=5'b00010;
+defparam TILE_00_RBB_16_2.AMX_SEL_B=5'b10000;
+defparam TILE_00_RBB_16_2.AMX_SEL_C=5'b10000;
+defparam TILE_00_RBB_16_2.AMX_SEL_D=4'b1000;
+defparam TILE_00_RBB_16_2.AQ1_SEL_A=6'b000100;
+defparam TILE_00_RBB_16_2.AQ1_SEL_B=6'b000100;
+defparam TILE_00_RBB_16_2.AQ1_SEL_C=6'b000100;
+defparam TILE_00_RBB_16_2.AQ1_SEL_D=5'b00010;
+defparam TILE_00_RBB_16_2.AQpol=1'h1;
+defparam TILE_00_RBB_16_2.AQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_2.B6_TIE=1'h0;
+defparam TILE_00_RBB_16_2.BC=256'h0f0f0f0f00aa00ccaaaaaaaa000f00f0cccccccc00f000aaaaaaaaaa00cc00aa;
+defparam TILE_00_RBB_16_2.BQpol=1'h1;
+defparam TILE_00_RBB_16_2.BQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_2.C6_TIE=1'h0;
+defparam TILE_00_RBB_16_2.CE_TIE=1'h0;
+defparam TILE_00_RBB_16_2.CIN_SEL=2'b00;
+defparam TILE_00_RBB_16_2.CQpol=1'h1;
+defparam TILE_00_RBB_16_2.CQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_2.CRY_SEL_A=1'h0;
+defparam TILE_00_RBB_16_2.CRY_SEL_B=1'h0;
+defparam TILE_00_RBB_16_2.CRY_SEL_C=1'h0;
+defparam TILE_00_RBB_16_2.CRY_SEL_D=1'h0;
+defparam TILE_00_RBB_16_2.D6_TIE=1'h0;
+defparam TILE_00_RBB_16_2.DQpol=1'h1;
+defparam TILE_00_RBB_16_2.DQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_2.LH_ON=1'h0;
+defparam TILE_00_RBB_16_2.MUX_A5=4'b0001;
+defparam TILE_00_RBB_16_2.MUX_A6=4'b0001;
+defparam TILE_00_RBB_16_2.MUX_AI=6'b110000;
+defparam TILE_00_RBB_16_2.MUX_B5=4'b0010;
+defparam TILE_00_RBB_16_2.MUX_B6=4'b0010;
+defparam TILE_00_RBB_16_2.MUX_BI=6'b010000;
+defparam TILE_00_RBB_16_2.MUX_C5=4'b0100;
+defparam TILE_00_RBB_16_2.MUX_C6=4'b0100;
+defparam TILE_00_RBB_16_2.MUX_CE=6'b010010;
+defparam TILE_00_RBB_16_2.MUX_CI=6'b010000;
+defparam TILE_00_RBB_16_2.MUX_D5=4'b1000;
+defparam TILE_00_RBB_16_2.MUX_D6=4'b1000;
+defparam TILE_00_RBB_16_2.MUX_DI=6'b010000;
+defparam TILE_00_RBB_16_2.MUX_SR=6'b100001;
+defparam TILE_00_RBB_16_2.OAQ_SEL_A=3'b010;
+defparam TILE_00_RBB_16_2.OAQ_SEL_B=3'b010;
+defparam TILE_00_RBB_16_2.OAQ_SEL_C=3'b010;
+defparam TILE_00_RBB_16_2.OAQ_SEL_D=3'b010;
+defparam TILE_00_RBB_16_2.OAQpol=1'h1;
+defparam TILE_00_RBB_16_2.OAQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_2.OBQpol=1'h1;
+defparam TILE_00_RBB_16_2.OBQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_2.OCQpol=1'h1;
+defparam TILE_00_RBB_16_2.OCQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_2.ODQpol=1'h1;
+defparam TILE_00_RBB_16_2.ODQsyncSRen=1'h0;
+defparam TILE_00_RBB_16_2.OQasyncSRen=1'h1;
+defparam TILE_00_RBB_16_2.QasyncSRen=1'h1;
+  RBB6L TILE_00_RBB_19_2 (
+    .A1(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[0] ),
+    .A2(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3_LUT5_I0_I3[1] ),
+    .A3(\i_tx_start_LUT2_I0_O[2] ),
+    .A4(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3[1] ),
+    .A5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .A6(1'b0),
+    .AMUX(\i_tick_LUT4_I1_I3[1] ),
+    .AQ(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3[1] ),
+    .B1(\i_tx_start_LUT2_I0_O[1] ),
+    .B2(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3[0] ),
+    .B3(\i_tx_start_LUT2_I0_O[2] ),
+    .B4(\i_tx_start_LUT2_I0_O_FDCE_Q_D_LUT5_O_I3[1] ),
+    .B5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .B6(1'b0),
+    .BQ(\i_tx_start_LUT2_I0_O[1] ),
+    .C1(\i_tick_LUT4_I1_3_O_FDCE_D_Q_LUT2_O_I0_INV_I_O_CARRY4_S_CO_CARRY4_CI_O_3[0] ),
+    .C2(1'b0),
+    .C3(1'b0),
+    .C4(1'b0),
+    .C5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .C6(1'b0),
+    .CEin(1'b0),
+    .CHIP_RST(EFLX_CHIP_RST),
+    .CIN(i_tick_LUT4_I1_3_I2_CARRY4_O_CO),
+    .CLK(i_clk_BUFG_I_O),
+    .CMUX(\i_tick_LUT3_I0_I2[1] ),
+    .D1(\i_tick_LUT3_I0_I2[0] ),
+    .D2(\i_tick_LUT3_I0_I2[1] ),
+    .D3(\i_tick_LUT4_I1_I3[1] ),
+    .D4(1'b0),
+    .D5(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .D6(1'b0),
+    .DQ(\i_tick_LUT4_I1_O_FDCE_D_Q[1] ),
+    .SRin(i_rst_n_INV_I_O)
+);
+// Configuration for simulation:
+defparam TILE_00_RBB_19_2.A6_TIE=1'h0;
+defparam TILE_00_RBB_19_2.AMX_SEL_A=5'b10000;
+defparam TILE_00_RBB_19_2.AMX_SEL_B=5'b00010;
+defparam TILE_00_RBB_19_2.AMX_SEL_C=5'b00100;
+defparam TILE_00_RBB_19_2.AMX_SEL_D=4'b0001;
+defparam TILE_00_RBB_19_2.AQ1_SEL_A=6'b000100;
+defparam TILE_00_RBB_19_2.AQ1_SEL_B=6'b000100;
+defparam TILE_00_RBB_19_2.AQ1_SEL_C=6'b100000;
+defparam TILE_00_RBB_19_2.AQ1_SEL_D=5'b00010;
+defparam TILE_00_RBB_19_2.AQpol=1'h1;
+defparam TILE_00_RBB_19_2.AQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_2.B6_TIE=1'h0;
+defparam TILE_00_RBB_19_2.BC=256'hffff0000acacafa000000000cfc0caca00000000ffff55550000000031312020;
+defparam TILE_00_RBB_19_2.BQpol=1'h1;
+defparam TILE_00_RBB_19_2.BQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_2.C6_TIE=1'h0;
+defparam TILE_00_RBB_19_2.CE_TIE=1'h0;
+defparam TILE_00_RBB_19_2.CIN_SEL=2'b11;
+defparam TILE_00_RBB_19_2.CQpol=1'h1;
+defparam TILE_00_RBB_19_2.CQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_2.CRY_SEL_A=1'h0;
+defparam TILE_00_RBB_19_2.CRY_SEL_B=1'h0;
+defparam TILE_00_RBB_19_2.CRY_SEL_C=1'h0;
+defparam TILE_00_RBB_19_2.CRY_SEL_D=1'h0;
+defparam TILE_00_RBB_19_2.D6_TIE=1'h0;
+defparam TILE_00_RBB_19_2.DQpol=1'h1;
+defparam TILE_00_RBB_19_2.DQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_2.LH_ON=1'h0;
+defparam TILE_00_RBB_19_2.MUX_A5=4'b0001;
+defparam TILE_00_RBB_19_2.MUX_A6=4'b0001;
+defparam TILE_00_RBB_19_2.MUX_AI=6'b010000;
+defparam TILE_00_RBB_19_2.MUX_B5=4'b0010;
+defparam TILE_00_RBB_19_2.MUX_B6=4'b0010;
+defparam TILE_00_RBB_19_2.MUX_BI=6'b010000;
+defparam TILE_00_RBB_19_2.MUX_C5=4'b0100;
+defparam TILE_00_RBB_19_2.MUX_C6=4'b0100;
+defparam TILE_00_RBB_19_2.MUX_CE=6'b010001;
+defparam TILE_00_RBB_19_2.MUX_CI=6'b010000;
+defparam TILE_00_RBB_19_2.MUX_D5=4'b1000;
+defparam TILE_00_RBB_19_2.MUX_D6=4'b1000;
+defparam TILE_00_RBB_19_2.MUX_DI=6'b010000;
+defparam TILE_00_RBB_19_2.MUX_SR=6'b110000;
+defparam TILE_00_RBB_19_2.OAQ_SEL_A=3'b010;
+defparam TILE_00_RBB_19_2.OAQ_SEL_B=3'b010;
+defparam TILE_00_RBB_19_2.OAQ_SEL_C=3'b010;
+defparam TILE_00_RBB_19_2.OAQ_SEL_D=3'b010;
+defparam TILE_00_RBB_19_2.OAQpol=1'h1;
+defparam TILE_00_RBB_19_2.OAQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_2.OBQpol=1'h1;
+defparam TILE_00_RBB_19_2.OBQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_2.OCQpol=1'h1;
+defparam TILE_00_RBB_19_2.OCQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_2.ODQpol=1'h1;
+defparam TILE_00_RBB_19_2.ODQsyncSRen=1'h0;
+defparam TILE_00_RBB_19_2.OQasyncSRen=1'h1;
+defparam TILE_00_RBB_19_2.QasyncSRen=1'h1;
+endmodule /* id00001 */
+// End of EFLX generated Verilog wrapper file to instantiate the EFLX array as a verilog model

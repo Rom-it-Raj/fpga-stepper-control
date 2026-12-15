@@ -1,0 +1,40 @@
+####   Post-Placement Resource Utilization Report   ####
+
+                                                                  
+   7 Logic 6-LUT RBBs                                             
+         27 RBB LUTs utilized (up to 4 per RBB)                   
+             1 of which are 6-input LUTs                          
+            17 of which are dual 5-input LUTs                     
+            44 LUTs total                                         
+         20 RBB FFs utilized (up to 4 pairs per RBB)              
+            20 of which are LUT-FF combination                    
+   8 I/O RBBs                                                     
+         11  Input pins                                           
+          3 Output pins                                           
+          3 Output FFs utilized                                   
+   Usage of Logic RBBs is 5%.                                     
+   Usage of LUTs is 5%.                                           
+       dual-LUTs is 4%.                                           
+   Usage of FF is 2%.                                             
+   Usage of IO RBB is 5%.                                         
+
+
+ | ------------------------------------------------------------ | 
+ | TILE X0Y0                                                    | 
+ | 7 Logic 6-LUT RBBs                                           | 
+ |       27 RBB LUTs utilized (up to 4 per RBB)                 | 
+ |           1 of which are 6-input LUTs                        | 
+ |          17 of which are dual 5-input LUTs                   | 
+ |          44 LUTs total                                       | 
+ |       20 RBB FFs utilized (up to 4 pairs per RBB)            | 
+ |          20 of which are LUT-FF combination                  | 
+ | 8 I/O RBBs                                                   | 
+ |       11  Input pins                                         | 
+ |        3 Output pins                                         | 
+ |        3 Output FFs utilized                                 | 
+ | Usage of Logic RBBs is 5%.                                   | 
+ | Usage of LUTs is 5%.                                         | 
+ |     dual-LUTs is 4%.                                         | 
+ | Usage of FF is 2%.                                           | 
+ | Usage of IO RBB is 5%.                                       | 
+ | ------------------------------------------------------------ | 

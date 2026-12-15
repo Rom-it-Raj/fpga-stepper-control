@@ -1,0 +1,15 @@
+RBB 8: chip_tile_x=0, chip_tile_y=0, chip_x=16, chip_y=2
+RBB 9: chip_tile_x=0, chip_tile_y=0, chip_x=19, chip_y=2
+RBB 13: chip_tile_x=0, chip_tile_y=0, chip_x=16, chip_y=4
+RBB 10: chip_tile_x=0, chip_tile_y=0, chip_x=16, chip_y=6
+RBB 11: chip_tile_x=0, chip_tile_y=0, chip_x=19, chip_y=6
+RBB 12: chip_tile_x=0, chip_tile_y=0, chip_x=13, chip_y=4
+RBB 14: chip_tile_x=0, chip_tile_y=0, chip_x=13, chip_y=2
+RBB 0: chip_tile_x=0, chip_tile_y=0, chip_x=17, chip_y=0
+RBB 1: chip_tile_x=0, chip_tile_y=0, chip_x=16, chip_y=0
+RBB 2: chip_tile_x=0, chip_tile_y=0, chip_x=17, chip_y=1
+RBB 3: chip_tile_x=0, chip_tile_y=0, chip_x=18, chip_y=1
+RBB 4: chip_tile_x=0, chip_tile_y=0, chip_x=16, chip_y=1
+RBB 5: chip_tile_x=0, chip_tile_y=0, chip_x=14, chip_y=1
+RBB 6: chip_tile_x=0, chip_tile_y=0, chip_x=15, chip_y=0
+RBB 7: chip_tile_x=0, chip_tile_y=0, chip_x=15, chip_y=1
