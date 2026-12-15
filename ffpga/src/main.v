@@ -1,4 +1,4 @@
-`timescale 1ns / 1ps 
+`timescale 1ns / 1ps
 (* top *)
 module main (
     (* iopad_external_pin, clkbuf_inhibit *) input      clock,
@@ -218,6 +218,24 @@ module main (
                     endcase
                 end
                 EXEC: begin
+                    if (A_can_move) begin
+                        if (counter_A == speed_A) begin
+                            counter_A <= 0;
+                            ripple_A  <= 1;
+                        end else begin
+                            ripple_A  <= 0;
+                            counter_A <= counter_A + 1;
+                        end
+                    end
+                    if (B_can_move) begin
+                        if (counter_A == speed_B) begin
+                            counter_B <= 0;
+                            ripple_B  <= 1;
+                        end else begin
+                            ripple_B  <= 0;
+                            counter_B <= counter_B + 1;
+                        end
+                    end
                     if (ripple_A) begin
                         case (dir_A)
                             2'b0: begin  // reverse : left
@@ -267,31 +285,6 @@ module main (
 
 
     //the actual motor driver sequence generator =======
-
-
-
-    always @(posedge clock) begin
-        if (state == EXEC) begin
-            if (A_can_move) begin
-                if (counter_A == speed_A) begin
-                    counter_A <= 0;
-                    ripple_A  <= 1;
-                end else begin
-                    ripple_A  <= 0;
-                    counter_A <= counter_A + 1;
-                end
-            end
-            if (B_can_move) begin
-                if (counter_A == speed_B) begin
-                    counter_B <= 0;
-                    ripple_B  <= 1;
-                end else begin
-                    ripple_B  <= 0;
-                    counter_B <= counter_B + 1;
-                end
-            end
-        end
-    end
 
     localparam delay1 = 2'b00;
     localparam delay2 = 2'b01;
