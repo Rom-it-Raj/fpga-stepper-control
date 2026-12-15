@@ -1,17 +1,17 @@
-The current time is Wed Dec 16 03:07:35 2026
+The current time is Wed Dec 16 03:23:46 2026
 CPUs=8
 EXE=/opt/go-configure-sw-hub/bin/external/eda-placer/v23/eda-placer
 BuildDir=/opt/go-configure-sw-hub/bin/external/eda-placer/v23
 BuildPath=/opt/go-configure-sw-hub/bin/external/eda-placer/v23
-CWD=/tmp/doeVgoCg/out/minplacer/00000_pa00_00004_repopt
+CWD=/tmp/HpfVQdOf/out/minplacer/00000_pa00_00004_repopt
 LogFile=minplacer_00000_pa00_00004.log
 PrintScreen=../_00000_pa00_stdout.txt
-Command line: /opt/go-configure-sw-hub/bin/external/eda-placer/v23/eda-placer -print_screen ../_00000_pa00_stdout.txt -eflx_call_minplacer 00000_pa00_00004_repopt__out__id00001
+Command line: /opt/go-configure-sw-hub/bin/external/eda-placer/v23/eda-placer -print_screen ../_00000_pa00_stdout.txt -eflx_call_minplacer 00000_pa00_00004_repopt__out__main
 	Arg[0] /opt/go-configure-sw-hub/bin/external/eda-placer/v23/eda-placer
 	Arg[1] -print_screen
 	Arg[2] ../_00000_pa00_stdout.txt
 	Arg[3] -eflx_call_minplacer
-	Arg[4] 00000_pa00_00004_repopt__out__id00001
+	Arg[4] 00000_pa00_00004_repopt__out__main
 Report CFG start:
             minplacer_output_clkloc = ../../minplacer/00000_pa00_00004_repopt/minplacer_clkloc.txt
            minplacer_ignore_regions = 0
@@ -32,7 +32,7 @@ minplacer_report_timing_side_effect = 0
                  minplacer_flow_rep = 1
             minplacer_input_chipdef = ../../minplacer/00000_pa00_00002_setup/minplacer.chip_def
       minplacer_accept_stop_signal2 = ../../minplacer/stop_00000_pa00_.txt
-                eflx_call_minplacer = 00000_pa00_00004_repopt__out__id00001
+                eflx_call_minplacer = 00000_pa00_00004_repopt__out__main
                   minplacer_max_cpu = 2
                           qor_stats = 1
                   rfinder_use_table = 0
@@ -130,20 +130,20 @@ GeometryDumpLayers starts.
 GeometryDumpLayers ends.
 pProblemIni. eramclkAsClock=1
 pProblemIniNetlist. skip_hifi=0, skip_pppff=2147483647
-Netlist=NETLIST_id00001 NumInst=17 NumNet=53
-NumPinst=13
-	DontPlace=0, NonRootRbbChainMember=2, NonRootDspChainMember=0, Const=1, ClkBuf=1
-There are 17 instances. After combining instances in chains, there are 13 instances to place.
-	Clock[0] OrigClock[0] net (net_index=8) i_clk_BUFG_I_O
-NumPnet=49
+Netlist=NETLIST_main NumInst=86 NumNet=388
+NumPinst=68
+	DontPlace=0, NonRootRbbChainMember=16, NonRootDspChainMember=0, Const=1, ClkBuf=1
+There are 86 instances. After combining instances in chains, there are 68 instances to place.
+	Clock[0] OrigClock[0] net (net_index=3) clock
+NumPnet=370
 NumTrivial=0 NumDriverless=0
-AverageFO=2.51 #HifiNet=0 AverageFO_HifiNet=0.00
+AverageFO=2.95 #HifiNet=0 AverageFO_HifiNet=0.00
 NumClk=1 (with 0 inverted)
-There are 49 nets in the design. Average fanout is 2.51.
+There are 370 nets in the design. Average fanout is 2.95.
 There is 1 clock in the design.
-NumInsts=13
+NumInsts=68
 Resource usages:
- Type=L: Capacity=140 Utilized=7 NumInst=5. [ChainLen=1]=3 [ChainLen=2]=2
+ Type=L: Capacity=140 Utilized=76 NumInst=60. [ChainLen=1]=52 [ChainLen=2]=4 [ChainLen=4]=4
  Type=M: Capacity=40 Utilized=0 NumInst=0.
  Type=IOB: Capacity=184 Utilized=8 NumInst=8.
 Min-placement step: Replication (mode=1).
@@ -153,66 +153,68 @@ REP(mode=1) STARTS
 pDelayLibIni read 0 in-tile and 255 cross-tile data points (220 extrapolated) from /opt/go-configure-sw-hub/bin/external/eda-placer/v23/placedelaylib.txt
 pDelayLibIni. pdelay_estimate_pppff_delay=120
 TileRange read: File is not given. Use whole chip.
-Read 15 RBB-locations from EFLX file.
+Read 84 RBB-locations from EFLX file.
 Reading timing_def file ../../minplacer/00000_pa00_00002_setup/minplacer.timing_def
 pPipeAlloc: OptMode=1 PppFfInsertDone=0 MinPipeRtDly=98 #Chain=0 AveChainLen=0.0 MaxChainLen=0 #Net=0 AveChainFan=0.0 MaxChainFan=0 #MixedZeroFan=0 Opt_UseLatency=0 OptLine_RightSlack_WorseThreshold=100
-(0) INI TWL = 1950(1140, 810) ELAPSE=1
-CROSS-TILE STAT: [0]=123
-(1) OPT TWL = 1950(1140, 810) ELAPSE=1
-(2) FIN TWL = 1950(1140, 810) ELAPSE=1
-CROSS-TILE STAT: [0]=123
-Wrote 5 RBB-locations out of 5 core insts and 2 chained insts to EFLX file ../../minplacer/00000_pa00_00004_repopt/minplacer_rbbloc.txt.
+(0) INI TWL = 37890(19190, 18700) ELAPSE=1
+CROSS-TILE STAT: [0]=1093
+(1) OPT TWL = 37890(19190, 18700) ELAPSE=1
+(2) FIN TWL = 37890(19190, 18700) ELAPSE=1
+CROSS-TILE STAT: [0]=1093
+Wrote 60 RBB-locations out of 60 core insts and 16 chained insts to EFLX file ../../minplacer/00000_pa00_00004_repopt/minplacer_rbbloc.txt.
 Wrote 8 RBB-locations out of 8 IOB insts to EFLX file ../../minplacer/00000_pa00_00004_repopt/minplacer_rbbloc.txt.
 Wrote 0 RBB-locations out of 8 INTIOB insts to EFLX file ../../minplacer/00000_pa00_00004_repopt/minplacer_rbbloc.txt.
-CLOCKPLAN_INI_NETLIST: NUM_CLOCKS=1 NUM_PINSTS=13
+CLOCKPLAN_INI_NETLIST: NUM_CLOCKS=1 NUM_PINSTS=68
 	 #Inst/Usage        L           M         DSP       SPRAM       UPRAM       2PRAM         IOB        ZIOB        NCLT        RCLT      
-	   CLOCK[ 0]*     5(    7)                                                                2(    2)                                    
-	   NON_CLOCK                                                                              6(    6)                                    
+	   CLOCK[ 0]*    56(   67)                                                                                                            
+	   NON_CLOCK      4(    9)                                                                                                            
 CLOCKPLAN_INI_GEO: NUM_TILE_SLICES=1/1
-{Rsc/Util/MinThre={L=140/7/50 ,M=40/0/8 ,DSP=0/0/4 ,SPRAM=0/0/0 ,UPRAM=0/0/0 ,2PRAM=0/0/0 ,IOB=184/8/16 ,ZIOB=0/0/0 ,NCLT=0/0/0 ,RCLT=0/0/0}
+{Rsc/Util/MinThre={L=140/76/50 ,M=40/0/8 ,DSP=0/0/4 ,SPRAM=0/0/0 ,UPRAM=0/0/0 ,2PRAM=0/0/0 ,IOB=184/8/16 ,ZIOB=0/0/0 ,NCLT=0/0/0 ,RCLT=0/0/0}
 CLOCKPLAN_INI_PORTLOCKS
 	CLOCK[0]* port locks:
+		{IX0Y0S1I0}
 BuildGaps
 	GAPS[0]: - -
 	GAPS[1]: - -
 CreateReachables:
 	CLOCK[0] reachables: [0,0]
 	CLOCK[0] distance: 0
+AssignPorts skipped as all clocks have locked ports.
 ClockPortFile ../../minplacer/00000_pa00_00004_repopt/minplacer_clkloc.txt written.
 
 *********************************** TILE REPORT ***************************************
 |------------------------|
 |TILE_X0Y0               |
-|#INST=13                |
+|#INST=68                |
 |#CLK=1 #INVCLK=0        |
 |#ERAM_CP    0           |
 |#         0   0         |
 |#           0           |
 |*                       |
-|eb0                     |
-|L=7,L4 C7               |
-|IOB=8 C2                |
+|sa0*                    |
+|L=76,L24 C67            |
+|IOB=8 C4                |
 |------------------------|
-CLUSTER[0] LAYER0=L TILE=[0,0] CLK=<0,-1> ERAMCLK=<7,0> REGION=<none>
- {L=7 C7 IOB=8 C2 LCHAIN=4 DCHAIN=0} #NEI=0 REACHABLES:
-CLOCK[0] #LockedPort=0 #AssignedPort=1 #OutputPort=0 TX0Y0={#Cluster=1 L=7 IOB=8}
+CLUSTER[0] LAYER0=L TILE=[0,0] CLK=<0,-1> ERAMCLK=<76,0> REGION=<none>
+ {L=76 C67 IOB=8 C4 LCHAIN=24 DCHAIN=0} #NEI=0 REACHABLES:
+CLOCK[0] #LockedPort=1 #AssignedPort=0 #OutputPort=0 TX0Y0={#Cluster=1 L=76 IOB=8}
 *********************************** TILE REPORT ***************************************
 
 
 Placement timing:
-         Clock                  Group  Achievable Frequency(MHz)
---------------            -----------  -------------------------
-i_clk_BUFG_I_O  <UDEF_i_clk_BUFG_I_O>                   263.435 
+         Clock         Group  Achievable Frequency(MHz)
+--------------   -----------  -------------------------
+         clock  <UDEF_clock>                   165.755 
 
 
 pDelayLibFin
 REP ENDS
 
 pProblemFin.
-Min-placement step ends: Replication (mode=1). Runtime: 0:0:0 (CPU time), 0:0:10 (real time); peak memory: 1337MB.
+Min-placement step ends: Replication (mode=1). Runtime: 0:0:0 (CPU time), 0:0:10 (real time); peak memory: 1338MB.
 
 
-The current time is Wed Dec 16 03:07:45 2026
+The current time is Wed Dec 16 03:23:56 2026
 
 
 

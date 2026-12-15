@@ -1,88 +1,95 @@
 
 Min-placement step: Set up placement.
-There are 17 instances. After combining instances in chains, there are 13 instances to place.
-There are 49 nets in the design, 0 of which have fanout larger than 49. Average fanout is 2.51.
+There are 86 instances. After combining instances in chains, there are 68 instances to place.
+There are 370 nets in the design, 0 of which have fanout larger than 49. Average fanout is 2.95.
 There is 1 clock in the design.
 Resource usages:
- Type=L: Capacity=140 Utilized=7 NumInst=5. [ChainLen=1]=3 [ChainLen=2]=2
+ Type=L: Capacity=140 Utilized=76 NumInst=60. [ChainLen=1]=52 [ChainLen=2]=4 [ChainLen=4]=4
  Type=M: Capacity=40 Utilized=0 NumInst=0.
  Type=IOB: Capacity=184 Utilized=8 NumInst=8.
 Min-placement step: Global placement and legalization.
-Improving the placement of 8 instances for resource type(s) of IOB: .............................................................................................................
-Improving the placement of 8 instances for resource type(s) of IOB: ...............................................................................................................
-Improving the placement of 8 instances for resource type(s) of IOB: ...............................................................................................................
-Improving the placement of 8 instances for resource type(s) of IOB: ...............................................................................................................
-Improving the placement of 8 instances for resource type(s) of IOB: ...............................................................................................................
-Improving the placement of 8 instances for resource type(s) of IOB: ...............................................................................................................
-Legalizing chains on RBB-L: Legalizing chains of RBB-L:  Len=2.(3|0) *
-Legalizing non-chains of RBB-L: .(2,0|0,0)
-Improving the placement of 5 instances for resource type(s) of RBB-L RBB-M: ...........................................................................................................
-Min-placement step ends: Global placement and legalization. Runtime: 0:0:2 (CPU time), 0:0:10 (real time); peak memory: 1304MB.
+Legalizing chains on RBB-L: Legalizing chains of RBB-L:  Len=4.(4|0) Len=2.(30|0) *
+Legalizing non-chains of RBB-L: .(26,0|0,0)
+Improving the placement of 60 instances for resource type(s) of RBB-L RBB-M: .............................................................................................................
+Min-placement step ends: Global placement and legalization. Runtime: 0:0:26 (CPU time), 0:0:35 (real time); peak memory: 1305MB.
 
 
-There are 17 instances. After combining instances in chains, there are 13 instances to place.
-There are 49 nets in the design. Average fanout is 2.51.
+There are 86 instances. After combining instances in chains, there are 68 instances to place.
+There are 370 nets in the design. Average fanout is 2.95.
 There is 1 clock in the design.
 Resource usages:
- Type=L: Capacity=140 Utilized=7 NumInst=5. [ChainLen=1]=3 [ChainLen=2]=2
+ Type=L: Capacity=140 Utilized=76 NumInst=60. [ChainLen=1]=52 [ChainLen=2]=4 [ChainLen=4]=4
  Type=M: Capacity=40 Utilized=0 NumInst=0.
  Type=IOB: Capacity=184 Utilized=8 NumInst=8.
 Min-placement step: Replication (mode=1).
-Min-placement step ends: Replication (mode=1). Runtime: 0:0:0 (CPU time), 0:0:10 (real time); peak memory: 1337MB.
+Min-placement step ends: Replication (mode=1). Runtime: 0:0:0 (CPU time), 0:0:10 (real time); peak memory: 1338MB.
 
 
-There are 17 instances. After combining instances in chains, there are 13 instances to place.
-There are 49 nets in the design. Average fanout is 2.51.
+There are 87 instances. After combining instances in chains, there are 69 instances to place.
+There are 371 nets in the design. Average fanout is 2.95.
 There is 1 clock in the design.
 Resource usages:
- Type=L: Capacity=140 Utilized=7 NumInst=5. [ChainLen=1]=3 [ChainLen=2]=2
+ Type=L: Capacity=140 Utilized=77 NumInst=61. [ChainLen=1]=53 [ChainLen=2]=4 [ChainLen=4]=4
+ Type=M: Capacity=40 Utilized=0 NumInst=0.
+ Type=IOB: Capacity=184 Utilized=8 NumInst=8.
+Min-placement step: Replication (mode=3).
+Improving the placement of 61 instances for resource type(s) of RBB-L RBB-M DSP Single-Port-RAM Dual-Port-RAM Two-Port-RAM IOB Internal-IOB: ......
+Min-placement step ends: Replication (mode=3). Runtime: 0:0:1 (CPU time), 0:0:10 (real time); peak memory: 1338MB.
+
+
+There are 87 instances. After combining instances in chains, there are 69 instances to place.
+There are 371 nets in the design. Average fanout is 2.95.
+There is 1 clock in the design.
+Resource usages:
+ Type=L: Capacity=140 Utilized=77 NumInst=61. [ChainLen=1]=53 [ChainLen=2]=4 [ChainLen=4]=4
  Type=M: Capacity=40 Utilized=0 NumInst=0.
  Type=IOB: Capacity=184 Utilized=8 NumInst=8.
 Min-placement step: Detaild placement (mode=2).
-Improving the placement of 8 instances for resource type(s) of IOB: ..............................................................................................................
-Long connection estimation: .........
-Short connection estimation: .............
-[ITER=0] WNS=-4774,M=3.387 TNS=-147640 PathNumObj=2 *
-[ITER=1] WNS=-4597,M=3.298 TNS=-147584 PathNumObj=2 ***&
-[ITER=2] WNS=-4580,M=3.290 TNS=-147576 PathNumObj=2 ***&&&&&
-[ITER=3] WNS=-4580,M=3.290 TNS=-147576 x PathNumObj=3 ***&&&&&
-[ITER=4] WNS=-4580,M=3.290 TNS=-147576 PathNumObj=2 ***&&&&&
-[ITER=5] WNS=-4580,M=3.290 TNS=-147576 x PathNumObj=3 ***&&&&&
-[ITER=6] WNS=-4580,M=3.290 TNS=-147576 PathNumObj=2 ***&&&&&
-[ITER=7] WNS=-4580,M=3.290 TNS=-147576 x PathNumObj=3 
+Long connection estimation: ...........
+Short connection estimation: ...........
+[ITER=0] WNS=-9690,M=5.845 TNS=-2323288 PathNumObj=2 ***&
+[ITER=1] WNS=-9251,M=5.625 TNS=-2322964 PathNumObj=2 *
+[ITER=2] WNS=-9138,M=5.569 TNS=-2321850 PathNumObj=2 *
+[ITER=3] WNS=-9134,M=5.567 TNS=-2327708 PathNumObj=4 *
+[ITER=4] WNS=-9012,M=5.506 TNS=-2331761 PathNumObj=3 ***&&&&&
+[ITER=5] WNS=-9012,M=5.506 TNS=-2331761 x PathNumObj=5 *
+[ITER=6] WNS=-8983,M=5.491 TNS=-2322692 PathNumObj=2 ***&&&&&
+[ITER=7] WNS=-8983,M=5.491 TNS=-2322692 PathNumObj=2 ***&&&&&
+[ITER=8] WNS=-8983,M=5.491 TNS=-2322692 PathNumObj=2 ***&&&&&
+[ITER=9] WNS=-8983,M=5.491 TNS=-2322692 PathNumObj=2 ***&&&&&
+[ITER=10] WNS=-8983,M=5.491 TNS=-2322692 PathNumObj=2 ***&&&&&
+[ITER=11] WNS=-8983,M=5.491 TNS=-2322692 PathNumObj=2 
 
 Placement timing:
-         Clock                  Group  Achievable Frequency(MHz)
---------------            -----------  -------------------------
-i_clk_BUFG_I_O  <UDEF_i_clk_BUFG_I_O>                   151.999 
+         Clock         Group  Achievable Frequency(MHz)
+--------------   -----------  -------------------------
+         clock  <UDEF_clock>                    91.058 
 
 
-Min-placement step ends: Detaild placement (mode=2). Runtime: 0:0:0 (CPU time), 0:0:10 (real time); peak memory: 1415MB.
+Min-placement step ends: Detaild placement (mode=2). Runtime: 0:0:18 (CPU time), 0:0:25 (real time); peak memory: 1415MB.
 
 
-There are 17 instances. After combining instances in chains, there are 13 instances to place.
-There are 49 nets in the design. Average fanout is 2.51.
+There are 87 instances. After combining instances in chains, there are 69 instances to place.
+There are 371 nets in the design. Average fanout is 2.95.
 There is 1 clock in the design.
 Resource usages:
- Type=L: Capacity=140 Utilized=7 NumInst=5. [ChainLen=1]=3 [ChainLen=2]=2
+ Type=L: Capacity=140 Utilized=77 NumInst=61. [ChainLen=1]=53 [ChainLen=2]=4 [ChainLen=4]=4
  Type=M: Capacity=40 Utilized=0 NumInst=0.
  Type=IOB: Capacity=184 Utilized=8 NumInst=8.
 Min-placement step: Delay and congestion estimation (fastest_delay=0 gentable=0 mode=1).
-Long connection estimation: .........
-Short connection estimation: .............
+Long connection estimation: ...........
+Short connection estimation: ...........
 Long connection estimation: (50)w---------(60)----------(70)-----b----(80)----------(90)----------(100)-
 Long connection estimation: (50)w---------(60)----------(70)-----w----(80)----------(90)----------(100)-
-Long connection estimation: (50)w---------(60)--b-------(70)-----pxxxx(80)xxxxxxxxxx(90)xxxxxxxxxx(100)x
-Long connection estimation: (50)w---------(60)--w-------(70)-----pxxxx(80)xxxxxxxxxx(90)xxxxxxxxxx(100)x
-Long connection estimation: (50)pxxxxxxxxx(60)xxxxxxxxxx(70)xxxxxpxxxx(80)xxxxxxxxxx(90)xxxxxxxxxx(100)x
-Long connection estimation: (50)pxxxxxxxxx(60)xxxxxxxxxx(70)xxxxxpxxxx(80)xxxxxxxxxx(90)xxxxxxxxxx(100)x
+Long connection estimation: (50)pxxxxxxxxx(60)xxxxxxxxxx(70)xxxxxxxxxx(80)xxxxxxxxxx(90)xxxxxxxxxx(100)x
+Long connection estimation: (50)pxxxxxxxxx(60)xxxxxxxxxx(70)xxxxxxxxxx(80)xxxxxxxxxx(90)xxxxxxxxxx(100)x
 
 Placement timing:
-         Clock                  Group  Achievable Frequency(MHz)
---------------            -----------  -------------------------
-i_clk_BUFG_I_O  <UDEF_i_clk_BUFG_I_O>                   151.999 
+         Clock         Group  Achievable Frequency(MHz)
+--------------   -----------  -------------------------
+         clock  <UDEF_clock>                    91.058 
 
 
-Min-placement step ends: Delay and congestion estimation (fastest_delay=0 gentable=0 mode=1). Runtime: 0:0:0 (CPU time), 0:0:10 (real time); peak memory: 1374MB.
+Min-placement step ends: Delay and congestion estimation (fastest_delay=0 gentable=0 mode=1). Runtime: 0:0:1 (CPU time), 0:0:10 (real time); peak memory: 1374MB.
 
 

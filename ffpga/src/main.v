@@ -76,7 +76,7 @@ module main (
     reg [3:0] temp_address = 0;
 
 
-	
+
     wire [13:0] speed_A, speed_B;
 
     assign speed_A = {mem0[11:6], 8'b0};
@@ -218,6 +218,30 @@ module main (
                     endcase
                 end
                 EXEC: begin
+                    if (ripple_A) begin
+                        case (dir_A)
+                            2'b0: begin  // reverse : left
+                                seq_M_A <= {seq_M_A[2:0], seq_M_A[3]};
+                                mem1 <= mem1 + 1;
+                            end
+                            2'b1: begin  // forward : right
+                                mem1 <= mem1 - 1;
+                                seq_M_A <= {seq_M_A[0], seq_M_A[3:1]};
+                            end
+                        endcase
+                    end
+                    if (ripple_B) begin
+                        case (dir_B)
+                            2'b0: begin  // reverse : left
+                                mem2 <= mem2 + 1;
+                                seq_M_B <= {seq_M_B[2:0], seq_M_B[3]};
+                            end
+                            2'b1: begin  // forward : right
+                                mem2 <= mem2 + 1;
+                                seq_M_B <= {seq_M_B[0], seq_M_B[3:1]};
+                            end
+                        endcase
+                    end
                     if (o_rx_done) begin
                         case (o_rx_data)
                             8'hAA: state <= IDLE;
@@ -231,7 +255,7 @@ module main (
                             state <= IDLE;
                         end
                     end else begin
-                        if ( mem1 == mem3 | mem2 == mem4) begin
+                        if (mem1 == mem3 | mem2 == mem4) begin
                             state <= IDLE;
                         end
                     end
@@ -266,33 +290,6 @@ module main (
                     counter_B <= counter_B + 1;
                 end
             end
-        end
-    end
-
-    always @(posedge clock) begin
-        if (ripple_A) begin
-            case (dir_A)
-                2'b0: begin  // reverse : left
-                    seq_M_A <= {seq_M_A[2:0], seq_M_A[3]};
-                    mem1 <= mem1 +1;
-                end
-                2'b1: begin  // forward : right
-                    mem1 <= mem1 - 1;
-                    seq_M_A <= {seq_M_A[0], seq_M_A[3:1]};
-                end
-            endcase
-        end
-        if (ripple_B) begin
-            case (dir_B)
-                2'b0: begin  // reverse : left
-                    mem2 <= mem2 + 1;
-                    seq_M_B <= {seq_M_B[2:0], seq_M_B[3]};
-                end
-                2'b1: begin  // forward : right
-                    mem2 <= mem2 + 1;
-                    seq_M_B <= {seq_M_B[0], seq_M_B[3:1]};
-                end
-            endcase
         end
     end
 
