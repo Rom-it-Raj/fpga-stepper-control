@@ -1,4 +1,4 @@
-`timescale 1ns / 1ps
+`timescale 1ns / 1ps 
 (* top *)
 module main (
     (* iopad_external_pin, clkbuf_inhibit *) input      clock,
@@ -8,8 +8,8 @@ module main (
     (* iopad_external_pin *)                 output     clock_en,
     (* iopad_external_pin *)                 output     tx_en,
     (* iopad_external_pin *)                 output     DATA1,     // GPIO 0
-    (* iopad_external_pin *)                 output reg CLKA,      // GPIO 1
-    (* iopad_external_pin *)                 output reg CLKB,      // GPIO 2
+    (* iopad_external_pin *)                 output     CLKA,      // GPIO 1
+    (* iopad_external_pin *)                 output     CLKB,      // GPIO 2
     (* iopad_external_pin *)                 output     DATA2,     // GPIO 7
     (* iopad_external_pin *)                 output     DATA1_EN,
     (* iopad_external_pin *)                 output     DATA2_EN,
@@ -75,6 +75,41 @@ module main (
     reg [2:0] read_state = 0, write_state = 0;
     reg [3:0] temp_address = 0;
 
+    wire i_indMode = mem0[15], dir_A = mem0[14], dir_B = mem0[13];
+
+    wire [5:0] speed_A = mem0[11:6], speed_B = mem0[5:0];
+
+    wire [15:0] curr_step_A, curr_step_B;
+
+    reg enabled_A, enabled_B, m_A_reset, m_B_reset;
+    wire A_finished, B_finished;
+
+    motor_driver m_A (
+        m_A_reset,
+        clock,
+        enabled_A,
+        dir_A,
+        i_indMode,
+        speed_A,
+        mem1,
+        A_finished,
+        curr_step_A,
+        DATA1,
+        CLKA
+    );
+    motor_driver m_B (
+        m_B_reset,
+        clock,
+        enabled_B,
+        dir_B,
+        i_indMode,
+        speed_B,
+        mem2,
+        B_finished,
+        curr_step_B,
+        DATA2,
+        CLKB
+    );
     // motor data sequence writer
 
 
@@ -91,8 +126,12 @@ module main (
         end else begin
             case (state)
                 IDLE: begin
-                    CLKA_EN <= 0;
-                    CLKB_EN <= 0;
+                    enabled_A <= 0;
+                    enabled_B <= 0;
+                    m_A_reset <= 0;
+                    m_B_reset <= 0;
+                    CLKA_EN   <= 0;
+                    CLKB_EN   <= 0;
                     if (o_rx_done) begin
                         temp_address <= o_rx_data[3:0];
                         case (o_rx_data[7:4])
@@ -125,6 +164,8 @@ module main (
                                     4'd0: TX_DATA <= mem0[15:8];
                                     4'd1: TX_DATA <= mem1[15:8];
                                     4'd2: TX_DATA <= mem2[15:8];
+                                    4'd3: TX_DATA <= curr_step_A[15:8];
+                                    4'd4: TX_DATA <= curr_step_B[15:8];
                                 endcase
                             end else begin
                                 if (o_tx_done) begin
@@ -141,6 +182,14 @@ module main (
                                     4'd0: TX_DATA <= mem0[7:0];
                                     4'd1: TX_DATA <= mem1[7:0];
                                     4'd2: TX_DATA <= mem2[7:0];
+                                    4'd3: begin
+                                        TX_DATA   <= curr_step_A[7:0];
+                                        m_A_reset <= 1;
+                                    end
+                                    4'd4: begin
+                                        TX_DATA   <= curr_step_B[7:0];
+                                        m_B_reset <= 1;
+                                    end
                                 endcase
                             end else begin
                                 if (o_tx_done) begin
@@ -193,11 +242,21 @@ module main (
                                 state <= EXEC;
                             end
                         endcase
+                    end else begin
+                        enabled_A <= 1;
+                        enabled_B <= 1;
+                        m_A_reset <= 0;
+                        m_B_reset <= 0;
+                        if (A_finished | B_finished) begin
+                            state <= IDLE;
+                        end else state <= EXEC;
                     end
                 end
                 default: state <= IDLE;
             endcase
         end
     end
+
+
 
 endmodule

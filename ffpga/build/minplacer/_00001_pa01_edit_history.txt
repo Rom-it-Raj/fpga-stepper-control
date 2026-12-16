@@ -1,0 +1,1 @@
+NLEDIT=minplacer/00001_pa01_00004_repopt/minplacer_nledit.txt

@@ -112,10 +112,6 @@ module main_tb;
             #2;
             $display("CONFIG memory %0d : %0h", 2, dut.mem2);
             #2;
-            $display("CONFIG memory %0d : %0h", 3, dut.mem3);
-            #2;
-            $display("CONFIG memory %0d : %0h", 4, dut.mem4);
-            #2;
             $display("============CONFIG memory END==========");
             #2;
         end

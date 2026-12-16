@@ -1,4 +1,4 @@
-read_verilog -sv "../src/main.v" "../src/slow_clock.v" "../lib/uart_transceiver.v"
+read_verilog -sv "../src/main.v" "../src/slow_clock.v" "../src/motor_driver.v" "../lib/uart_transceiver.v"
 hierarchy -check
 flatten -noscopeinfo
 synth_xilinx -nobram -noiopad -nodsp -abc9 

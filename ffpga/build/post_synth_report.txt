@@ -1,26 +1,26 @@
 
-10. Printing statistics.
+11. Printing statistics.
 
 === main ===
 
         +----------Local Count, excluding submodules.
         | 
-      468 wires
-     1082 wire bits
-      468 public wires
-     1082 public wire bits
+      482 wires
+     1194 wire bits
+      482 public wires
+     1194 public wire bits
        14 ports
        14 port bits
-      480 cells
-       33   CARRY4
+      491 cells
+       29   CARRY4
        46   FDCE
         4   FDPE
-      142   FDRE
+      163   FDRE
         1   FDSE
-       39   INV
-       28   LUT2
-       14   LUT3
-       51   LUT4
-       69   LUT5
-       53   LUT6
+       13   INV
+       60   LUT2
+       15   LUT3
+       45   LUT4
+       84   LUT5
+       31   LUT6
 
