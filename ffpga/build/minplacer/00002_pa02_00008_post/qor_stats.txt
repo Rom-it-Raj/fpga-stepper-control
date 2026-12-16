@@ -1,4 +1,0 @@
-PostIter=13
-PlaceDly=9701
-TWL=39410
-PEAKMEM=1415MB

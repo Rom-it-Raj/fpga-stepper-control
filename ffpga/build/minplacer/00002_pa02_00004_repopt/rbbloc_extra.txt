@@ -1,5 +1,0 @@
-RBB 89: chip_tile_x=0, chip_tile_y=0, chip_x=13, chip_y=14
-RBB 90: chip_tile_x=0, chip_tile_y=0, chip_x=13, chip_y=20
-RBB 91: chip_tile_x=0, chip_tile_y=0, chip_x=19, chip_y=14
-RBB 92: chip_tile_x=0, chip_tile_y=0, chip_x=22, chip_y=22
-RBB 93: chip_tile_x=0, chip_tile_y=0, chip_x=19, chip_y=26
