@@ -2,17 +2,24 @@
 
 module slow_clock (
     input  i_clock,
+    input [5:0] i_speed,
     output o_clockA
 );
 
     reg sop = 0;
-    reg [8:0] counter = 0;
+    reg [21:0] counter = 0;
     always @(posedge i_clock) begin
-        if (counter == 9'd499) begin
-            sop <= ~sop;
+        if (i_speed == 0) begin
+            sop <= 0;
             counter <= 0;
-        end else begin
-            counter <= counter + 1;
+        end
+        else begin
+            if (counter == {i_speed, 16'b0}) begin
+                sop <= 1;
+            end else begin
+                sop <= 0;
+                counter <= counter + 1;
+            end
         end
     end
     assign o_clockA = sop;

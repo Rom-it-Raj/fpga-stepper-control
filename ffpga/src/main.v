@@ -64,42 +64,18 @@ module main (
     //
     // for now the MEMORY is like this
     // 0 :  4 bits for mode ; rest 12 bits for clock divider in for the step speed
-    // 1 :  16 bits for current position of the stepper 1
-    // 2 :  16 bits for current position of the stepper 2
-    // 3 :  16 bits for stepper 1 target position
-    // 4 :  16 bits for stepper 2 target position
+    // 1 :  16 bits for stepper 1 target position
+    // 2 :  16 bits for stepper 2 target position
     // !! \o/bcause i dont want to increase the main state size, WRITE will wipe the data, no extras : )
+    //
+    // had to remove the tracking memory . now you can only read from it, and only reset can wipe it : (
 
 
-    reg signed [15:0] mem0 = 0, mem1 = 0, mem2 = 0, mem3 = 0, mem4 = 0;
+    reg signed [15:0] mem0 = 0, mem1 = 0, mem2 = 0;
     reg [2:0] read_state = 0, write_state = 0;
     reg [3:0] temp_address = 0;
 
-
-
-    wire [13:0] speed_A, speed_B;
-
-    assign speed_A = {mem0[11:6], 8'b0};
-    assign speed_B = {mem0[5:0], 8'b0};
-
-    wire indefinite_mode = mem0[15];
-
-    wire dir_A = mem0[14];
-    wire dir_B = mem0[13];
-
-    reg [3:0] seq_M_A = step_sequence, seq_M_B = step_sequence;
-
-    wire A_can_move = |mem0[11:6];
-    wire B_can_move = |mem0[5:0];
-
-    assign DATA1 = A_can_move ? seq_M_A[3] : 0;
-    assign DATA2 = B_can_move ? seq_M_B[3] : 0;
-
-    reg [13:0] counter_A = 0, counter_B = 0;
-    reg ripple_A = 0, ripple_B = 0;
-
     // motor data sequence writer
-
 
 
     reg started_transaction = 0;
@@ -115,8 +91,6 @@ module main (
         end else begin
             case (state)
                 IDLE: begin
-                    ripple_A <= 0;
-                    ripple_B <= 0;
                     CLKA_EN <= 0;
                     CLKB_EN <= 0;
                     if (o_rx_done) begin
@@ -151,8 +125,6 @@ module main (
                                     4'd0: TX_DATA <= mem0[15:8];
                                     4'd1: TX_DATA <= mem1[15:8];
                                     4'd2: TX_DATA <= mem2[15:8];
-                                    4'd3: TX_DATA <= mem3[15:8];
-                                    4'd4: TX_DATA <= mem4[15:8];
                                 endcase
                             end else begin
                                 if (o_tx_done) begin
@@ -169,8 +141,6 @@ module main (
                                     4'd0: TX_DATA <= mem0[7:0];
                                     4'd1: TX_DATA <= mem1[7:0];
                                     4'd2: TX_DATA <= mem2[7:0];
-                                    4'd3: TX_DATA <= mem3[7:0];
-                                    4'd4: TX_DATA <= mem4[7:0];
                                 endcase
                             end else begin
                                 if (o_tx_done) begin
@@ -194,8 +164,6 @@ module main (
                                     4'd0: mem0[15:8] <= o_rx_data;
                                     4'd1: mem1[15:8] <= o_rx_data;
                                     4'd2: mem2[15:8] <= o_rx_data;
-                                    4'd3: mem3[15:8] <= o_rx_data;
-                                    4'd4: mem4[15:8] <= o_rx_data;
                                 endcase
                                 write_state <= b_second;
                             end
@@ -206,8 +174,6 @@ module main (
                                     4'd0: mem0[7:0] <= o_rx_data;
                                     4'd1: mem1[7:0] <= o_rx_data;
                                     4'd2: mem2[7:0] <= o_rx_data;
-                                    4'd3: mem3[7:0] <= o_rx_data;
-                                    4'd4: mem4[7:0] <= o_rx_data;
                                 endcase
                                 write_state <= b_first;
                                 state       <= IDLE;
@@ -220,48 +186,6 @@ module main (
                     endcase
                 end
                 EXEC: begin
-                    if (A_can_move) begin
-                        if (counter_A == speed_A) begin
-                            counter_A <= 0;
-                            ripple_A  <= 1;
-                        end else begin
-                            ripple_A  <= 0;
-                            counter_A <= counter_A + 1;
-                        end
-                    end
-                    if (B_can_move) begin
-                        if (counter_B == speed_B) begin
-                            counter_B <= 0;
-                            ripple_B  <= 1;
-                        end else begin
-                            ripple_B  <= 0;
-                            counter_B <= counter_B + 1;
-                        end
-                    end
-                    if (ripple_A) begin
-                        case (dir_A)
-                            1'b0: begin  // reverse : left
-                                seq_M_A <= {seq_M_A[2:0], seq_M_A[3]};
-                                mem1 <= mem1 + 1;
-                            end
-                            1'b1: begin  // forward : right
-                                mem1 <= mem1 - 1;
-                                seq_M_A <= {seq_M_A[0], seq_M_A[3:1]};
-                            end
-                        endcase
-                    end
-                    if (ripple_B) begin
-                        case (dir_B)
-                            1'b0: begin  // reverse : left
-                                mem2 <= mem2 + 1;
-                                seq_M_B <= {seq_M_B[2:0], seq_M_B[3]};
-                            end
-                            1'b1: begin  // forward : right
-                                mem2 <= mem2 - 1;
-                                seq_M_B <= {seq_M_B[0], seq_M_B[3:1]};
-                            end
-                        endcase
-                    end
                     if (o_rx_done) begin
                         case (o_rx_data)
                             8'hAA: state <= IDLE;
@@ -270,58 +194,10 @@ module main (
                             end
                         endcase
                     end
-                    if (indefinite_mode) begin
-                        if (mem1 == 16'h8000 | mem1 == 16'h7fff | mem2 == 16'h8000 | mem2 == 16'h7fff) begin
-                            state <= IDLE;
-                        end
-                    end else begin
-                        if (mem1 == mem3 | mem2 == mem4) begin
-                            state <= IDLE;
-                        end
-                    end
                 end
                 default: state <= IDLE;
             endcase
         end
-    end
-
-
-    //the actual motor driver sequence generator =======
-
-    localparam delay1 = 2'b00;
-    localparam delay2 = 2'b01;
-    localparam delay3 = 2'b10;
-    localparam delay4 = 2'b11;
-
-    reg [1:0] delay_A_clk_pulse = delay4, delay_B_clk_pulse = delay4;
-
-    always @(posedge clock) begin
-        case (delay_A_clk_pulse)
-            delay1: begin
-                CLKA <= 0;
-                if (ripple_A) delay_A_clk_pulse <= delay2;
-            end
-            delay2: delay_A_clk_pulse <= delay3;
-            delay3: delay_A_clk_pulse <= delay4;
-            delay4: begin
-                delay_A_clk_pulse <= delay1;
-                CLKA <= 1;
-            end
-        endcase
-        case (delay_B_clk_pulse)
-            delay1: begin
-                CLKB <= 0;
-                if (ripple_B) begin
-                    delay_B_clk_pulse <= delay2;
-                end
-            end
-            delay2: delay_B_clk_pulse <= delay3;
-            delay3: delay_B_clk_pulse <= delay4;
-            delay4: begin
-                delay_B_clk_pulse <= delay1;
-                CLKB <= 1;
-            end
-        endcase
     end
 
 endmodule
