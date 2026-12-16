@@ -28,7 +28,7 @@ module motor_driver (
     );
 
     always @(posedge i_clock) begin
-        if (reset) begin
+        if (~reset) begin
             if (i_enabled) begin
                 if (i_slow_clock) begin
                     case (i_dir)
@@ -86,6 +86,6 @@ module motor_driver (
             end
         endcase
     end
-    assign o_finished = control;
+    assign o_finished = ~control;
     assign o_motor_data = control ? m_seq[3] : 0;
 endmodule

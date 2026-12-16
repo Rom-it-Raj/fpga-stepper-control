@@ -1,4 +1,4 @@
-`timescale 1ns / 1ps 
+`timescale 1ns / 1ps
 (* top *)
 module main (
     (* iopad_external_pin, clkbuf_inhibit *) input      clock,
@@ -123,6 +123,7 @@ module main (
             temp_address <= 4'd0;
             CLKA_EN      <= 0;
             CLKB_EN      <= 0;
+            started_transaction <= 0;
         end else begin
             case (state)
                 IDLE: begin
@@ -247,7 +248,7 @@ module main (
                         enabled_B <= 1;
                         m_A_reset <= 0;
                         m_B_reset <= 0;
-                        if (A_finished | B_finished) begin
+                        if ( A_finished | B_finished) begin
                             state <= IDLE;
                         end else state <= EXEC;
                     end
