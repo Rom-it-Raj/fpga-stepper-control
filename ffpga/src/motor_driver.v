@@ -30,7 +30,11 @@ module motor_driver (
     );
 
     always @(posedge i_clock) begin
-        if (~reset) begin
+        if (reset) begin
+            control  <= 0;
+            m_step   <= 0;
+            FINISHED <= 0;
+        end else begin
             if (i_enabled) begin
                 if (i_slow_clock) begin
                     case (i_dir)
@@ -45,27 +49,23 @@ module motor_driver (
                     endcase
                     if (i_indMode) begin
                         if (m_step == 16'h8000 | m_step == 16'h7fff) begin
-                            control <= 0;
+                            control  <= 0;
+                            FINISHED <= 1;
                         end else begin
                             control <= 1;
-                            FINISHED <= 1;
                         end
                     end else begin
                         if (m_step == io_track) begin
-                            control <= 0;
+                            control  <= 0;
+                            FINISHED <= 1;
                         end else begin
                             control <= 1;
-                            FINISHED <= 1;
                         end
                     end
                 end
             end else begin
                 control <= 0;
             end
-        end else begin
-            control  <= 0;
-            m_step   <= 0;
-            FINISHED <= 0;
         end
     end
 
