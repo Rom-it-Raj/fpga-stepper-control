@@ -56,9 +56,9 @@ module main (
     localparam step_sequence = 4'b1100;
 
     reg [1:0] state = IDLE;
-	
+
 	assign led = state == EXEC ? 1: 0;
-	
+
     	// state loop changer
 
     // state change logic

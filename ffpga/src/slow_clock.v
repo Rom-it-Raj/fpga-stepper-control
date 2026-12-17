@@ -14,8 +14,9 @@ module slow_clock (
             counter <= 0;
         end
         else begin
-            if (counter == {i_speed, 16'b0}) begin
+            if (counter == {14'b0 ,i_speed, 2'b0}) begin
                 sop <= 1;
+                counter <= 0;
             end else begin
                 sop <= 0;
                 counter <= counter + 1;
