@@ -4,6 +4,8 @@ module main (
     (* iopad_external_pin, clkbuf_inhibit *) input      clock,
     (* iopad_external_pin *)                 input      rx,
     (* iopad_external_pin *)                 input      reset,
+    (* iopad_external_pin *)                 output     led,
+    (* iopad_external_pin *)                 output     led_en,
     (* iopad_external_pin *)                 output     tx,
     (* iopad_external_pin *)                 output     clock_en,
     (* iopad_external_pin *)                 output     tx_en,
@@ -20,6 +22,7 @@ module main (
     assign DATA1_EN = 1'b1;
     assign DATA2_EN = 1'b1;
     assign tx_en    = 1'b1;
+    assign led_en   = 1'b1;
 
     wire reset_n;
     not n1 (reset_n, reset);
@@ -53,8 +56,10 @@ module main (
     localparam step_sequence = 4'b1100;
 
     reg [1:0] state = IDLE;
-
-    // state loop changer
+	
+	assign led = state == EXEC ? 1: 0;
+	
+    	// state loop changer
 
     // state change logic
 

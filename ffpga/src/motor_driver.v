@@ -19,6 +19,8 @@ module motor_driver (
     reg signed [15:0] m_step = 0;
     assign o_m_step = m_step;
 
+    reg  FINISHED = 0;
+
     wire i_slow_clock;
 
     slow_clock slck (
@@ -46,12 +48,14 @@ module motor_driver (
                             control <= 0;
                         end else begin
                             control <= 1;
+                            FINISHED <= 1;
                         end
                     end else begin
                         if (m_step == io_track) begin
                             control <= 0;
                         end else begin
                             control <= 1;
+                            FINISHED <= 1;
                         end
                     end
                 end
@@ -59,8 +63,9 @@ module motor_driver (
                 control <= 0;
             end
         end else begin
-            control <= 0;
-            m_step  <= 0;
+            control  <= 0;
+            m_step   <= 0;
+            FINISHED <= 0;
         end
     end
 
@@ -86,6 +91,6 @@ module motor_driver (
             end
         endcase
     end
-    assign o_finished = ~control;
+    assign o_finished   = FINISHED;
     assign o_motor_data = control ? m_seq[3] : 0;
 endmodule

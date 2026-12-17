@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GPDProject version="42" oldestCompatibleVersion="32" GPDVersion="6.55.001" lastChange="16 Dec 2026 11:35:58" projectChecksumState="1" projectChecksum="f591f6ca">
+<GPDProject version="42" oldestCompatibleVersion="32" GPDVersion="6.55.001" lastChange="17 Dec 2026 20:11:25" projectChecksumState="1" projectChecksum="6b964b96">
     <Metadata>
         <LegalNotice>This Design was generated using Renesas' proprietary Go Configure Software Hub and is provided for use solely in connection with Renesas GreenPAK integrated circuits. Any unauthorized use, reproduction, distribution, or manufacture of this Design is prohibited. This Design is provided 'AS IS' without warranties of any kind.</LegalNotice>
     </Metadata>
     <generalProjectSettings/>
     <chip family="04" type="06" friendlyName="FFPGA" partNumber="67" package="26">
-        <nvmData registerLenght="480">0 0 0 28 0 0 0 0 A5 A5 A5 A5 0 0 0 0 0 0 0 0 5A 5A 5A 5A 0 0 0 0 22 22 22 22 22 22 22 22 22 22 0 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</nvmData>
-        <checksum crc32="0x451C1D42" version="2"/>
+        <nvmData registerLenght="480">0 0 0 28 0 0 0 0 A5 A5 A5 A5 0 0 0 0 0 0 0 0 5A 5A 5A 5A 0 0 0 0 22 22 22 2E 22 22 22 22 22 22 0 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</nvmData>
+        <checksum crc32="0x48026D05" version="2"/>
         <virtualProperties/>
         <VDDItem id="0">
             <item id="0" caption="VDDC (PIN 22)">
@@ -648,18 +648,20 @@
         </settings>
         <openedTabs>
             <openedTab>main.v</openedTab>
-            <openedTab>main_tb.vt</openedTab>
             <openedTab>slow_clock.v</openedTab>
             <openedTab>motor_driver.v</openedTab>
+            <openedTab>Floorplan</openedTab>
+            <openedTab>I/O Planner</openedTab>
+            <openedTab>ola_tb.vt</openedTab>
         </openedTabs>
         <pipelineStagesStates>
             <pipelineStageState>
                 <pipelineStage>0</pipelineStage>
-                <pipelineState>3</pipelineState>
+                <pipelineState>1</pipelineState>
             </pipelineStageState>
             <pipelineStageState>
                 <pipelineStage>1</pipelineStage>
-                <pipelineState>3</pipelineState>
+                <pipelineState>1</pipelineState>
             </pipelineStageState>
         </pipelineStagesStates>
         <modules>
@@ -672,7 +674,7 @@
                 <module filename="uart_transceiver.v"/>
             </lib>
             <sim>
-                <module filename="main_tb.vt"/>
+                <module filename="ola_tb.vt"/>
             </sim>
             <netlists/>
             <timing-constraints/>
@@ -722,6 +724,12 @@
                 </record>
                 <record id="IOB_t[0:0]_xy[0:8]_out1">
                     <port-name>CLKB_EN</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[31:6]_out0">
+                    <port-name>led</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[31:6]_out1">
+                    <port-name>led_en</port-name>
                 </record>
             </records>
         </io-spec-tool>
