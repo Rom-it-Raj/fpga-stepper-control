@@ -11,7 +11,7 @@ module motor_driver (
     output o_finished,
     output [15:0] o_m_step,
     output o_motor_data,
-    output reg o_motor_clk
+    output reg o_motor_clk = 0
 );
 
     reg [3:0] m_seq = 4'b1100;
